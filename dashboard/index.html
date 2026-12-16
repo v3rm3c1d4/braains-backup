@@ -1,0 +1,9 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Braains Control Center</title><style>body{font-family:system-ui;margin:16px;background:#111;color:#eee} .card{background:#1d1d1d;border-radius:12px;padding:14px;margin:12px 0} .bar{background:#333;height:18px;border-radius:9px;overflow:hidden}.fill{background:#4caf50;height:100%} a{color:#8ecbff}</style></head>
+<body><h1>Braains Control Center</h1><div id="app"></div>
+<script>const DATA={"updated": "2026-12-16T05:13-03:00", "etapa": "10A validado / aguardando backup6", "metrics": [["Caixa nivel1", 100], ["Caixa nivel2", 100], ["Caixa nivel3 v2", 94.6], ["Nivel4 Etapa6", 82.8], ["Nivel4 Etapa10A", 91.8], ["Zumbis interceptacao", 62.5]], "tasks": ["Decisao backup6 promocao 10A", "Neural GA piloto256", "Ciclo 30min atualizar repo"], "links": [["STATE raw", "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/STATE.md"], ["INDEX raw", "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/INDEX.md"], ["Repo", "https://github.com/v3rm3c1d4/braains-backup"]]};
+let h='<div class="card"><b>Etapa:</b> '+DATA.etapa+'<br><small>'+DATA.updated+'</small></div>';
+h+='<div class="card"><h2>Metricas %</h2>'+DATA.metrics.map(m=>m[0]+' <b>'+m[1]+'%</b><div class="bar"><div class="fill" style="width:'+m[1]+'%"></div></div>').join('<br>')+'</div>';
+h+='<div class="card"><h2>Tarefas</h2><ul>'+DATA.tasks.map(t=>'<li>'+t+'</li>').join('')+'</ul></div>';
+h+='<div class="card"><h2>Links</h2>'+DATA.links.map(l=>'<p><a href="'+l[1]+'">'+l[0]+'</a></p>').join('')+'</div>';
+document.getElementById('app').innerHTML=h;</script></body></html>
