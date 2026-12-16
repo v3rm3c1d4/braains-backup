@@ -1,0 +1,199 @@
+{
+  "updated": "2026-12-16T05:13-03:00",
+  "evidence": [
+    {
+      "id": "etapa10a_validacao500",
+      "local_path": "etapa5/etapa10a_validacao500_2026-12-16T08-12-38-265Z.json",
+      "bytes": 354182,
+      "sha256": "43702675c4e84a52cced0e8cd7f2442db1b84ccecd631712c7868e497ad761d2"
+    },
+    {
+      "id": "etapa9_auditoria",
+      "local_path": "etapa5/etapa9_auditoria_falhas_2026-12-16T08-04-29-072Z.json",
+      "bytes": 75734,
+      "sha256": "81e264b9a5cc28ee1cae10880060a3362b6dd935d7519e15f79d9aaf5f6f77af"
+    },
+    {
+      "id": "etapa8_validacao",
+      "local_path": "etapa5/etapa8_validacao_nivel4_2026-12-16T08-01-47-906Z.json",
+      "bytes": 310457,
+      "sha256": "69c0bdf11478f8fab25b0c991f9fdeb1cd21bbd0eaf55cf66216be798cd176de"
+    },
+    {
+      "id": "neural_piloto_relatorio",
+      "local_path": "neural/neural_relatorio_treino_2026-12-16T08-08-36-221Z.json",
+      "bytes": 22772,
+      "sha256": "d7f614ce5915a75f6243c1002aebe0e076e86dc06753cdbca882dcd9bc4a7b94"
+    },
+    {
+      "id": "backup_completo_local",
+      "local_path": "BACKUP_COMPLETO_TODAS_CONVERSAS.txt",
+      "bytes": 5162458,
+      "sha256": "3a372b07e86ecd96c9344b6be2b8cf553d155da1e9284efd31ad46c245d76449"
+    },
+    {
+      "id": "json_2018",
+      "local_path": "recuperados/originais_usuario/iogamemaker-20180712-api-game-client-5a7fd59b.json",
+      "bytes": 170346,
+      "sha256": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e"
+    }
+  ],
+  "backup_secoes": [
+    {
+      "parte": 1,
+      "path": "secoes/parte_01.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_01.txt",
+      "bytes": 255992,
+      "sha256": "e7329e8062acd125fcacd194ab115e50d0db03baef506b427d1b52f4c2b6f15f"
+    },
+    {
+      "parte": 2,
+      "path": "secoes/parte_02.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_02.txt",
+      "bytes": 257208,
+      "sha256": "5477a02dd52c1827e385b6cd97b498811f767dcdc08cf58cc51d7dba185c44f5"
+    },
+    {
+      "parte": 3,
+      "path": "secoes/parte_03.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_03.txt",
+      "bytes": 253541,
+      "sha256": "a84a5528f8797631011931599633b9fc99ee73a59d6b749877d67a8dd42c88e0"
+    },
+    {
+      "parte": 4,
+      "path": "secoes/parte_04.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_04.txt",
+      "bytes": 253283,
+      "sha256": "a20fab3ba83ddcb1133f8fbfb39db53e7947d160de6ce4db5f4fdb1a4643381a"
+    },
+    {
+      "parte": 5,
+      "path": "secoes/parte_05.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_05.txt",
+      "bytes": 256961,
+      "sha256": "5a4014baea261e72e1301ac64e3432a3c64df879cbd392d1f026e5f5d11567c3"
+    },
+    {
+      "parte": 6,
+      "path": "secoes/parte_06.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_06.txt",
+      "bytes": 257613,
+      "sha256": "ea93f427e729e3f4a828957f16a6dda9f6db5b05738d2b96db74ea2a15be7775"
+    },
+    {
+      "parte": 7,
+      "path": "secoes/parte_07.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_07.txt",
+      "bytes": 257337,
+      "sha256": "26fc153f015645ae03c6e2cd5f8e44a2dcef2aaeb2e4ed94f4f0d1ebd6c72872"
+    },
+    {
+      "parte": 8,
+      "path": "secoes/parte_08.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_08.txt",
+      "bytes": 256898,
+      "sha256": "b2d4df405f4871c3400d4b71b3552dc992425cb10390f23b65be36e46e4c5c38"
+    },
+    {
+      "parte": 9,
+      "path": "secoes/parte_09.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_09.txt",
+      "bytes": 257179,
+      "sha256": "16a737c5fd15a9568c487f9242675dfb97acd039252f4ad92280daea313b455d"
+    },
+    {
+      "parte": 10,
+      "path": "secoes/parte_10.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_10.txt",
+      "bytes": 256617,
+      "sha256": "423c938660ab3ddb4df6ff106195d44935909b75ddca90db4cd636eb768cb0dc"
+    },
+    {
+      "parte": 11,
+      "path": "secoes/parte_11.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_11.txt",
+      "bytes": 257323,
+      "sha256": "24621d302cd662bc8cefc1dc19c65afe2331071bd0bd34910871c827c5802fad"
+    },
+    {
+      "parte": 12,
+      "path": "secoes/parte_12.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_12.txt",
+      "bytes": 256620,
+      "sha256": "b4a42dc82f748d7a91aff13cf31789a39339df5234f3088dfe4ae6106f9c0034"
+    },
+    {
+      "parte": 13,
+      "path": "secoes/parte_13.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_13.txt",
+      "bytes": 256434,
+      "sha256": "b0c1ce046513b4fe6b2f5076934f59533f0924791ac93d17b904047c225edf93"
+    },
+    {
+      "parte": 14,
+      "path": "secoes/parte_14.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_14.txt",
+      "bytes": 256910,
+      "sha256": "e0ab5021c354d942346f172c5fc5a8bd73f660a0fe3cd97e6c2e7cb49dea3627"
+    },
+    {
+      "parte": 15,
+      "path": "secoes/parte_15.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_15.txt",
+      "bytes": 256842,
+      "sha256": "db40abb3e968e090ced44da8ad1b5a9658f53db86335e22d5210cb02c5e58df3"
+    },
+    {
+      "parte": 16,
+      "path": "secoes/parte_16.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_16.txt",
+      "bytes": 256729,
+      "sha256": "d795c6def5055b114c9c5609393dc6ab782dff09c8f27fbb25be6e2a6da9ee3d"
+    },
+    {
+      "parte": 17,
+      "path": "secoes/parte_17.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_17.txt",
+      "bytes": 256679,
+      "sha256": "052b04d28af32d2ea7faaa28e7bf71a216bd496619f29da6b54527733eb11617"
+    },
+    {
+      "parte": 18,
+      "path": "secoes/parte_18.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_18.txt",
+      "bytes": 256673,
+      "sha256": "7a69b4d9681ff63691ac9b461bc2bc25a74d605904d31594e2f3719bd0df69ed"
+    },
+    {
+      "parte": 19,
+      "path": "secoes/parte_19.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_19.txt",
+      "bytes": 256738,
+      "sha256": "748d8d1d9de3d52c9a28e62fac4e09cfcbed9c00656fa5baf49c9fd9c44c428a"
+    },
+    {
+      "parte": 20,
+      "path": "secoes/parte_20.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_20.txt",
+      "bytes": 256696,
+      "sha256": "2e4e032c924e3a82428aa8402474610eac7d093c5a670c712780e164eb8c948c"
+    },
+    {
+      "parte": 21,
+      "path": "secoes/parte_21.txt",
+      "raw": "https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/secoes/parte_21.txt",
+      "bytes": 32185,
+      "sha256": "e5d5db0c7d8df2eae15a26ace2dd5077b528a50793b517d311e94cf647a3fa55"
+    }
+  ],
+  "metrics": {
+    "nivel1": 100,
+    "nivel2": 100,
+    "nivel3_v2": 94.6,
+    "nivel3_etapa6": 95.2,
+    "nivel4_etapa6": 82.8,
+    "nivel4_etapa10a": 91.8,
+    "zumbis_interceptacao": 62.5
+  }
+}
