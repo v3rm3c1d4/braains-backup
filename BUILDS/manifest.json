@@ -1,0 +1,25 @@
+{
+  "updated": "2026-12-16T05:13-03:00",
+  "builds": [
+    {
+      "slug": "braains-two-houses",
+      "role": "principal validada Joao",
+      "note": "celular paisagem 2 joysticks, sela 2-3/4"
+    },
+    {
+      "slug": "braains-two-houses-npc",
+      "role": "experimental separada ciclos",
+      "note": "nao confundir com validada"
+    },
+    {
+      "slug": "braains-treino-ia",
+      "role": "sala treino ao vivo retrato",
+      "note": "evolucao client-side, nao checkpoints servidor"
+    },
+    {
+      "slug": "braains-backup",
+      "role": "pagina backup completo",
+      "note": "ChatGPT nao le muse.ai; usar GitHub Raw"
+    }
+  ]
+}
