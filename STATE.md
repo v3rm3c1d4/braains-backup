@@ -104,3 +104,8 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Triagem pareada 25/caso seeds490M: v20 hybrid+pivot29 88/125 (70.4%) vs v19 51/125 (40.8%); 8,21 15 vs1, 23,14 25=25, 29,42 23 vs0 (corner_pivot sinal+), 14,14 25=25, grande149 0=0. Falso sucesso0.
 - Meta95/100 cada NAO atingida; gen12 bloqueada. Proximo: 8,21 (60%) e grande (0%, encunha vertical id15/17), A/B25, visual Joao antes100. Grupo2bots so inventario/telemetria, sem treinar.
 - Relatorio V20_HYBRID_PIVOT_2026-12-17.txt, IA_EVOLUCOES/v20_box2d_2026-12-17/.
+
+## Atualizacao 2026-12-17 v21 pivot v2 gate parede (Joao)
+- Pivo SO canto encostado parede (<=8px), SO travado apos empurrao normal falhar; taco lento canto livre oposto gira em torno do pivo.
+- A/B 25/caso ineditas 520M v21 vs v20: 8,21 11 vs9, 23,14 25=25, 29,42 21 vs25, 14,14 24=24, grande 0=0; total 81/125 vs 83/125. Falso sucesso 0.
+- Meta95 NAO atingida: confirmacao/gen12 bloqueadas. Grupo so preparacao. Relatorio V21_PIVOT_V2_GATE_PAREDE_2026-12-17.txt, IA_EVOLUCOES/v21_pivot_v2_2026-12-17/.

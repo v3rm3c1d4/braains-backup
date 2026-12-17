@@ -1,0 +1,4 @@
+{"grupo2bots":{"estado":"preparacao_sem_treinar","agentes":2,"movelAlvo":1,
+"telemetriaPorAgente":["batContact","pivots","pivotGateRejected","travamento","contribuicaoDeslocamento"],
+"recompensaEquipe":"tarefa+selado+centro<=22px, falha=0, falso sucesso=0",
+"gate":"so apos individual meta95/caso + visual Joao","gen12":"bloqueada"}}
