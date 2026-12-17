@@ -142,3 +142,9 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - A/B 25 grande ineditas740M: v26 23/25 vs v25 0/25. Meta>=20 ATINGIDA, falso0/50, centro mediana19 vs116, t mediano sucesso75.5s.
 - Falhas 2/25 extracao (320,1687 ang0). Meta95/100 nao provada; gen12/confirmacao100 bloqueadas ate visual Joao+decisao.
 - Prints prints_grande149_v26/. Relatorio V26_GRANDE_CONSENSO_B_2026-12-17.txt, IA_EVOLUCOES/v26_2026-12-17/.
+
+## Atualizacao 2026-12-17 v27 alinhamento centro (ideia Joao, sem permissao)
+- Invariante: centro bot+COM movel+centro porta colineares eixo porta, contato centro movel forca pelo COM; so empurra erro lateral<=12px, sai se movel derivar>18px/8s. Auditoria v26 erro lateral mediano 38-44px reta final.
+- A/B 25/caso ineditas780M: v27 117/125 (93,6%) vs v26 114/125 (91,2%); 8,21 21vs20, 23,14 25=25, 29,42 25vs23, 14,14 25=25, grande21=21. Falso0/250.
+- Meta95/100 nao provada; gen12/confirmacao100 bloqueadas ate visual Joao. Prints prints_v27_centro/ linhas centro.
+- Grupo 2 bots mesmo lugar: so preparacao (GRUPO_2BOTS_PREPARACAO.json), 1 movel sem zumbis, A/B vs 1 bot apos visual. Relatorio V27_ALINHAMENTO_CENTRO_2026-12-17.txt, IA_EVOLUCOES/v27_2026-12-17/.

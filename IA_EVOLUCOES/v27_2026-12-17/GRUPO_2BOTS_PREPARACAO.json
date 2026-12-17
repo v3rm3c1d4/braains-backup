@@ -1,0 +1,19 @@
+{
+ "experimento": "2 bots mesmo lugar ajudando (ideia Joao 2026-12-17), PREPARACAO apenas, sem treinar",
+ "gate": "so apos alinhamento centro v27 validado visualmente por Joao; gen12/oficial/integracao bloqueados",
+ "desenho": {
+  "agentes": 2, "movelAlvo": 1, "zumbis": 0, "tarefasSimultaneas": 1,
+  "cenario": "mesmos 5 casos reais (4 portas + grande149), mesma fisica Box2D/collider/avaliador selo+centro<=22px, falha=0",
+  "papeis": {"botA": "empurrador principal na linha de centro (invariante v27: bot+COM+porta colineares)",
+             "botB": "estabilizador lateral: contato fora do centro so p/ corrigir deriva/rotacao, ou segundo empurrador na mesma linha atras de A no grande"},
+  "controle": "mesmo controlador congelado v27 copiado p/ os 2, estado/acoes individuais, objetivo/movel compartilhados; manobra canto e alinhamento centro deterministicos congelados (hash), treina-se so coordenacao se autorizado",
+  "spawn": "regiao spawn original JSON, seeds pareadas; botB offset fixo registrado por seed"
+ },
+ "ab": {"A": "1 bot v27", "B": "2 bots v27", "n": "25 pares/caso seeds ineditas pareadas, depois 100/caso se triagem passar",
+        "metricas": ["sucesso selo+centro<=22", "falso sucesso=0", "tempo", "centroDist", "contato taco por bot", "torque/rotacao movel", "bloqueio mutuo %", "erro lateral linha centro", "contribuicao por bot (deslocamento durante contato)"],
+        "pararSe": ["falso sucesso>0", "bloqueio mutuo>10% episodios", "sucesso coletivo < 1 bot apos 100 eps avaliacao", "regressao>2pp caso protegido"],
+        "promissorSe": ">=95/100 validacao inedita/caso, ganho positivo vs 1 bot, falso0"},
+ "orcamentoFuturo": {"treinoEpisodiosMax": 500, "seedsTreinoMax": 100, "salvarCada": 10, "checkpointExperimentalCada": 25, "semGA": true, "semSobrescreverCheckpointOficial": true},
+ "telemetriaPorAgente": ["id", "pos", "face", "cmd", "contatoTaco", "fase", "erroLateralEixo", "distMovel", "travado"],
+ "pendenteImplementacao": "Sim atual e 1 agente (corpo+taco soldados); 2o corpo/taco Box2D + colisao bot-bot e pre-requisito tecnico, nao inventar fisica: mesmos parametros Human/bat JSON"
+}

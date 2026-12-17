@@ -1,0 +1,27 @@
+V27 ALINHAMENTO CENTRO (ideia Joao) — 2026-12-17 (Box2D, falha=0, sem permissao)
+Ideia: bot alinha centro dele com centro da porta, duas linhas alinham,
+depois so empurra. Invariante: centro bot + COM movel + centro porta
+colineares no eixo da porta; contato no centro do movel, forca pelo COM.
+Implementacao v27_motor_box2d.js flag centerAlign sobre v26 (sem flag =
+v26): reta final so entra com movel a <=16px do eixo da porta, bot atras
+e a <=28px da linha; alinhar move centro do bot p/ linha; so empurra com
+erro lateral <=12px; sai da reta se movel derivar >18px ou 8s (cooldown
+6s, servo v26 realinha). Grande fase51: so empurra leste com centro do
+bot a <=14px do eixo (y=1376).
+Auditoria v26 (sem invariante): erro lateral mediano bot vs linha
+movel-porta na reta final 38-44px (portas 8,21/29,42); v27 alignLatMed
+por caso 1,4-18px.
+Iteracoes dev750M (10/caso): diagonal caixa->porta 0/25 portas (encunha);
+eixo sem trava entrada 11/50; trava+alinhar movendo 48/50 vs v26 47/50.
+A/B PAREADO 25/caso seeds INEDITAS 780000000+caso*100000+i, 4 workers:
+v27 117/125 (93,6%) vs v26 114/125 (91,2%). Falso sucesso 0/250,
+falha com pontos 0.
+  porta8,21 21 vs20 centroMed13 vs15 tMed55,5 vs58
+  porta23,14 25=25 centro16 vs12 t23,5 vs25
+  porta29,42 25 vs23 centro17 vs18 t67 vs37 (mais lento, realigns25)
+  porta14,14 25=25 centro14 vs21 t29 vs37,5
+  grande149 21=21 centro17=17 t75,5=75,5 alignLat1,4
+Meta95/100 cada NAO provada; gen12/confirmacao100 bloqueadas ate visual
+Joao + decisao. Prints prints_v27_centro/ (linhas centro bot->movel->
+porta + eixo porta). Grupo 2 bots: preparacao em
+IA_EVOLUCOES/v27_2026-12-17/GRUPO_2BOTS_PREPARACAO.json (sem treinar).
