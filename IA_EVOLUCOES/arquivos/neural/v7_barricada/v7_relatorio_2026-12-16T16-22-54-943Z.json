@@ -1,0 +1,47 @@
+{
+ "at": "2026-12-16T16:22:54.943Z",
+ "params": {
+  "motor": "v2",
+  "papeis": "construtor/guarda/suporte",
+  "ordem": "camada interna primeiro"
+ },
+ "trainScore": null,
+ "validacao": {
+  "manipular": {
+   "anterior_v6": 0.965,
+   "atual": 0.965,
+   "n": 200
+  },
+  "selar_porta": {
+   "anterior_v6": 0.76,
+   "atual": 0.76,
+   "n": 200
+  },
+  "camadas": {
+   "anterior_v6": 0.015,
+   "atual": 0.74,
+   "n": 200
+  },
+  "defesa": {
+   "anterior_v6": 0.005,
+   "atual": 1,
+   "n": 200
+  },
+  "cooperacao": {
+   "anterior_v6": 0.015,
+   "atual": 0.595,
+   "n": 200
+  },
+  "ajuda": {
+   "anterior_v6": 0.705,
+   "atual": 0.76,
+   "n": 200
+  },
+  "estrategia": {
+   "anterior_v6": 0.015,
+   "atual": 0.575,
+   "n": 200
+  }
+ },
+ "nota": "atual=curriculo papeis+selagem; anterior=v6 solo destino aberto. Arena casa/porta, fisica lab intacta, nao Box2D/mapa real."
+}

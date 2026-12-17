@@ -1,0 +1,89 @@
+{
+ "at": "2026-12-16T18:03:25.132Z",
+ "etapa": "12A moveis grandes reais",
+ "movel": {
+  "id": 149,
+  "tamanho": "128x56",
+  "quartoPorta": [
+   8,
+   21
+  ]
+ },
+ "fonte": "JSON jul/2018 Two Houses 35x57 tile64 walls315 debris53 posicoes/dimensoes exatas",
+ "jsonSha256": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e",
+ "dev": {
+  "n": 20,
+  "manipulacao": 100,
+  "ok": 20,
+  "retiradaParede": 100,
+  "transporte": 100,
+  "alinhamentoFinal": 100,
+  "tempoMedioSucesso": 60.8
+ },
+ "validacao200": {
+  "n": 200,
+  "manipulacao": 100,
+  "ok": 200,
+  "retiradaParede": 100,
+  "transporte": 100,
+  "alinhamentoFinal": 100,
+  "tempoMedioSucesso": 61.2
+ },
+ "baselineV11Grande": {
+  "escolheu149": 0,
+  "selouCom149": 0,
+  "n": 200
+ },
+ "regressaoMenores200": {
+  "v12": {
+   "ok": 200,
+   "n": 200,
+   "pct": 100,
+   "tempoMedioSucesso": 23.6,
+   "porPorta": {
+    "8,21": "100 (50/50)",
+    "23,14": "100 (50/50)",
+    "29,42": "100 (50/50)",
+    "14,14": "100 (50/50)"
+   },
+   "tamanhosReaisQueSelaram": {
+    "58x58": 50,
+    "56x56": 150
+   }
+  },
+  "v11": {
+   "ok": 200,
+   "n": 200,
+   "pct": 100,
+   "tempoMedioSucesso": 23.6,
+   "porPorta": {
+    "8,21": "100 (50/50)",
+    "23,14": "100 (50/50)",
+    "29,42": "100 (50/50)",
+    "14,14": "100 (50/50)"
+   },
+   "tamanhosReaisQueSelaram": {
+    "58x58": 50,
+    "56x56": 150
+   }
+  }
+ },
+ "ineditas500": {
+  "n": 500,
+  "manipulacao": 100,
+  "ok": 500,
+  "retiradaParede": 100,
+  "transporte": 100,
+  "alinhamentoFinal": 100,
+  "tempoMedioSucesso": 61
+ },
+ "metas": {
+  "manipulacao": 80,
+  "retiradaParede": 85,
+  "transporte": 80,
+  "alinhamentoFinal": 85,
+  "selagem4portas": 95,
+  "menores": 95
+ },
+ "nota": "Variacao so spawn original. Fisica lab dt1/60 AABB sem rotacao, nao Box2D. Outros moveis dentro dos 4 quartos reais sao so 56x56/58x58 (regressao)."
+}

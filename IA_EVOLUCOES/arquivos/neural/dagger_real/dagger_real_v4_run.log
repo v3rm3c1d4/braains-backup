@@ -1,0 +1,46 @@
+inicio dagger_r3 (anterior mapa real 35%, norte62 sul8)
+rede nova 27-96-64-4, entradas sem saturacao
+coletando professor mapa real 400 eps...
+professor rollout 98.6 norte 98 sul 99.2 amostras 391652
+  epoch 1/12 mse=0.09911
+  epoch 2/12 mse=0.06669
+  epoch 3/12 mse=0.05696
+  epoch 4/12 mse=0.05177
+  epoch 5/12 mse=0.04804
+  epoch 6/12 mse=0.04509
+  epoch 7/12 mse=0.04270
+  epoch 8/12 mse=0.04071
+  epoch 9/12 mse=0.03905
+  epoch 10/12 mse=0.03766
+  epoch 11/12 mse=0.03650
+  epoch 12/12 mse=0.03558
+{"round":1,"trainMse":null,"dataset":391652,"devGeral":12.5,"devNorte":21,"devSul":4,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v4_r1_2026-12-16T09-33-11-493Z.json","sha256":"5bd85247746e3c66a2ef11fe4148d88bbcea8caba745e1f527d5ae7bd9ec3f07"}}
+DAgger rodada 2: aluno visita estados (beta professor=0.5)...
+ aluno rollout 77 norte 74.5 sul 79.5 amostras+ 447080
+  epoch 1/8 mse=0.07138
+  epoch 2/8 mse=0.06677
+  epoch 3/8 mse=0.06422
+  epoch 4/8 mse=0.06230
+  epoch 5/8 mse=0.06097
+  epoch 6/8 mse=0.05997
+  epoch 7/8 mse=0.05921
+  epoch 8/8 mse=0.05866
+{"round":2,"trainMse":null,"dataset":838732,"devGeral":52,"devNorte":66,"devSul":38,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v4_r2_2026-12-16T09-35-24-093Z.json","sha256":"1d24da6347eca187fe5242200e71d6a76afe10971435af2c86a3af0cdd7eefeb"}}
+DAgger rodada 3: aluno visita estados (beta professor=0.3)...
+ aluno rollout 85.3 norte 81.5 sul 89 amostras+ 437798
+  epoch 1/8 mse=0.08147
+  epoch 2/8 mse=0.07934
+  epoch 3/8 mse=0.07799
+  epoch 4/8 mse=0.07685
+  epoch 5/8 mse=0.07586
+  epoch 6/8 mse=0.07505
+  epoch 7/8 mse=0.07442
+  epoch 8/8 mse=0.07392
+{"round":3,"trainMse":null,"dataset":1276530,"devGeral":44,"devNorte":59,"devSul":29,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v4_r3_2026-12-16T09-37-40-593Z.json","sha256":"dcd6c8b126b599955f0541b091fca4ef38b4070ac9c10af0ad59810e5bf6096b"}}
+DAgger rodada 4: aluno visita estados (beta professor=0.15)...
+ aluno rollout 59.3 norte 65.5 sul 53 amostras+ 493388
+  epoch 1/8 mse=0.09709
+  epoch 2/8 mse=0.09434
+  epoch 3/8 mse=0.09260
+  epoch 4/8 mse=0.09123
+  epoch 5/8 mse=0.09000

@@ -1,0 +1,22 @@
+inicio dagger_r3 (anterior mapa real 35%, norte62 sul8)
+dev inicial... {"n":200,"acertos":79,"taxa":39.5}
+coletando professor mapa real 400 eps...
+professor rollout 98.8 norte 98.5 sul 99 amostras 317360
+  epoch 1/10 mse=0.07920
+  epoch 2/10 mse=0.04880
+  epoch 3/10 mse=0.04164
+  epoch 4/10 mse=0.03789
+  epoch 5/10 mse=0.03563
+  epoch 6/10 mse=0.03415
+  epoch 7/10 mse=0.03310
+  epoch 8/10 mse=0.03228
+  epoch 9/10 mse=0.03166
+  epoch 10/10 mse=0.03117
+{"round":1,"trainMse":0.031172,"dataset":317360,"devGeral":24.5,"devNorte":43,"devSul":6,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_r1_2026-12-16T09-16-49-337Z.json","sha256":"e3a590d90b958f66b4f95be4aa7178bf108dd8e02a60eaa8a7fe206d2940d9c7"}}
+DAgger rodada 2: aluno visita estados (beta professor=0.5)...
+ aluno rollout 92.3 norte 90 sul 94.5 amostras+ 403594
+  epoch 1/6 mse=0.04958
+  epoch 2/6 mse=0.04215
+  epoch 3/6 mse=0.03976
+  epoch 4/6 mse=0.03838
+  epoch 5/6 mse=0.03749

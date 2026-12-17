@@ -1,0 +1,441 @@
+{
+  "generatedAt": "2026-12-16T09:10:15.558Z",
+  "elapsedS": 216,
+  "nivel": 3,
+  "base": "dagger_r3_2026-12-16T09-02-28-062Z.json",
+  "config": {
+    "pop": 32,
+    "elite": 8,
+    "gens": 30,
+    "epsPerGen": 24,
+    "maxSecondsTreino": 30,
+    "selecao": "ES truncado mutacao gaussiana sem crossover",
+    "unicaVariavel": "metrica de progresso da caixa: euclidiana vs geodesica (Dijkstra 20px, parede inflada 28px)"
+  },
+  "anterior_dagger_r3": {
+    "fitness": 589.9511666666665,
+    "rate": 37,
+    "succ": 222,
+    "n": 600,
+    "meanTime": 28.36,
+    "id": 42,
+    "fx": 32
+  },
+  "euclidiano": {
+    "dev": {
+      "fitness": 1230.215,
+      "rate": 55,
+      "succ": 110,
+      "n": 200,
+      "meanTime": 22.73,
+      "id": 61,
+      "fx": 49
+    },
+    "test": {
+      "fitness": 1122.7425000000012,
+      "rate": 53,
+      "succ": 318,
+      "n": 600,
+      "meanTime": 22.62,
+      "id": 54.67,
+      "fx": 51.33
+    },
+    "checkpoint": {
+      "file": "neural/geodesico/checkpoints/euclidiano_v2_2026-12-16T09-08-30-646Z.json",
+      "sha256": "0e56e37cb476f403d80aeb838d28cc12f205aca0c7e1891d5ba25ea419e848bd"
+    },
+    "hist": [
+      {
+        "gen": 0,
+        "bestFit": 1116.2,
+        "bestRate": 50,
+        "meanRate": 33.85
+      },
+      {
+        "gen": 1,
+        "bestFit": 1156.3,
+        "bestRate": 50,
+        "meanRate": 27.86
+      },
+      {
+        "gen": 2,
+        "bestFit": 1215,
+        "bestRate": 54.17,
+        "meanRate": 26.56
+      },
+      {
+        "gen": 3,
+        "bestFit": 1601.2,
+        "bestRate": 70.83,
+        "meanRate": 32.03
+      },
+      {
+        "gen": 4,
+        "bestFit": 1360.4,
+        "bestRate": 62.5,
+        "meanRate": 31.38
+      },
+      {
+        "gen": 5,
+        "bestFit": 1192.3,
+        "bestRate": 50,
+        "meanRate": 29.69
+      },
+      {
+        "gen": 6,
+        "bestFit": 1372.7,
+        "bestRate": 62.5,
+        "meanRate": 29.04
+      },
+      {
+        "gen": 7,
+        "bestFit": 1423.2,
+        "bestRate": 62.5,
+        "meanRate": 34.64
+      },
+      {
+        "gen": 8,
+        "bestFit": 1493.3,
+        "bestRate": 66.67,
+        "meanRate": 27.21
+      },
+      {
+        "gen": 9,
+        "bestFit": 1493.9,
+        "bestRate": 66.67,
+        "meanRate": 32.29
+      },
+      {
+        "gen": 10,
+        "bestFit": 1305.7,
+        "bestRate": 58.33,
+        "meanRate": 29.95
+      },
+      {
+        "gen": 11,
+        "bestFit": 1723.7,
+        "bestRate": 75,
+        "meanRate": 33.85
+      },
+      {
+        "gen": 12,
+        "bestFit": 1608.9,
+        "bestRate": 70.83,
+        "meanRate": 42.32
+      },
+      {
+        "gen": 13,
+        "bestFit": 1254.7,
+        "bestRate": 54.17,
+        "meanRate": 30.99
+      },
+      {
+        "gen": 14,
+        "bestFit": 1588.8,
+        "bestRate": 70.83,
+        "meanRate": 42.84
+      },
+      {
+        "gen": 15,
+        "bestFit": 1508.7,
+        "bestRate": 66.67,
+        "meanRate": 36.46
+      },
+      {
+        "gen": 16,
+        "bestFit": 1561.8,
+        "bestRate": 66.67,
+        "meanRate": 38.93
+      },
+      {
+        "gen": 17,
+        "bestFit": 1560.2,
+        "bestRate": 66.67,
+        "meanRate": 44.92
+      },
+      {
+        "gen": 18,
+        "bestFit": 1450.5,
+        "bestRate": 66.67,
+        "meanRate": 51.3
+      },
+      {
+        "gen": 19,
+        "bestFit": 1694.6,
+        "bestRate": 79.17,
+        "meanRate": 49.35
+      },
+      {
+        "gen": 20,
+        "bestFit": 1555.3,
+        "bestRate": 66.67,
+        "meanRate": 47.14
+      },
+      {
+        "gen": 21,
+        "bestFit": 1527.5,
+        "bestRate": 70.83,
+        "meanRate": 46.09
+      },
+      {
+        "gen": 22,
+        "bestFit": 1668.5,
+        "bestRate": 75,
+        "meanRate": 45.18
+      },
+      {
+        "gen": 23,
+        "bestFit": 1275.7,
+        "bestRate": 54.17,
+        "meanRate": 40.24
+      },
+      {
+        "gen": 24,
+        "bestFit": 1476.1,
+        "bestRate": 66.67,
+        "meanRate": 47.01
+      },
+      {
+        "gen": 25,
+        "bestFit": 1691.9,
+        "bestRate": 70.83,
+        "meanRate": 48.44
+      },
+      {
+        "gen": 26,
+        "bestFit": 1466.8,
+        "bestRate": 66.67,
+        "meanRate": 45.31
+      },
+      {
+        "gen": 27,
+        "bestFit": 1650.6,
+        "bestRate": 75,
+        "meanRate": 53.25
+      },
+      {
+        "gen": 28,
+        "bestFit": 1870.3,
+        "bestRate": 83.33,
+        "meanRate": 54.56
+      },
+      {
+        "gen": 29,
+        "bestFit": 1695.1,
+        "bestRate": 75,
+        "meanRate": 58.98
+      }
+    ]
+  },
+  "geodesico": {
+    "dev": {
+      "fitness": 1734.0425000000018,
+      "rate": 80,
+      "succ": 160,
+      "n": 200,
+      "meanTime": 17.71,
+      "id": 75,
+      "fx": 85
+    },
+    "test": {
+      "fitness": 1703.679833333334,
+      "rate": 78.5,
+      "succ": 471,
+      "n": 600,
+      "meanTime": 17.91,
+      "id": 76,
+      "fx": 81
+    },
+    "checkpoint": {
+      "file": "neural/geodesico/checkpoints/geodesico_v2_2026-12-16T09-10-15-556Z.json",
+      "sha256": "71122a1e17a88d4b7f796ff07cb858213b0ada4e0146eacc4a599c52a19e857d"
+    },
+    "hist": [
+      {
+        "gen": 0,
+        "bestFit": 1062,
+        "bestRate": 50,
+        "meanRate": 33.85
+      },
+      {
+        "gen": 1,
+        "bestFit": 1061.3,
+        "bestRate": 50,
+        "meanRate": 28.78
+      },
+      {
+        "gen": 2,
+        "bestFit": 981.5,
+        "bestRate": 54.17,
+        "meanRate": 23.96
+      },
+      {
+        "gen": 3,
+        "bestFit": 1638.2,
+        "bestRate": 70.83,
+        "meanRate": 30.47
+      },
+      {
+        "gen": 4,
+        "bestFit": 1419.6,
+        "bestRate": 66.67,
+        "meanRate": 32.42
+      },
+      {
+        "gen": 5,
+        "bestFit": 1002,
+        "bestRate": 54.17,
+        "meanRate": 29.17
+      },
+      {
+        "gen": 6,
+        "bestFit": 1207.1,
+        "bestRate": 58.33,
+        "meanRate": 31.51
+      },
+      {
+        "gen": 7,
+        "bestFit": 1191.9,
+        "bestRate": 58.33,
+        "meanRate": 32.94
+      },
+      {
+        "gen": 8,
+        "bestFit": 1369.1,
+        "bestRate": 62.5,
+        "meanRate": 31.77
+      },
+      {
+        "gen": 9,
+        "bestFit": 1540,
+        "bestRate": 70.83,
+        "meanRate": 41.15
+      },
+      {
+        "gen": 10,
+        "bestFit": 1409.7,
+        "bestRate": 66.67,
+        "meanRate": 31.64
+      },
+      {
+        "gen": 11,
+        "bestFit": 1614.2,
+        "bestRate": 70.83,
+        "meanRate": 41.15
+      },
+      {
+        "gen": 12,
+        "bestFit": 1388.1,
+        "bestRate": 70.83,
+        "meanRate": 42.45
+      },
+      {
+        "gen": 13,
+        "bestFit": 1523,
+        "bestRate": 70.83,
+        "meanRate": 40.5
+      },
+      {
+        "gen": 14,
+        "bestFit": 1661.2,
+        "bestRate": 75,
+        "meanRate": 49.61
+      },
+      {
+        "gen": 15,
+        "bestFit": 1411.5,
+        "bestRate": 62.5,
+        "meanRate": 39.06
+      },
+      {
+        "gen": 16,
+        "bestFit": 1664.2,
+        "bestRate": 70.83,
+        "meanRate": 39.71
+      },
+      {
+        "gen": 17,
+        "bestFit": 1844.8,
+        "bestRate": 79.17,
+        "meanRate": 55.99
+      },
+      {
+        "gen": 18,
+        "bestFit": 1530.2,
+        "bestRate": 70.83,
+        "meanRate": 50.65
+      },
+      {
+        "gen": 19,
+        "bestFit": 1804.8,
+        "bestRate": 83.33,
+        "meanRate": 62.76
+      },
+      {
+        "gen": 20,
+        "bestFit": 2080.7,
+        "bestRate": 87.5,
+        "meanRate": 66.02
+      },
+      {
+        "gen": 21,
+        "bestFit": 1772,
+        "bestRate": 79.17,
+        "meanRate": 55.73
+      },
+      {
+        "gen": 22,
+        "bestFit": 1773.5,
+        "bestRate": 83.33,
+        "meanRate": 59.64
+      },
+      {
+        "gen": 23,
+        "bestFit": 1645.3,
+        "bestRate": 75,
+        "meanRate": 57.29
+      },
+      {
+        "gen": 24,
+        "bestFit": 2011.8,
+        "bestRate": 87.5,
+        "meanRate": 60.55
+      },
+      {
+        "gen": 25,
+        "bestFit": 1892.1,
+        "bestRate": 83.33,
+        "meanRate": 57.81
+      },
+      {
+        "gen": 26,
+        "bestFit": 1876.4,
+        "bestRate": 83.33,
+        "meanRate": 67.71
+      },
+      {
+        "gen": 27,
+        "bestFit": 1931.6,
+        "bestRate": 87.5,
+        "meanRate": 70.83
+      },
+      {
+        "gen": 28,
+        "bestFit": 1880.1,
+        "bestRate": 83.33,
+        "meanRate": 67.71
+      },
+      {
+        "gen": 29,
+        "bestFit": 2063.4,
+        "bestRate": 91.67,
+        "meanRate": 74.48
+      }
+    ]
+  },
+  "delta_pp": {
+    "geo_vs_anterior": 41.5,
+    "euc_vs_anterior": 16,
+    "geo_vs_euc": 25.5
+  }
+}

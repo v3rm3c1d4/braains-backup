@@ -1,0 +1,62 @@
+{
+ "gen001_parse_ok": true,
+ "gen": 1,
+ "stamp": "2026-12-16T22:15:09.061Z",
+ "populacao": 36,
+ "pop_unica": 36,
+ "best_na_populacao": true,
+ "best_cfg": {
+  "sizeW": 1,
+  "forceNear": 0.25,
+  "switchT": 14,
+  "finalScale": 1
+ },
+ "best_igual_baseline_v12": true,
+ "bestRes": {
+  "fitness": 889.27,
+  "pct": [
+   100,
+   100,
+   100,
+   100
+  ],
+  "counts": [
+   48,
+   48,
+   48,
+   12
+  ],
+  "ns": [
+   48,
+   48,
+   48,
+   12
+  ],
+  "grandePct": 100,
+  "centroMedio": 11.9,
+  "tempoMedio": 23.9
+ },
+ "history_gens": [
+  0,
+  1
+ ],
+ "log_contem_gen1": true,
+ "pop_mudou_gen0_gen1": true,
+ "gen003_existe": false,
+ "hashes": {
+  "checkpoints/gen000.json": "ea5b050156f51b6153ace079528780e0bf5bd1a9286c4fc00ad72207cdef00c4",
+  "checkpoints/gen001.json": "8e797b93b5f338c33e8020219540370568d5b3edc4fb2835054ac1f3f8da5e51",
+  "checkpoints/gen002.json": "774d06508ff8b696b8493ee67c62803aa487abe7d333ef0f019c0e30b16a7569",
+  "logs/treino_noturno.log": "b0c549f877af7015343dfc660be4c8b2f29147fbd26d09a287f9101a5d200281",
+  "logs/treino_noturno_resume.log": "72e8afa43ae77c02666f5ed5c5c25d219992ff69552c3e93c221829f45d96bc1",
+  "v13_motor_centro.js": "240135db49e595ee93a8ded0e673c08026681f116723386e51e5002de98884c3",
+  "worker.js": "fc9c6f95f02191ae8808e2f946a10e762be2962232fde88c5d2df88abdd07aa4",
+  "treino_noturno.js": "10ec965b4c51f240cc53f274b47802ad5b10678d82c9400bfcb10260f90c4b77"
+ },
+ "congelado": {
+  "gen001.json": "8e797b93b5f338c33e8020219540370568d5b3edc4fb2835054ac1f3f8da5e51",
+  "v13_motor_centro.js": "240135db49e595ee93a8ded0e673c08026681f116723386e51e5002de98884c3",
+  "treino_noturno.log": "b0c549f877af7015343dfc660be4c8b2f29147fbd26d09a287f9101a5d200281"
+ },
+ "nota": "VM reiniciou e matou treino/resumes; gen001 integro no disco. Processo nao rodando na auditoria. Gen2 existe mas NAO usada nesta validacao por ordem."
+}

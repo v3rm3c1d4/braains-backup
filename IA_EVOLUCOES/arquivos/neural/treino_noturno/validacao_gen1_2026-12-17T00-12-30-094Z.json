@@ -1,0 +1,200 @@
+{
+ "stamp": "2026-12-17T00:12:30.094Z",
+ "duracaoMin": 2.13,
+ "tarefa": "auditoria gen1 pos-restart VM + congelamento + validacao inedita pareada (sem gen2)",
+ "cenario": "quartos reais Two Houses JSON2018 (35x57 tile64, walls315, debris53 objetos reais), motor v13 centro<=22px, fisica lab dt1/60 AABB sem rotacao (nao Box2D); raios no visual aprovado, nao no motor headless",
+ "seeds": {
+  "base": 300000000,
+  "uso": "ineditas; treino 100M/110M/111M, gen2 112M nao usada aqui"
+ },
+ "cfgGen1": {
+  "sizeW": 1,
+  "forceNear": 0.25,
+  "switchT": 14,
+  "finalScale": 1
+ },
+ "cfgAnterior": {
+  "sizeW": 1,
+  "forceNear": 0.25,
+  "switchT": 14,
+  "finalScale": 1
+ },
+ "cfgIdentica": true,
+ "niveis": {
+  "L0": {
+   "n": 200,
+   "gen1": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "anterior": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "deltaPp": 0,
+   "deltaIc95": [
+    0,
+    0
+   ],
+   "discordantes": 0
+  },
+  "L1": {
+   "n": 200,
+   "gen1": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "anterior": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "deltaPp": 0,
+   "deltaIc95": [
+    0,
+    0
+   ],
+   "discordantes": 0
+  },
+  "L2": {
+   "n": 200,
+   "gen1": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "anterior": {
+    "ok": 200,
+    "pct": 100,
+    "ic95": [
+     98.12,
+     100
+    ]
+   },
+   "deltaPp": 0,
+   "deltaIc95": [
+    0,
+    0
+   ],
+   "discordantes": 0
+  },
+  "L3": {
+   "n": 300,
+   "gen1": {
+    "ok": 300,
+    "pct": 100,
+    "ic95": [
+     98.74,
+     100
+    ]
+   },
+   "anterior": {
+    "ok": 300,
+    "pct": 100,
+    "ic95": [
+     98.74,
+     100
+    ]
+   },
+   "deltaPp": 0,
+   "deltaIc95": [
+    0,
+    0
+   ],
+   "discordantes": 0,
+   "nota": "equipe sequencial 2 quartos <=118s (proxy, nao 2 agentes simultaneos)"
+  }
+ },
+ "centroVaoPx": {
+  "gen1": 13.05,
+  "anterior": 13.05,
+  "deltaPareadoIc95": [
+   0,
+   0
+  ]
+ },
+ "tempoS": {
+  "gen1": 24.4,
+  "anterior": 24.4,
+  "deltaPareadoIc95": [
+   0,
+   0
+  ]
+ },
+ "porQuarto": [
+  {
+   "room": 0,
+   "door": [
+    8,
+    21
+   ],
+   "n": 50,
+   "ok": 50,
+   "pct": 100,
+   "centro": 13.66,
+   "tempo": 19.89
+  },
+  {
+   "room": 1,
+   "door": [
+    23,
+    14
+   ],
+   "n": 50,
+   "ok": 50,
+   "pct": 100,
+   "centro": 13.26,
+   "tempo": 29.27
+  },
+  {
+   "room": 2,
+   "door": [
+    29,
+    42
+   ],
+   "n": 50,
+   "ok": 50,
+   "pct": 100,
+   "centro": 12.18,
+   "tempo": 18.95
+  },
+  {
+   "room": 3,
+   "door": [
+    14,
+    14
+   ],
+   "n": 50,
+   "ok": 50,
+   "pct": 100,
+   "centro": 13.12,
+   "tempo": 29.48
+  }
+ ],
+ "hashes": {
+  "gen001": "8e797b93b5f338c33e8020219540370568d5b3edc4fb2835054ac1f3f8da5e51",
+  "gen000": "ea5b050156f51b6153ace079528780e0bf5bd1a9286c4fc00ad72207cdef00c4",
+  "motorV13": "240135db49e595ee93a8ded0e673c08026681f116723386e51e5002de98884c3",
+  "worker": "fc9c6f95f02191ae8808e2f946a10e762be2962232fde88c5d2df88abdd07aa4",
+  "logOriginal": "b0c549f877af7015343dfc660be4c8b2f29147fbd26d09a287f9101a5d200281",
+  "json2018": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e"
+ }
+}

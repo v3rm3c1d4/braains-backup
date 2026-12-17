@@ -1,0 +1,30 @@
+inicio dagger_r3 (anterior mapa real 35%, norte62 sul8)
+dev inicial... {"n":200,"acertos":37,"taxa":18.5}
+coletando professor mapa real 400 eps...
+professor rollout 99.3 norte 99.3 sul 99.3 amostras 232310
+  epoch 1/8 mse=0.08425
+  epoch 2/8 mse=0.05395
+  epoch 3/8 mse=0.04642
+  epoch 4/8 mse=0.04211
+  epoch 5/8 mse=0.03918
+  epoch 6/8 mse=0.03727
+  epoch 7/8 mse=0.03592
+  epoch 8/8 mse=0.03491
+{"round":1,"trainMse":0.034906,"dataset":232310,"devGeral":16,"devNorte":30,"devSul":2,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v2_r1_2026-12-16T09-19-00-400Z.json","sha256":"8f9bd012e66606242246362f91d22789fb6cfd95a3505837212382da96ba23fc"}}
+DAgger rodada 2: aluno visita estados (beta professor=0.5)...
+ aluno rollout 85.3 norte 78.7 sul 92 amostras+ 309238
+  epoch 1/5 mse=0.05486
+  epoch 2/5 mse=0.04318
+  epoch 3/5 mse=0.03975
+  epoch 4/5 mse=0.03790
+  epoch 5/5 mse=0.03674
+{"round":2,"trainMse":0.036743,"dataset":541548,"devGeral":23.5,"devNorte":39,"devSul":8,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v2_r2_2026-12-16T09-19-58-049Z.json","sha256":"6a712154cd6b6417dcfa5ce101ad61b3cf25f8e92e0b83e4e52d413d96cc14be"}}
+DAgger rodada 3: aluno visita estados (beta professor=0.3)...
+ aluno rollout 89 norte 88 sul 90 amostras+ 299524
+  epoch 1/5 mse=0.04716
+  epoch 2/5 mse=0.04496
+  epoch 3/5 mse=0.04378
+  epoch 4/5 mse=0.04295
+  epoch 5/5 mse=0.04232
+{"round":3,"trainMse":0.04232,"dataset":841072,"devGeral":6.5,"devNorte":13,"devSul":0,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v2_r3_2026-12-16T09-21-04-644Z.json","sha256":"50180aac617ce8f05207c0d2a478c154b5eed133840468a06ad7fbf674146a6c"}}
+DAgger rodada 4: aluno visita estados (beta professor=0.15)...

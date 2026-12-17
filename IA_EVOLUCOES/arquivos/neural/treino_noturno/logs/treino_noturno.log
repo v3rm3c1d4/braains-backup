@@ -1,0 +1,5 @@
+inicio 2026-12-16T22:15:09.061Z workers 3 pop 36 gens 30
+BASELINE cfg-v12 centro<=22 {"fitness":888.44,"pct":[100,100,100,100],"counts":[200,200,200,50],"ns":[200,200,200,50],"grandePct":100,"centroMedio":13.4,"tempoMedio":24.3}
+{"gen":0,"bestFitness":888.92,"pct":[100,100,100,100],"grande":100,"centro":12.4,"tempo":24.5,"cfg":{"sizeW":1,"forceNear":0.25,"switchT":14,"finalScale":1},"mediaFitness":846.8,"decorridoMin":5.8}
+{"gen":1,"bestFitness":889.27,"pct":[100,100,100,100],"grande":100,"centro":11.9,"tempo":23.9,"cfg":{"sizeW":1,"forceNear":0.25,"switchT":14,"finalScale":1},"mediaFitness":843.4,"decorridoMin":10.6}
+{"gen":2,"bestFitness":888.96,"pct":[100,100,100,100],"grande":100,"centro":12.5,"tempo":24,"cfg":{"sizeW":1,"forceNear":0.25,"switchT":14,"finalScale":1},"mediaFitness":860.3,"decorridoMin":15.5}

@@ -1,0 +1,48 @@
+{
+ "at": "2026-12-16T17:12:40.905Z",
+ "cfg": {
+  "sizeW": 0.6,
+  "forceNear": 0.4,
+  "switchT": 18
+ },
+ "dev": {
+  "ok": 32,
+  "n": 60,
+  "pct": 53.3,
+  "moveisMexidosPorEp": 3.25,
+  "totalMoveisPorEp": 6,
+  "tamanhosQueSelaram": {
+   "3x1": 3,
+   "1x1": 26,
+   "2x1": 2,
+   "2x2": 1
+  }
+ },
+ "validacao": {
+  "atual": {
+   "ok": 100,
+   "n": 200,
+   "pct": 50,
+   "moveisMexidosPorEp": 3.3,
+   "totalMoveisPorEp": 6,
+   "tamanhosQueSelaram": {
+    "1x1": 79,
+    "2x1": 17,
+    "2x2": 1,
+    "3x1": 3
+   }
+  },
+  "anterior": {
+   "ok": 73,
+   "n": 200,
+   "pct": 36.5,
+   "moveisMexidosPorEp": 1.83,
+   "totalMoveisPorEp": 6,
+   "tamanhosQueSelaram": {
+    "2x1": 10,
+    "1x1": 63
+   }
+  }
+ },
+ "nota": "todos moveis soltos tamanhos reais debris; nenhum fixo; atual escolhe qualquer movel/troca se travar/forca cai perto porta; anterior so primeira caixa. Fisica lab, nao Box2D."
+}

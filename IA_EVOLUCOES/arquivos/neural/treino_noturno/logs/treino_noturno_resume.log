@@ -1,0 +1,6 @@
+resume 2026-12-16T23:06:55.310Z de gen 2 stamp original 2026-12-16T22:15:09.061Z workers 3 pop 36 gens 30
+BASELINE cfg-v12 centro<=22 (log original) {"fitness":888.44,"pct":[100,100,100,100],"counts":[200,200,200,50],"ns":[200,200,200,50],"grandePct":100,"centroMedio":13.4,"tempoMedio":24.3}
+resume 2026-12-16T23:35:46.505Z de gen 2 stamp original 2026-12-16T22:15:09.061Z workers 3 pop 36 gens 30
+BASELINE cfg-v12 centro<=22 (log original) {"fitness":888.44,"pct":[100,100,100,100],"counts":[200,200,200,50],"ns":[200,200,200,50],"grandePct":100,"centroMedio":13.4,"tempoMedio":24.3}
+resume 2026-12-17T00:06:13.004Z de gen 2 stamp original 2026-12-16T22:15:09.061Z workers 3 pop 36 gens 30
+BASELINE cfg-v12 centro<=22 (log original) {"fitness":888.44,"pct":[100,100,100,100],"counts":[200,200,200,50],"ns":[200,200,200,50],"grandePct":100,"centroMedio":13.4,"tempoMedio":24.3}

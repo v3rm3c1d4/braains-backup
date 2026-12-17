@@ -1,0 +1,1639 @@
+{
+ "generatedAt": "2026-12-16T10:57:35.722Z",
+ "equivalencia": {
+  "observacoesReais": 5000,
+  "tolerancia": 0,
+  "maxDiffSaidas": 0,
+  "acoesDivergentes": 0,
+  "genesDivergentes": 0,
+  "arch": [
+   27,
+   64,
+   64,
+   4
+  ]
+ },
+ "runtimeBuild": {
+  "seeds": "31000000..31000199",
+  "n": 200,
+  "successes": 189,
+  "taxa": 94.5,
+  "porOrientacao": {
+   "norte": {
+    "n": 100,
+    "success": 99,
+    "taxa": 99
+   },
+   "sul": {
+    "n": 100,
+    "success": 90,
+    "taxa": 90
+   }
+  },
+  "tempoMedioSucessoS": 29.8,
+  "comparacaoAnterior": "V7 simulador 93,8% (1000 eps, seeds 21-24M); amostra runtime distinta, nao pareada"
+ },
+ "elapsedS": 18,
+ "episodes": [
+  {
+   "seed": 31000000,
+   "orientacao": "norte",
+   "success": true,
+   "time": 74.8,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000001,
+   "orientacao": "sul",
+   "success": true,
+   "time": 31,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000002,
+   "orientacao": "norte",
+   "success": true,
+   "time": 44.8,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000003,
+   "orientacao": "sul",
+   "success": true,
+   "time": 55.4,
+   "finalDist": 42,
+   "collisions": 14
+  },
+  {
+   "seed": 31000004,
+   "orientacao": "norte",
+   "success": true,
+   "time": 63.8,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000005,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000006,
+   "orientacao": "norte",
+   "success": true,
+   "time": 13.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000007,
+   "orientacao": "sul",
+   "success": true,
+   "time": 38.7,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000008,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.9,
+   "finalDist": 42,
+   "collisions": 7
+  },
+  {
+   "seed": 31000009,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 561,
+   "collisions": 43
+  },
+  {
+   "seed": 31000010,
+   "orientacao": "norte",
+   "success": true,
+   "time": 17.4,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000011,
+   "orientacao": "sul",
+   "success": true,
+   "time": 9.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000012,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000013,
+   "orientacao": "sul",
+   "success": true,
+   "time": 32.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000014,
+   "orientacao": "norte",
+   "success": true,
+   "time": 33.8,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000015,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15.2,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000016,
+   "orientacao": "norte",
+   "success": true,
+   "time": 61,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000017,
+   "orientacao": "sul",
+   "success": true,
+   "time": 32.3,
+   "finalDist": 41,
+   "collisions": 5
+  },
+  {
+   "seed": 31000018,
+   "orientacao": "norte",
+   "success": true,
+   "time": 35.2,
+   "finalDist": 42,
+   "collisions": 9
+  },
+  {
+   "seed": 31000019,
+   "orientacao": "sul",
+   "success": true,
+   "time": 17.1,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000020,
+   "orientacao": "norte",
+   "success": true,
+   "time": 30.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000021,
+   "orientacao": "sul",
+   "success": true,
+   "time": 14.8,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000022,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.6,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000023,
+   "orientacao": "sul",
+   "success": true,
+   "time": 44.2,
+   "finalDist": 41,
+   "collisions": 390
+  },
+  {
+   "seed": 31000024,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.6,
+   "finalDist": 41,
+   "collisions": 2
+  },
+  {
+   "seed": 31000025,
+   "orientacao": "sul",
+   "success": true,
+   "time": 17.2,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000026,
+   "orientacao": "norte",
+   "success": true,
+   "time": 11.4,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000027,
+   "orientacao": "sul",
+   "success": true,
+   "time": 20.7,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000028,
+   "orientacao": "norte",
+   "success": true,
+   "time": 19.2,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000029,
+   "orientacao": "sul",
+   "success": true,
+   "time": 13.3,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000030,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.6,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000031,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 791,
+   "collisions": 3
+  },
+  {
+   "seed": 31000032,
+   "orientacao": "norte",
+   "success": true,
+   "time": 7.6,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000033,
+   "orientacao": "sul",
+   "success": true,
+   "time": 22.7,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000034,
+   "orientacao": "norte",
+   "success": true,
+   "time": 25,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000035,
+   "orientacao": "sul",
+   "success": true,
+   "time": 51.1,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000036,
+   "orientacao": "norte",
+   "success": true,
+   "time": 15.1,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000037,
+   "orientacao": "sul",
+   "success": true,
+   "time": 37.5,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000038,
+   "orientacao": "norte",
+   "success": true,
+   "time": 17.8,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000039,
+   "orientacao": "sul",
+   "success": true,
+   "time": 50.3,
+   "finalDist": 41,
+   "collisions": 11
+  },
+  {
+   "seed": 31000040,
+   "orientacao": "norte",
+   "success": true,
+   "time": 20.5,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000041,
+   "orientacao": "sul",
+   "success": true,
+   "time": 28.3,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000042,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.9,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000043,
+   "orientacao": "sul",
+   "success": true,
+   "time": 28.2,
+   "finalDist": 41,
+   "collisions": 12
+  },
+  {
+   "seed": 31000044,
+   "orientacao": "norte",
+   "success": true,
+   "time": 11.5,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000045,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 561,
+   "collisions": 132
+  },
+  {
+   "seed": 31000046,
+   "orientacao": "norte",
+   "success": true,
+   "time": 23.4,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000047,
+   "orientacao": "sul",
+   "success": true,
+   "time": 27.8,
+   "finalDist": 41,
+   "collisions": 5
+  },
+  {
+   "seed": 31000048,
+   "orientacao": "norte",
+   "success": true,
+   "time": 9.7,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000049,
+   "orientacao": "sul",
+   "success": true,
+   "time": 41.1,
+   "finalDist": 41,
+   "collisions": 4
+  },
+  {
+   "seed": 31000050,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.3,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000051,
+   "orientacao": "sul",
+   "success": true,
+   "time": 53.5,
+   "finalDist": 42,
+   "collisions": 12
+  },
+  {
+   "seed": 31000052,
+   "orientacao": "norte",
+   "success": true,
+   "time": 51.7,
+   "finalDist": 42,
+   "collisions": 6
+  },
+  {
+   "seed": 31000053,
+   "orientacao": "sul",
+   "success": true,
+   "time": 17,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000054,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.6,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000055,
+   "orientacao": "sul",
+   "success": true,
+   "time": 63.1,
+   "finalDist": 41,
+   "collisions": 12
+  },
+  {
+   "seed": 31000056,
+   "orientacao": "norte",
+   "success": true,
+   "time": 13.6,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000057,
+   "orientacao": "sul",
+   "success": true,
+   "time": 22.5,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000058,
+   "orientacao": "norte",
+   "success": true,
+   "time": 20.3,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000059,
+   "orientacao": "sul",
+   "success": true,
+   "time": 14.8,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000060,
+   "orientacao": "norte",
+   "success": true,
+   "time": 22.1,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000061,
+   "orientacao": "sul",
+   "success": true,
+   "time": 25.9,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000062,
+   "orientacao": "norte",
+   "success": true,
+   "time": 13.1,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000063,
+   "orientacao": "sul",
+   "success": true,
+   "time": 18.3,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000064,
+   "orientacao": "norte",
+   "success": true,
+   "time": 11.7,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000065,
+   "orientacao": "sul",
+   "success": true,
+   "time": 41.6,
+   "finalDist": 41,
+   "collisions": 59
+  },
+  {
+   "seed": 31000066,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000067,
+   "orientacao": "sul",
+   "success": true,
+   "time": 35.3,
+   "finalDist": 42,
+   "collisions": 7
+  },
+  {
+   "seed": 31000068,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.4,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000069,
+   "orientacao": "sul",
+   "success": true,
+   "time": 13.8,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000070,
+   "orientacao": "norte",
+   "success": true,
+   "time": 35.1,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000071,
+   "orientacao": "sul",
+   "success": true,
+   "time": 13.7,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000072,
+   "orientacao": "norte",
+   "success": true,
+   "time": 25.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000073,
+   "orientacao": "sul",
+   "success": true,
+   "time": 85.7,
+   "finalDist": 42,
+   "collisions": 15
+  },
+  {
+   "seed": 31000074,
+   "orientacao": "norte",
+   "success": true,
+   "time": 19.4,
+   "finalDist": 41,
+   "collisions": 2
+  },
+  {
+   "seed": 31000075,
+   "orientacao": "sul",
+   "success": true,
+   "time": 10.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000076,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.7,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000077,
+   "orientacao": "sul",
+   "success": true,
+   "time": 28.1,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000078,
+   "orientacao": "norte",
+   "success": true,
+   "time": 71.1,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000079,
+   "orientacao": "sul",
+   "success": true,
+   "time": 39.5,
+   "finalDist": 41,
+   "collisions": 2
+  },
+  {
+   "seed": 31000080,
+   "orientacao": "norte",
+   "success": true,
+   "time": 40.8,
+   "finalDist": 41,
+   "collisions": 6
+  },
+  {
+   "seed": 31000081,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 1011,
+   "collisions": 42
+  },
+  {
+   "seed": 31000082,
+   "orientacao": "norte",
+   "success": true,
+   "time": 20.7,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000083,
+   "orientacao": "sul",
+   "success": true,
+   "time": 62.2,
+   "finalDist": 42,
+   "collisions": 14
+  },
+  {
+   "seed": 31000084,
+   "orientacao": "norte",
+   "success": true,
+   "time": 16,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000085,
+   "orientacao": "sul",
+   "success": true,
+   "time": 47.9,
+   "finalDist": 42,
+   "collisions": 15
+  },
+  {
+   "seed": 31000086,
+   "orientacao": "norte",
+   "success": true,
+   "time": 67,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000087,
+   "orientacao": "sul",
+   "success": true,
+   "time": 16.8,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000088,
+   "orientacao": "norte",
+   "success": true,
+   "time": 13.2,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000089,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15.3,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000090,
+   "orientacao": "norte",
+   "success": true,
+   "time": 16.3,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000091,
+   "orientacao": "sul",
+   "success": true,
+   "time": 18,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000092,
+   "orientacao": "norte",
+   "success": true,
+   "time": 8.1,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000093,
+   "orientacao": "sul",
+   "success": true,
+   "time": 22.3,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000094,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.5,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000095,
+   "orientacao": "sul",
+   "success": true,
+   "time": 55.4,
+   "finalDist": 42,
+   "collisions": 12
+  },
+  {
+   "seed": 31000096,
+   "orientacao": "norte",
+   "success": true,
+   "time": 18.1,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000097,
+   "orientacao": "sul",
+   "success": true,
+   "time": 25,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000098,
+   "orientacao": "norte",
+   "success": true,
+   "time": 39.8,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000099,
+   "orientacao": "sul",
+   "success": true,
+   "time": 49,
+   "finalDist": 41,
+   "collisions": 10
+  },
+  {
+   "seed": 31000100,
+   "orientacao": "norte",
+   "success": true,
+   "time": 11.3,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000101,
+   "orientacao": "sul",
+   "success": true,
+   "time": 19.5,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000102,
+   "orientacao": "norte",
+   "success": true,
+   "time": 75.4,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000103,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 1023,
+   "collisions": 13
+  },
+  {
+   "seed": 31000104,
+   "orientacao": "norte",
+   "success": true,
+   "time": 68.2,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000105,
+   "orientacao": "sul",
+   "success": true,
+   "time": 12.4,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000106,
+   "orientacao": "norte",
+   "success": true,
+   "time": 61,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000107,
+   "orientacao": "sul",
+   "success": true,
+   "time": 44.4,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000108,
+   "orientacao": "norte",
+   "success": true,
+   "time": 29.2,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000109,
+   "orientacao": "sul",
+   "success": true,
+   "time": 9.8,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000110,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.8,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000111,
+   "orientacao": "sul",
+   "success": true,
+   "time": 14.9,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000112,
+   "orientacao": "norte",
+   "success": true,
+   "time": 23.5,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000113,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15.9,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000114,
+   "orientacao": "norte",
+   "success": true,
+   "time": 19.2,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000115,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 1131,
+   "collisions": 16
+  },
+  {
+   "seed": 31000116,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.8,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000117,
+   "orientacao": "sul",
+   "success": true,
+   "time": 16.2,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000118,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.3,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000119,
+   "orientacao": "sul",
+   "success": true,
+   "time": 14.6,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000120,
+   "orientacao": "norte",
+   "success": true,
+   "time": 29.9,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000121,
+   "orientacao": "sul",
+   "success": true,
+   "time": 23.8,
+   "finalDist": 42,
+   "collisions": 6
+  },
+  {
+   "seed": 31000122,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.3,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000123,
+   "orientacao": "sul",
+   "success": true,
+   "time": 25.2,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000124,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.5,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000125,
+   "orientacao": "sul",
+   "success": true,
+   "time": 13.9,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000126,
+   "orientacao": "norte",
+   "success": true,
+   "time": 30.3,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000127,
+   "orientacao": "sul",
+   "success": true,
+   "time": 30.4,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000128,
+   "orientacao": "norte",
+   "success": true,
+   "time": 26.5,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000129,
+   "orientacao": "sul",
+   "success": true,
+   "time": 33.5,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000130,
+   "orientacao": "norte",
+   "success": true,
+   "time": 13.8,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000131,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000132,
+   "orientacao": "norte",
+   "success": true,
+   "time": 27.7,
+   "finalDist": 41,
+   "collisions": 6
+  },
+  {
+   "seed": 31000133,
+   "orientacao": "sul",
+   "success": true,
+   "time": 24.9,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000134,
+   "orientacao": "norte",
+   "success": true,
+   "time": 24.4,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000135,
+   "orientacao": "sul",
+   "success": true,
+   "time": 25.3,
+   "finalDist": 41,
+   "collisions": 4
+  },
+  {
+   "seed": 31000136,
+   "orientacao": "norte",
+   "success": true,
+   "time": 33.2,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000137,
+   "orientacao": "sul",
+   "success": true,
+   "time": 22.4,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000138,
+   "orientacao": "norte",
+   "success": true,
+   "time": 22.2,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000139,
+   "orientacao": "sul",
+   "success": true,
+   "time": 12.2,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000140,
+   "orientacao": "norte",
+   "success": true,
+   "time": 41.7,
+   "finalDist": 42,
+   "collisions": 8
+  },
+  {
+   "seed": 31000141,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 1009,
+   "collisions": 48
+  },
+  {
+   "seed": 31000142,
+   "orientacao": "norte",
+   "success": true,
+   "time": 66.1,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000143,
+   "orientacao": "sul",
+   "success": true,
+   "time": 73.1,
+   "finalDist": 42,
+   "collisions": 13
+  },
+  {
+   "seed": 31000144,
+   "orientacao": "norte",
+   "success": true,
+   "time": 33.3,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000145,
+   "orientacao": "sul",
+   "success": true,
+   "time": 54.4,
+   "finalDist": 41,
+   "collisions": 5
+  },
+  {
+   "seed": 31000146,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.3,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000147,
+   "orientacao": "sul",
+   "success": true,
+   "time": 58.4,
+   "finalDist": 41,
+   "collisions": 11
+  },
+  {
+   "seed": 31000148,
+   "orientacao": "norte",
+   "success": true,
+   "time": 10.5,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000149,
+   "orientacao": "sul",
+   "success": true,
+   "time": 32.5,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000150,
+   "orientacao": "norte",
+   "success": true,
+   "time": 62.3,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000151,
+   "orientacao": "sul",
+   "success": true,
+   "time": 29.7,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000152,
+   "orientacao": "norte",
+   "success": true,
+   "time": 37.7,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000153,
+   "orientacao": "sul",
+   "success": true,
+   "time": 13.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000154,
+   "orientacao": "norte",
+   "success": true,
+   "time": 73.8,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000155,
+   "orientacao": "sul",
+   "success": true,
+   "time": 18,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000156,
+   "orientacao": "norte",
+   "success": true,
+   "time": 29.1,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000157,
+   "orientacao": "sul",
+   "success": true,
+   "time": 16.1,
+   "finalDist": 41,
+   "collisions": 2
+  },
+  {
+   "seed": 31000158,
+   "orientacao": "norte",
+   "success": true,
+   "time": 22.2,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000159,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 1001,
+   "collisions": 4
+  },
+  {
+   "seed": 31000160,
+   "orientacao": "norte",
+   "success": true,
+   "time": 27.2,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000161,
+   "orientacao": "sul",
+   "success": true,
+   "time": 30.6,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000162,
+   "orientacao": "norte",
+   "success": true,
+   "time": 30.6,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000163,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 561,
+   "collisions": 51
+  },
+  {
+   "seed": 31000164,
+   "orientacao": "norte",
+   "success": true,
+   "time": 32.9,
+   "finalDist": 42,
+   "collisions": 15
+  },
+  {
+   "seed": 31000165,
+   "orientacao": "sul",
+   "success": true,
+   "time": 35.1,
+   "finalDist": 41,
+   "collisions": 0
+  },
+  {
+   "seed": 31000166,
+   "orientacao": "norte",
+   "success": true,
+   "time": 14.1,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000167,
+   "orientacao": "sul",
+   "success": true,
+   "time": 36.9,
+   "finalDist": 41,
+   "collisions": 5
+  },
+  {
+   "seed": 31000168,
+   "orientacao": "norte",
+   "success": true,
+   "time": 66.2,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000169,
+   "orientacao": "sul",
+   "success": true,
+   "time": 23.1,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000170,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.1,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000171,
+   "orientacao": "sul",
+   "success": true,
+   "time": 25.2,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000172,
+   "orientacao": "norte",
+   "success": true,
+   "time": 28.3,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000173,
+   "orientacao": "sul",
+   "success": true,
+   "time": 51.2,
+   "finalDist": 41,
+   "collisions": 2
+  },
+  {
+   "seed": 31000174,
+   "orientacao": "norte",
+   "success": true,
+   "time": 23.5,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000175,
+   "orientacao": "sul",
+   "success": true,
+   "time": 49,
+   "finalDist": 42,
+   "collisions": 9
+  },
+  {
+   "seed": 31000176,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.7,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000177,
+   "orientacao": "sul",
+   "success": true,
+   "time": 48.1,
+   "finalDist": 41,
+   "collisions": 4
+  },
+  {
+   "seed": 31000178,
+   "orientacao": "norte",
+   "success": true,
+   "time": 20.4,
+   "finalDist": 42,
+   "collisions": 3
+  },
+  {
+   "seed": 31000179,
+   "orientacao": "sul",
+   "success": true,
+   "time": 26.8,
+   "finalDist": 42,
+   "collisions": 5
+  },
+  {
+   "seed": 31000180,
+   "orientacao": "norte",
+   "success": false,
+   "time": 120,
+   "finalDist": 1140,
+   "collisions": 182
+  },
+  {
+   "seed": 31000181,
+   "orientacao": "sul",
+   "success": true,
+   "time": 35.2,
+   "finalDist": 42,
+   "collisions": 9
+  },
+  {
+   "seed": 31000182,
+   "orientacao": "norte",
+   "success": true,
+   "time": 70.4,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000183,
+   "orientacao": "sul",
+   "success": true,
+   "time": 35,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000184,
+   "orientacao": "norte",
+   "success": true,
+   "time": 17.2,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000185,
+   "orientacao": "sul",
+   "success": true,
+   "time": 30.5,
+   "finalDist": 41,
+   "collisions": 1
+  },
+  {
+   "seed": 31000186,
+   "orientacao": "norte",
+   "success": true,
+   "time": 29.3,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000187,
+   "orientacao": "sul",
+   "success": true,
+   "time": 37.1,
+   "finalDist": 42,
+   "collisions": 8
+  },
+  {
+   "seed": 31000188,
+   "orientacao": "norte",
+   "success": true,
+   "time": 31.1,
+   "finalDist": 41,
+   "collisions": 3
+  },
+  {
+   "seed": 31000189,
+   "orientacao": "sul",
+   "success": true,
+   "time": 15.3,
+   "finalDist": 42,
+   "collisions": 4
+  },
+  {
+   "seed": 31000190,
+   "orientacao": "norte",
+   "success": true,
+   "time": 44.3,
+   "finalDist": 42,
+   "collisions": 1
+  },
+  {
+   "seed": 31000191,
+   "orientacao": "sul",
+   "success": true,
+   "time": 18.4,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000192,
+   "orientacao": "norte",
+   "success": true,
+   "time": 9.2,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000193,
+   "orientacao": "sul",
+   "success": true,
+   "time": 9.1,
+   "finalDist": 42,
+   "collisions": 0
+  },
+  {
+   "seed": 31000194,
+   "orientacao": "norte",
+   "success": true,
+   "time": 21.1,
+   "finalDist": 42,
+   "collisions": 2
+  },
+  {
+   "seed": 31000195,
+   "orientacao": "sul",
+   "success": true,
+   "time": 66,
+   "finalDist": 41,
+   "collisions": 20
+  },
+  {
+   "seed": 31000196,
+   "orientacao": "norte",
+   "success": true,
+   "time": 62.7,
+   "finalDist": 41,
+   "collisions": 5
+  },
+  {
+   "seed": 31000197,
+   "orientacao": "sul",
+   "success": true,
+   "time": 23.4,
+   "finalDist": 42,
+   "collisions": 7
+  },
+  {
+   "seed": 31000198,
+   "orientacao": "norte",
+   "success": true,
+   "time": 23.7,
+   "finalDist": 42,
+   "collisions": 6
+  },
+  {
+   "seed": 31000199,
+   "orientacao": "sul",
+   "success": false,
+   "time": 120,
+   "finalDist": 450,
+   "collisions": 107
+  }
+ ]
+}

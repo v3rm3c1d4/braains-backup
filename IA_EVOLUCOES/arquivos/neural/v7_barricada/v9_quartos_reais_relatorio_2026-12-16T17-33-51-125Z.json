@@ -1,0 +1,97 @@
+{
+ "at": "2026-12-16T17:33:51.125Z",
+ "fonte": "JSON jul/2018 Two Houses 35x57 tile64 walls315 debris53 posicoes/dimensoes exatas",
+ "jsonSha256": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e",
+ "spawnOriginal": {
+  "height": 200,
+  "width": 600,
+  "y": 1936,
+  "x": 722
+ },
+ "tempoPreparacaoOriginal": 118,
+ "quartosReais": [
+  {
+   "porta": [
+    8,
+    21
+   ],
+   "interiorTiles": 30
+  },
+  {
+   "porta": [
+    23,
+    14
+   ],
+   "interiorTiles": 12
+  },
+  {
+   "porta": [
+    29,
+    42
+   ],
+   "interiorTiles": 10
+  },
+  {
+   "porta": [
+    14,
+    14
+   ],
+   "interiorTiles": 9
+  }
+ ],
+ "cfgTreinada": {
+  "sizeW": 0,
+  "forceNear": 0.25,
+  "switchT": 14
+ },
+ "dev": {
+  "ok": 20,
+  "n": 40,
+  "pct": 50,
+  "tempoMedioSucesso": 24.3,
+  "porPorta": {
+   "8,21": "100 (10/10)",
+   "23,14": "100 (10/10)",
+   "29,42": "0 (0/10)",
+   "14,14": "0 (0/10)"
+  },
+  "tamanhosReaisQueSelaram": {
+   "58x58": 10,
+   "56x56": 10
+  }
+ },
+ "validacao": {
+  "atual": {
+   "ok": 100,
+   "n": 200,
+   "pct": 50,
+   "tempoMedioSucesso": 24.6,
+   "porPorta": {
+    "8,21": "100 (50/50)",
+    "23,14": "100 (50/50)",
+    "29,42": "0 (0/50)",
+    "14,14": "0 (0/50)"
+   },
+   "tamanhosReaisQueSelaram": {
+    "58x58": 50,
+    "56x56": 50
+   }
+  },
+  "anterior": {
+   "ok": 57,
+   "n": 200,
+   "pct": 28.5,
+   "tempoMedioSucesso": 22.3,
+   "porPorta": {
+    "8,21": "0 (0/50)",
+    "23,14": "100 (50/50)",
+    "29,42": "0 (0/50)",
+    "14,14": "14 (7/50)"
+   },
+   "tamanhosReaisQueSelaram": {
+    "56x56": 57
+   }
+  }
+ },
+ "nota": "Nada inventado: paredes/moveis/posicoes/tamanhos do JSON, todos soltos. Variacao so ponto dentro do spawn original + porta interna real. Fisica lab dt1/60 nao Box2D; colisao movel AABB w/h exatos (rotacao original no visual)."
+}

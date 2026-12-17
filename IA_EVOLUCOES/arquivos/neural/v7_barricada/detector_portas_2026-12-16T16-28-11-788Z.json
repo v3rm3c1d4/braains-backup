@@ -1,0 +1,417 @@
+{
+ "at": "2026-12-16T16:28:11.788Z",
+ "top": [
+  {
+   "tile": [
+    8,
+    21
+   ],
+   "x": 544,
+   "y": 1376,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": true,
+   "interiorTiles": 30,
+   "score": 100
+  },
+  {
+   "tile": [
+    23,
+    14
+   ],
+   "x": 1504,
+   "y": 928,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": true,
+   "interiorTiles": 12,
+   "score": 100
+  },
+  {
+   "tile": [
+    29,
+    42
+   ],
+   "x": 1888,
+   "y": 2720,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": true,
+   "interiorTiles": 10,
+   "score": 100
+  },
+  {
+   "tile": [
+    14,
+    14
+   ],
+   "x": 928,
+   "y": 928,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": true,
+   "interiorTiles": 9,
+   "score": 100
+  },
+  {
+   "tile": [
+    30,
+    12
+   ],
+   "x": 1952,
+   "y": 800,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": true,
+   "interiorTiles": 6,
+   "score": 80
+  },
+  {
+   "tile": [
+    17,
+    6
+   ],
+   "x": 1120,
+   "y": 416,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 3,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 45
+  },
+  {
+   "tile": [
+    27,
+    39
+   ],
+   "x": 1760,
+   "y": 2528,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 3,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 45
+  },
+  {
+   "tile": [
+    9,
+    50
+   ],
+   "x": 608,
+   "y": 3232,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 3,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 45
+  },
+  {
+   "tile": [
+    16,
+    4
+   ],
+   "x": 1056,
+   "y": 288,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    27,
+    4
+   ],
+   "x": 1760,
+   "y": 288,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    21,
+    6
+   ],
+   "x": 1376,
+   "y": 416,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    14,
+    7
+   ],
+   "x": 928,
+   "y": 480,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    18,
+    7
+   ],
+   "x": 1184,
+   "y": 480,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    21,
+    7
+   ],
+   "x": 1376,
+   "y": 480,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    18,
+    8
+   ],
+   "x": 1184,
+   "y": 544,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    7,
+    11
+   ],
+   "x": 480,
+   "y": 736,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    8,
+    11
+   ],
+   "x": 544,
+   "y": 736,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    9,
+    11
+   ],
+   "x": 608,
+   "y": 736,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    27,
+    12
+   ],
+   "x": 1760,
+   "y": 800,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    27,
+    13
+   ],
+   "x": 1760,
+   "y": 864,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    27,
+    14
+   ],
+   "x": 1760,
+   "y": 928,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    27,
+    24
+   ],
+   "x": 1760,
+   "y": 1568,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    8,
+    41
+   ],
+   "x": 544,
+   "y": 2656,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    16,
+    45
+   ],
+   "x": 1056,
+   "y": 2912,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    17,
+    45
+   ],
+   "x": 1120,
+   "y": 2912,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    22,
+    45
+   ],
+   "x": 1440,
+   "y": 2912,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    23,
+    45
+   ],
+   "x": 1504,
+   "y": 2912,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    12,
+    46
+   ],
+   "x": 800,
+   "y": 2976,
+   "pattern": "parede-nada-parede horizontal",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    10,
+    47
+   ],
+   "x": 672,
+   "y": 3040,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  },
+  {
+   "tile": [
+    11,
+    47
+   ],
+   "x": 736,
+   "y": 3040,
+   "pattern": "parede-nada-parede vertical",
+   "walls": 2,
+   "disconnects": false,
+   "interiorTiles": 0,
+   "score": 40
+  }
+ ],
+ "doors": [
+  {
+   "tile": [
+    11,
+    25
+   ],
+   "x": 736,
+   "y": 1632
+  },
+  {
+   "tile": [
+    13,
+    42
+   ],
+   "x": 864,
+   "y": 2720
+  }
+ ],
+ "ranks": [
+  0,
+  0
+ ]
+}

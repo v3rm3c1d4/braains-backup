@@ -1,0 +1,5530 @@
+{
+ "runId": "2026-12-16T08-09-17-356Z",
+ "arch": [
+  27,
+  32,
+  16,
+  4
+ ],
+ "genes": 1492,
+ "pop": 256,
+ "gens": 100,
+ "workers": 4,
+ "elite": 8,
+ "tournament": 4,
+ "crossP": 0.7,
+ "totalTrainEpisodes": 354480,
+ "durationS": 641,
+ "bestDev": {
+  "rate": 0.183,
+  "gen": 99,
+  "file": "/home/hatch/workspace/projects/braains-io/neural/checkpoints/neural_2026-12-16T08-09-17-356Z_gen099.json"
+ },
+ "history": [
+  {
+   "gen": 0,
+   "epsPerInd": 8,
+   "bestFit": 3.61,
+   "meanFit": -262.9,
+   "bestSucc": 0.125,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1241.3999999999999,
+     "time": 40.35,
+     "final": 640,
+     "rate": 0.25,
+     "meanFit": 310.3,
+     "meanTime": 10.09,
+     "meanFinal": 160
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1212.5,
+     "time": 36,
+     "final": 1319,
+     "rate": 0,
+     "meanFit": -303.1,
+     "meanTime": 9,
+     "meanFinal": 329.8
+    }
+   },
+   "elapsedS": 3,
+   "sigma": 0.291,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 2.7,
+    "aproximacao": -112.1,
+    "contato": 1.8,
+    "penalidades": -76.4
+   }
+  },
+  {
+   "gen": 1,
+   "epsPerInd": 8,
+   "bestFit": 31.35,
+   "meanFit": -249.1,
+   "bestSucc": 0.125,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1239.3999999999999,
+     "time": 33.12,
+     "final": 678,
+     "rate": 0.25,
+     "meanFit": 309.8,
+     "meanTime": 8.28,
+     "meanFinal": 169.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -988.5999999999999,
+     "time": 37.37,
+     "final": 1091,
+     "rate": 0,
+     "meanFit": -247.1,
+     "meanTime": 9.34,
+     "meanFinal": 272.8
+    }
+   },
+   "elapsedS": 6,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -4.8,
+    "aproximacao": -85.9,
+    "contato": 2.4,
+    "penalidades": -67.8
+   }
+  },
+  {
+   "gen": 2,
+   "epsPerInd": 8,
+   "bestFit": -139.53,
+   "meanFit": -262.3,
+   "bestSucc": 0,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -751.1,
+     "time": 47.6,
+     "final": 841,
+     "rate": 0,
+     "meanFit": -187.8,
+     "meanTime": 11.9,
+     "meanFinal": 210.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -365.1,
+     "time": 58,
+     "final": 995,
+     "rate": 0,
+     "meanFit": -91.3,
+     "meanTime": 14.5,
+     "meanFinal": 248.8
+    }
+   },
+   "elapsedS": 8,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 0,
+    "progresso": 28.2,
+    "aproximacao": -92,
+    "contato": 11.5,
+    "penalidades": -87.3
+   }
+  },
+  {
+   "gen": 3,
+   "epsPerInd": 8,
+   "bestFit": -16.43,
+   "meanFit": -289.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1203.3,
+     "time": 33.7,
+     "final": 717,
+     "rate": 0.25,
+     "meanFit": 300.8,
+     "meanTime": 8.43,
+     "meanFinal": 179.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1334.7,
+     "time": 36,
+     "final": 1615,
+     "rate": 0,
+     "meanFit": -333.7,
+     "meanTime": 9,
+     "meanFinal": 403.8
+    }
+   },
+   "elapsedS": 10,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -23.7,
+    "aproximacao": -119.3,
+    "contato": 2.3,
+    "penalidades": -63.2
+   }
+  },
+  {
+   "gen": 4,
+   "epsPerInd": 8,
+   "bestFit": -151.24,
+   "meanFit": -282.3,
+   "bestSucc": 0,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -584,
+     "time": 47.2,
+     "final": 818,
+     "rate": 0,
+     "meanFit": -146,
+     "meanTime": 11.8,
+     "meanFinal": 204.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -625.9,
+     "time": 47,
+     "final": 1153,
+     "rate": 0,
+     "meanFit": -156.5,
+     "meanTime": 11.75,
+     "meanFinal": 288.3
+    }
+   },
+   "elapsedS": 13,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 0,
+    "progresso": 23.6,
+    "aproximacao": -105.4,
+    "contato": 7.8,
+    "penalidades": -77.2
+   }
+  },
+  {
+   "gen": 5,
+   "epsPerInd": 8,
+   "bestFit": 26.02,
+   "meanFit": -253.2,
+   "bestSucc": 0.125,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 969.7999999999998,
+     "time": 46.02,
+     "final": 726,
+     "rate": 0.25,
+     "meanFit": 242.4,
+     "meanTime": 11.51,
+     "meanFinal": 181.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -761.5999999999999,
+     "time": 47,
+     "final": 1042,
+     "rate": 0,
+     "meanFit": -190.4,
+     "meanTime": 11.75,
+     "meanFinal": 260.5
+    }
+   },
+   "elapsedS": 15,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 11.6,
+    "aproximacao": -101.6,
+    "contato": 7.5,
+    "penalidades": -78.9
+   }
+  },
+  {
+   "gen": 6,
+   "epsPerInd": 8,
+   "bestFit": 0.55,
+   "meanFit": -274.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 986.1,
+     "time": 36.58,
+     "final": 832,
+     "rate": 0.25,
+     "meanFit": 246.5,
+     "meanTime": 9.14,
+     "meanFinal": 208
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -981.6999999999999,
+     "time": 36,
+     "final": 1059,
+     "rate": 0,
+     "meanFit": -245.4,
+     "meanTime": 9,
+     "meanFinal": 264.8
+    }
+   },
+   "elapsedS": 18,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -13,
+    "aproximacao": -114.4,
+    "contato": 2.7,
+    "penalidades": -62.3
+   }
+  },
+  {
+   "gen": 7,
+   "epsPerInd": 8,
+   "bestFit": -169.14,
+   "meanFit": -275.9,
+   "bestSucc": 0,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -566.1,
+     "time": 48.93,
+     "final": 862,
+     "rate": 0,
+     "meanFit": -141.5,
+     "meanTime": 12.23,
+     "meanFinal": 215.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -787,
+     "time": 42.28,
+     "final": 1024,
+     "rate": 0,
+     "meanFit": -196.8,
+     "meanTime": 10.57,
+     "meanFinal": 256
+    }
+   },
+   "elapsedS": 20,
+   "sigma": 0.282,
+   "compMeanBest": {
+    "entrega": 0,
+    "progresso": -15,
+    "aproximacao": -75.1,
+    "contato": 1.4,
+    "penalidades": -80.4
+   }
+  },
+  {
+   "gen": 8,
+   "epsPerInd": 8,
+   "bestFit": 106.49,
+   "meanFit": -277.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1496.8,
+     "time": 49.58,
+     "final": 605,
+     "rate": 0.25,
+     "meanFit": 374.2,
+     "meanTime": 12.39,
+     "meanFinal": 151.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -644.9,
+     "time": 50.05,
+     "final": 1173,
+     "rate": 0,
+     "meanFit": -161.2,
+     "meanTime": 12.51,
+     "meanFinal": 293.3
+    }
+   },
+   "elapsedS": 22,
+   "sigma": 0.274,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 65.8,
+    "aproximacao": -72.3,
+    "contato": 11.9,
+    "penalidades": -86.4
+   }
+  },
+  {
+   "gen": 9,
+   "epsPerInd": 8,
+   "bestFit": 27.2,
+   "meanFit": -262.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -810.3000000000001,
+     "time": 42.42,
+     "final": 945,
+     "rate": 0,
+     "meanFit": -202.6,
+     "meanTime": 10.61,
+     "meanFinal": 236.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1027.8999999999999,
+     "time": 36.45,
+     "final": 983,
+     "rate": 0.25,
+     "meanFit": 257,
+     "meanTime": 9.11,
+     "meanFinal": 245.8
+    }
+   },
+   "elapsedS": 25,
+   "dev": {
+    "fitness": -338.6,
+    "successRate": 0.025,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -14807.6,
+      "time": 1368.37,
+      "final": 10523,
+      "rate": 0.025,
+      "meanFit": -370.2,
+      "meanTime": 34.21,
+      "meanFinal": 263.1
+     },
+     "2": {
+      "n": 40,
+      "succ": 2,
+      "fit": -9926.099999999999,
+      "time": 1343.9,
+      "final": 12118,
+      "rate": 0.05,
+      "meanFit": -248.2,
+      "meanTime": 33.6,
+      "meanFinal": 302.9
+     },
+     "3": {
+      "n": 40,
+      "succ": 0,
+      "fit": -15898.599999999999,
+      "time": 1400,
+      "final": 18403,
+      "rate": 0,
+      "meanFit": -397.5,
+      "meanTime": 35,
+      "meanFinal": 460.1
+     }
+    },
+    "compMean": {
+     "entrega": 37.5,
+     "progresso": -78.1,
+     "aproximacao": -79.5,
+     "contato": 8.2,
+     "penalidades": -226.8
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen009.json",
+   "sigma": 0.274,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -11,
+    "aproximacao": -82.2,
+    "contato": 5.6,
+    "penalidades": -72.6
+   }
+  },
+  {
+   "gen": 10,
+   "epsPerInd": 8,
+   "bestFit": -99.02,
+   "meanFit": -279.2,
+   "bestSucc": 0.125,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 137.80000000000013,
+     "time": 52.2,
+     "final": 1120,
+     "rate": 0.25,
+     "meanFit": 34.5,
+     "meanTime": 13.05,
+     "meanFinal": 280
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -930,
+     "time": 36.32,
+     "final": 1397,
+     "rate": 0,
+     "meanFit": -232.5,
+     "meanTime": 9.08,
+     "meanFinal": 349.3
+    }
+   },
+   "elapsedS": 27,
+   "sigma": 0.274,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -128.2,
+    "aproximacao": -81.2,
+    "contato": 6.7,
+    "penalidades": -83.8
+   }
+  },
+  {
+   "gen": 11,
+   "epsPerInd": 8,
+   "bestFit": 116.9,
+   "meanFit": -273.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1098.6,
+     "time": 37.980000000000004,
+     "final": 1053,
+     "rate": 0,
+     "meanFit": -274.6,
+     "meanTime": 9.5,
+     "meanFinal": 263.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 2033.8000000000004,
+     "time": 62.63,
+     "final": 489,
+     "rate": 0.25,
+     "meanFit": 508.5,
+     "meanTime": 15.66,
+     "meanFinal": 122.3
+    }
+   },
+   "elapsedS": 30,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 103.2,
+    "aproximacao": -91.4,
+    "contato": 11.3,
+    "penalidades": -93.7
+   }
+  },
+  {
+   "gen": 12,
+   "epsPerInd": 8,
+   "bestFit": 45.78,
+   "meanFit": -237.8,
+   "bestSucc": 0.125,
+   "meanSucc": 0.008,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1207.4,
+     "time": 39.769999999999996,
+     "final": 642,
+     "rate": 0.25,
+     "meanFit": 301.9,
+     "meanTime": 9.94,
+     "meanFinal": 160.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -841.2,
+     "time": 38.05,
+     "final": 1274,
+     "rate": 0,
+     "meanFit": -210.3,
+     "meanTime": 9.51,
+     "meanFinal": 318.5
+    }
+   },
+   "elapsedS": 32,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": -10.1,
+    "aproximacao": -64.4,
+    "contato": 2.8,
+    "penalidades": -70
+   }
+  },
+  {
+   "gen": 13,
+   "epsPerInd": 8,
+   "bestFit": -102.64,
+   "meanFit": -262.9,
+   "bestSucc": 0,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -749.5,
+     "time": 36.08,
+     "final": 944,
+     "rate": 0,
+     "meanFit": -187.4,
+     "meanTime": 9.02,
+     "meanFinal": 236
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -71.60000000000002,
+     "time": 63.589999999999996,
+     "final": 855,
+     "rate": 0,
+     "meanFit": -17.9,
+     "meanTime": 15.9,
+     "meanFinal": 213.8
+    }
+   },
+   "elapsedS": 35,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 0,
+    "progresso": 41.7,
+    "aproximacao": -61,
+    "contato": 8.7,
+    "penalidades": -92
+   }
+  },
+  {
+   "gen": 14,
+   "epsPerInd": 8,
+   "bestFit": 13.98,
+   "meanFit": -262.2,
+   "bestSucc": 0.125,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1183.3,
+     "time": 43.3,
+     "final": 690,
+     "rate": 0.25,
+     "meanFit": 295.8,
+     "meanTime": 10.82,
+     "meanFinal": 172.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1071.5,
+     "time": 47.62,
+     "final": 933,
+     "rate": 0,
+     "meanFit": -267.9,
+     "meanTime": 11.9,
+     "meanFinal": 233.3
+    }
+   },
+   "elapsedS": 37,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 9.9,
+    "aproximacao": -95.4,
+    "contato": 3.4,
+    "penalidades": -91.4
+   }
+  },
+  {
+   "gen": 15,
+   "epsPerInd": 12,
+   "bestFit": -14.77,
+   "meanFit": -256.1,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1095.7,
+     "time": 40.88,
+     "final": 804,
+     "rate": 0.25,
+     "meanFit": 273.9,
+     "meanTime": 10.22,
+     "meanFinal": 201
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -533.2,
+     "time": 46.15,
+     "final": 985,
+     "rate": 0,
+     "meanFit": -133.3,
+     "meanTime": 11.54,
+     "meanFinal": 246.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -739.7,
+     "time": 38.49,
+     "final": 1891,
+     "rate": 0,
+     "meanFit": -184.9,
+     "meanTime": 9.62,
+     "meanFinal": 472.8
+    }
+   },
+   "elapsedS": 41,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 17.8,
+    "aproximacao": -79.3,
+    "contato": 4.7,
+    "penalidades": -83
+   }
+  },
+  {
+   "gen": 16,
+   "epsPerInd": 12,
+   "bestFit": -57.23,
+   "meanFit": -245.5,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1043.7,
+     "time": 36,
+     "final": 935,
+     "rate": 0,
+     "meanFit": -260.9,
+     "meanTime": 9,
+     "meanFinal": 233.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1120.8,
+     "time": 36,
+     "final": 1381,
+     "rate": 0,
+     "meanFit": -280.2,
+     "meanTime": 9,
+     "meanFinal": 345.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1477.7,
+     "time": 44.74,
+     "final": 1329,
+     "rate": 0.25,
+     "meanFit": 369.4,
+     "meanTime": 11.19,
+     "meanFinal": 332.3
+    }
+   },
+   "elapsedS": 45,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": -14.6,
+    "aproximacao": -97.7,
+    "contato": 5.4,
+    "penalidades": -75.4
+   }
+  },
+  {
+   "gen": 17,
+   "epsPerInd": 12,
+   "bestFit": -60.35,
+   "meanFit": -254.9,
+   "bestSucc": 0.083,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1026.3,
+     "time": 36,
+     "final": 979,
+     "rate": 0,
+     "meanFit": -256.6,
+     "meanTime": 9,
+     "meanFinal": 244.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1357.7,
+     "time": 37.03,
+     "final": 879,
+     "rate": 0.25,
+     "meanFit": 339.4,
+     "meanTime": 9.26,
+     "meanFinal": 219.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1055.6000000000001,
+     "time": 36,
+     "final": 1969,
+     "rate": 0,
+     "meanFit": -263.9,
+     "meanTime": 9,
+     "meanFinal": 492.3
+    }
+   },
+   "elapsedS": 49,
+   "sigma": 0.266,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": -12.6,
+    "aproximacao": -101.3,
+    "contato": 2,
+    "penalidades": -73.5
+   }
+  },
+  {
+   "gen": 18,
+   "epsPerInd": 12,
+   "bestFit": 177.3,
+   "meanFit": -222.4,
+   "bestSucc": 0.167,
+   "meanSucc": 0.007,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -785.5,
+     "time": 37.04,
+     "final": 912,
+     "rate": 0,
+     "meanFit": -196.4,
+     "meanTime": 9.26,
+     "meanFinal": 228
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1552.5,
+     "time": 37.9,
+     "final": 1335,
+     "rate": 0,
+     "meanFit": -388.1,
+     "meanTime": 9.47,
+     "meanFinal": 333.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 2,
+     "fit": 4465.599999999999,
+     "time": 33.32,
+     "final": 802,
+     "rate": 0.5,
+     "meanFit": 1116.4,
+     "meanTime": 8.33,
+     "meanFinal": 200.5
+    }
+   },
+   "elapsedS": 52,
+   "sigma": 0.258,
+   "compMeanBest": {
+    "entrega": 250,
+    "progresso": 74.2,
+    "aproximacao": -77.2,
+    "contato": 5.6,
+    "penalidades": -75.3
+   }
+  },
+  {
+   "gen": 19,
+   "epsPerInd": 12,
+   "bestFit": 259.77,
+   "meanFit": -239.9,
+   "bestSucc": 0.167,
+   "meanSucc": 0.005,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1084.2,
+     "time": 44.67,
+     "final": 738,
+     "rate": 0.25,
+     "meanFit": 271.1,
+     "meanTime": 11.17,
+     "meanFinal": 184.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1059.8,
+     "time": 36,
+     "final": 1047,
+     "rate": 0,
+     "meanFit": -264.9,
+     "meanTime": 9,
+     "meanFinal": 261.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 3092.8,
+     "time": 75.28999999999999,
+     "final": 815,
+     "rate": 0.25,
+     "meanFit": 773.2,
+     "meanTime": 18.82,
+     "meanFinal": 203.8
+    }
+   },
+   "elapsedS": 56,
+   "dev": {
+    "fitness": -318.38,
+    "successRate": 0.025,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -14017.999999999998,
+      "time": 1378,
+      "final": 9593,
+      "rate": 0.025,
+      "meanFit": -350.4,
+      "meanTime": 34.45,
+      "meanFinal": 239.8
+     },
+     "2": {
+      "n": 40,
+      "succ": 1,
+      "fit": -16013.3,
+      "time": 1392.02,
+      "final": 13211,
+      "rate": 0.025,
+      "meanFit": -400.3,
+      "meanTime": 34.8,
+      "meanFinal": 330.3
+     },
+     "3": {
+      "n": 40,
+      "succ": 1,
+      "fit": -8174.2,
+      "time": 1382.45,
+      "final": 16470,
+      "rate": 0.025,
+      "meanFit": -204.4,
+      "meanTime": 34.56,
+      "meanFinal": 411.8
+     }
+    },
+    "compMean": {
+     "entrega": 37.5,
+     "progresso": -44.8,
+     "aproximacao": -84.1,
+     "contato": 6.5,
+     "penalidades": -233.4
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen019.json",
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 250,
+    "progresso": 180.7,
+    "aproximacao": -90.2,
+    "contato": 12.5,
+    "penalidades": -93.1
+   }
+  },
+  {
+   "gen": 20,
+   "epsPerInd": 12,
+   "bestFit": 29.38,
+   "meanFit": -259.7,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -497.6,
+     "time": 49.75,
+     "final": 739,
+     "rate": 0,
+     "meanFit": -124.4,
+     "meanTime": 12.44,
+     "meanFinal": 184.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 625.0000000000001,
+     "time": 38.65,
+     "final": 1323,
+     "rate": 0.25,
+     "meanFit": 156.3,
+     "meanTime": 9.66,
+     "meanFinal": 330.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 225.20000000000005,
+     "time": 52.550000000000004,
+     "final": 1520,
+     "rate": 0,
+     "meanFit": 56.3,
+     "meanTime": 13.14,
+     "meanFinal": 380
+    }
+   },
+   "elapsedS": 62,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 77.7,
+    "aproximacao": -93.3,
+    "contato": 9.2,
+    "penalidades": -89.2
+   }
+  },
+  {
+   "gen": 21,
+   "epsPerInd": 12,
+   "bestFit": -57.65,
+   "meanFit": -243.5,
+   "bestSucc": 0.083,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -955.9000000000001,
+     "time": 36,
+     "final": 1003,
+     "rate": 0,
+     "meanFit": -239,
+     "meanTime": 9,
+     "meanFinal": 250.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 71.20000000000005,
+     "time": 39.650000000000006,
+     "final": 1214,
+     "rate": 0.25,
+     "meanFit": 17.8,
+     "meanTime": 9.91,
+     "meanFinal": 303.5
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 192.9,
+     "time": 54.69,
+     "final": 1391,
+     "rate": 0,
+     "meanFit": 48.2,
+     "meanTime": 13.67,
+     "meanFinal": 347.8
+    }
+   },
+   "elapsedS": 67,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": -19.8,
+    "aproximacao": -93,
+    "contato": 11.7,
+    "penalidades": -81.6
+   }
+  },
+  {
+   "gen": 22,
+   "epsPerInd": 12,
+   "bestFit": -1.31,
+   "meanFit": -261,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1364.5,
+     "time": 34.98,
+     "final": 762,
+     "rate": 0.25,
+     "meanFit": 341.1,
+     "meanTime": 8.74,
+     "meanFinal": 190.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1012.4000000000001,
+     "time": 38.63,
+     "final": 1392,
+     "rate": 0,
+     "meanFit": -253.1,
+     "meanTime": 9.66,
+     "meanFinal": 348
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -367.8,
+     "time": 63.22,
+     "final": 1527,
+     "rate": 0,
+     "meanFit": -92,
+     "meanTime": 15.8,
+     "meanFinal": 381.8
+    }
+   },
+   "elapsedS": 72,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 14.2,
+    "aproximacao": -70.2,
+    "contato": 8.9,
+    "penalidades": -79.2
+   }
+  },
+  {
+   "gen": 23,
+   "epsPerInd": 12,
+   "bestFit": -12.75,
+   "meanFit": -257.9,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -718.9,
+     "time": 38.4,
+     "final": 852,
+     "rate": 0,
+     "meanFit": -179.7,
+     "meanTime": 9.6,
+     "meanFinal": 213
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1370.3,
+     "time": 47,
+     "final": 1513,
+     "rate": 0,
+     "meanFit": -342.6,
+     "meanTime": 11.75,
+     "meanFinal": 378.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1936.1999999999998,
+     "time": 55.81999999999999,
+     "final": 1350,
+     "rate": 0.25,
+     "meanFit": 484,
+     "meanTime": 13.95,
+     "meanFinal": 337.5
+    }
+   },
+   "elapsedS": 78,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 19.6,
+    "aproximacao": -83.8,
+    "contato": 8.7,
+    "penalidades": -82.3
+   }
+  },
+  {
+   "gen": 24,
+   "epsPerInd": 12,
+   "bestFit": 33.48,
+   "meanFit": -251.4,
+   "bestSucc": 0.083,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -985.7,
+     "time": 36,
+     "final": 860,
+     "rate": 0,
+     "meanFit": -246.4,
+     "meanTime": 9,
+     "meanFinal": 215
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1455.5,
+     "time": 55.07,
+     "final": 966,
+     "rate": 0.25,
+     "meanFit": 363.9,
+     "meanTime": 13.77,
+     "meanFinal": 241.5
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -68.09999999999998,
+     "time": 47.08,
+     "final": 1402,
+     "rate": 0,
+     "meanFit": -17,
+     "meanTime": 11.77,
+     "meanFinal": 350.5
+    }
+   },
+   "elapsedS": 82,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 62.1,
+    "aproximacao": -78.5,
+    "contato": 8.9,
+    "penalidades": -84.1
+   }
+  },
+  {
+   "gen": 25,
+   "epsPerInd": 12,
+   "bestFit": 40.92,
+   "meanFit": -243.8,
+   "bestSucc": 0.083,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1031.7,
+     "time": 36,
+     "final": 940,
+     "rate": 0,
+     "meanFit": -257.9,
+     "meanTime": 9,
+     "meanFinal": 235
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -886,
+     "time": 37.269999999999996,
+     "final": 1280,
+     "rate": 0,
+     "meanFit": -221.5,
+     "meanTime": 9.32,
+     "meanFinal": 320
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 2408.7,
+     "time": 72.1,
+     "final": 913,
+     "rate": 0.25,
+     "meanFit": 602.2,
+     "meanTime": 18.02,
+     "meanFinal": 228.3
+    }
+   },
+   "elapsedS": 87,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 83.2,
+    "aproximacao": -89.1,
+    "contato": 10.5,
+    "penalidades": -88.5
+   }
+  },
+  {
+   "gen": 26,
+   "epsPerInd": 12,
+   "bestFit": -2.22,
+   "meanFit": -268.2,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1472.4,
+     "time": 45.74,
+     "final": 631,
+     "rate": 0.25,
+     "meanFit": 368.1,
+     "meanTime": 11.44,
+     "meanFinal": 157.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1249.8,
+     "time": 36,
+     "final": 1411,
+     "rate": 0,
+     "meanFit": -312.4,
+     "meanTime": 9,
+     "meanFinal": 352.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -249.3,
+     "time": 48.38,
+     "final": 1584,
+     "rate": 0,
+     "meanFit": -62.3,
+     "meanTime": 12.1,
+     "meanFinal": 396
+    }
+   },
+   "elapsedS": 92,
+   "sigma": 0.25,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 46.1,
+    "aproximacao": -98.1,
+    "contato": 5.3,
+    "penalidades": -80.5
+   }
+  },
+  {
+   "gen": 27,
+   "epsPerInd": 12,
+   "bestFit": 244.83,
+   "meanFit": -236.5,
+   "bestSucc": 0.167,
+   "meanSucc": 0.004,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1074.6,
+     "time": 47,
+     "final": 1012,
+     "rate": 0,
+     "meanFit": -268.6,
+     "meanTime": 11.75,
+     "meanFinal": 253
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -347.20000000000005,
+     "time": 65.77,
+     "final": 1028,
+     "rate": 0,
+     "meanFit": -86.8,
+     "meanTime": 16.44,
+     "meanFinal": 257
+    },
+    "3": {
+     "n": 4,
+     "succ": 2,
+     "fit": 4359.7,
+     "time": 38.099999999999994,
+     "final": 800,
+     "rate": 0.5,
+     "meanFit": 1089.9,
+     "meanTime": 9.52,
+     "meanFinal": 200
+    }
+   },
+   "elapsedS": 98,
+   "sigma": 0.4,
+   "compMeanBest": {
+    "entrega": 250,
+    "progresso": 147.6,
+    "aproximacao": -73,
+    "contato": 14.6,
+    "penalidades": -94.3
+   }
+  },
+  {
+   "gen": 28,
+   "epsPerInd": 12,
+   "bestFit": 83.76,
+   "meanFit": -246.9,
+   "bestSucc": 0.083,
+   "meanSucc": 0.004,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1519,
+     "time": 42.75,
+     "final": 634,
+     "rate": 0.25,
+     "meanFit": 379.8,
+     "meanTime": 10.69,
+     "meanFinal": 158.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -689.8000000000002,
+     "time": 48.78,
+     "final": 1237,
+     "rate": 0,
+     "meanFit": -172.5,
+     "meanTime": 12.2,
+     "meanFinal": 309.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 175.90000000000003,
+     "time": 58.089999999999996,
+     "final": 1471,
+     "rate": 0,
+     "meanFit": 44,
+     "meanTime": 14.52,
+     "meanFinal": 367.8
+    }
+   },
+   "elapsedS": 102,
+   "sigma": 0.4,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 105.5,
+    "aproximacao": -67.6,
+    "contato": 10.5,
+    "penalidades": -89.6
+   }
+  },
+  {
+   "gen": 29,
+   "epsPerInd": 12,
+   "bestFit": 78.71,
+   "meanFit": -227.3,
+   "bestSucc": 0.083,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1029.6,
+     "time": 36,
+     "final": 877,
+     "rate": 0,
+     "meanFit": -257.4,
+     "meanTime": 9,
+     "meanFinal": 219.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": 16.599999999999966,
+     "time": 47.86,
+     "final": 761,
+     "rate": 0,
+     "meanFit": 4.1,
+     "meanTime": 11.96,
+     "meanFinal": 190.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1957.5000000000002,
+     "time": 32.13,
+     "final": 1242,
+     "rate": 0.25,
+     "meanFit": 489.4,
+     "meanTime": 8.03,
+     "meanFinal": 310.5
+    }
+   },
+   "elapsedS": 107,
+   "dev": {
+    "fitness": -303.85,
+    "successRate": 0.033,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -16593.800000000003,
+      "time": 1367.9,
+      "final": 10416,
+      "rate": 0.025,
+      "meanFit": -414.8,
+      "meanTime": 34.2,
+      "meanFinal": 260.4
+     },
+     "2": {
+      "n": 40,
+      "succ": 0,
+      "fit": -19044.2,
+      "time": 1400,
+      "final": 13416,
+      "rate": 0,
+      "meanFit": -476.1,
+      "meanTime": 35,
+      "meanFinal": 335.4
+     },
+     "3": {
+      "n": 40,
+      "succ": 3,
+      "fit": -823.4999999999995,
+      "time": 1310.01,
+      "final": 14331,
+      "rate": 0.075,
+      "meanFit": -20.6,
+      "meanTime": 32.75,
+      "meanFinal": 358.3
+     }
+    },
+    "compMean": {
+     "entrega": 50,
+     "progresso": -24,
+     "aproximacao": -82.8,
+     "contato": 6.9,
+     "penalidades": -253.9
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen029.json",
+   "sigma": 0.4,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 114.6,
+    "aproximacao": -91.6,
+    "contato": 9.4,
+    "penalidades": -78.8
+   }
+  },
+  {
+   "gen": 30,
+   "epsPerInd": 12,
+   "bestFit": 352.32,
+   "meanFit": -241.5,
+   "bestSucc": 0.25,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -942.4000000000001,
+     "time": 36,
+     "final": 985,
+     "rate": 0,
+     "meanFit": -235.6,
+     "meanTime": 9,
+     "meanFinal": 246.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 866.6000000000001,
+     "time": 29.33,
+     "final": 1135,
+     "rate": 0.25,
+     "meanFit": 216.7,
+     "meanTime": 7.33,
+     "meanFinal": 283.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 2,
+     "fit": 4303.6,
+     "time": 28.7,
+     "final": 1029,
+     "rate": 0.5,
+     "meanFit": 1075.9,
+     "meanTime": 7.17,
+     "meanFinal": 257.3
+    }
+   },
+   "elapsedS": 114,
+   "sigma": 0.388,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 127.1,
+    "aproximacao": -88.9,
+    "contato": 2.6,
+    "penalidades": -63.5
+   }
+  },
+  {
+   "gen": 31,
+   "epsPerInd": 12,
+   "bestFit": -14.33,
+   "meanFit": -240.6,
+   "bestSucc": 0,
+   "meanSucc": 0,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -275.09999999999997,
+     "time": 69,
+     "final": 793,
+     "rate": 0,
+     "meanFit": -68.8,
+     "meanTime": 17.25,
+     "meanFinal": 198.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1163.1999999999998,
+     "time": 36,
+     "final": 1281,
+     "rate": 0,
+     "meanFit": -290.8,
+     "meanTime": 9,
+     "meanFinal": 320.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 1266.3,
+     "time": 62.8,
+     "final": 857,
+     "rate": 0,
+     "meanFit": 316.6,
+     "meanTime": 15.7,
+     "meanFinal": 214.3
+    }
+   },
+   "elapsedS": 119,
+   "sigma": 0.388,
+   "compMeanBest": {
+    "entrega": 0,
+    "progresso": 160.5,
+    "aproximacao": -81.6,
+    "contato": 14.4,
+    "penalidades": -107.6
+   }
+  },
+  {
+   "gen": 32,
+   "epsPerInd": 12,
+   "bestFit": 152.83,
+   "meanFit": -231.5,
+   "bestSucc": 0.083,
+   "meanSucc": 0.004,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -857.1999999999999,
+     "time": 36,
+     "final": 859,
+     "rate": 0,
+     "meanFit": -214.3,
+     "meanTime": 9,
+     "meanFinal": 214.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1643.5,
+     "time": 42.6,
+     "final": 775,
+     "rate": 0.25,
+     "meanFit": 410.9,
+     "meanTime": 10.65,
+     "meanFinal": 193.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 1047.6000000000001,
+     "time": 56.25,
+     "final": 877,
+     "rate": 0,
+     "meanFit": 261.9,
+     "meanTime": 14.06,
+     "meanFinal": 219.3
+    }
+   },
+   "elapsedS": 125,
+   "sigma": 0.388,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 177.2,
+    "aproximacao": -72.5,
+    "contato": 6.5,
+    "penalidades": -83.4
+   }
+  },
+  {
+   "gen": 33,
+   "epsPerInd": 12,
+   "bestFit": 616.79,
+   "meanFit": -232.3,
+   "bestSucc": 0.333,
+   "meanSucc": 0.004,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1036.9,
+     "time": 34.8,
+     "final": 820,
+     "rate": 0.25,
+     "meanFit": 259.2,
+     "meanTime": 8.7,
+     "meanFinal": 205
+    },
+    "2": {
+     "n": 4,
+     "succ": 3,
+     "fit": 6121.599999999999,
+     "time": 33.1,
+     "final": 435,
+     "rate": 0.75,
+     "meanFit": 1530.4,
+     "meanTime": 8.28,
+     "meanFinal": 108.8
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 242.99999999999994,
+     "time": 67.25999999999999,
+     "final": 1380,
+     "rate": 0,
+     "meanFit": 60.7,
+     "meanTime": 16.81,
+     "meanFinal": 345
+    }
+   },
+   "elapsedS": 130,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 500,
+    "progresso": 234.9,
+    "aproximacao": -47.9,
+    "contato": 14.9,
+    "penalidades": -85
+   }
+  },
+  {
+   "gen": 34,
+   "epsPerInd": 12,
+   "bestFit": -17.67,
+   "meanFit": -256.9,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -998.0999999999999,
+     "time": 36,
+     "final": 927,
+     "rate": 0,
+     "meanFit": -249.5,
+     "meanTime": 9,
+     "meanFinal": 231.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -842.6,
+     "time": 37.55,
+     "final": 1317,
+     "rate": 0,
+     "meanFit": -210.7,
+     "meanTime": 9.39,
+     "meanFinal": 329.3
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1628.6000000000001,
+     "time": 31.839999999999996,
+     "final": 1430,
+     "rate": 0.25,
+     "meanFit": 407.2,
+     "meanTime": 7.96,
+     "meanFinal": 357.5
+    }
+   },
+   "elapsedS": 135,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 12.7,
+    "aproximacao": -86.5,
+    "contato": 1.6,
+    "penalidades": -70.5
+   }
+  },
+  {
+   "gen": 35,
+   "epsPerInd": 12,
+   "bestFit": 177.04,
+   "meanFit": -249.7,
+   "bestSucc": 0.167,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 887.4,
+     "time": 44.33,
+     "final": 937,
+     "rate": 0.25,
+     "meanFit": 221.8,
+     "meanTime": 11.08,
+     "meanFinal": 234.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1030,
+     "time": 33.43,
+     "final": 1052,
+     "rate": 0.25,
+     "meanFit": 257.5,
+     "meanTime": 8.36,
+     "meanFinal": 263
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 207.09999999999997,
+     "time": 76.07,
+     "final": 1418,
+     "rate": 0,
+     "meanFit": 51.8,
+     "meanTime": 19.02,
+     "meanFinal": 354.5
+    }
+   },
+   "elapsedS": 140,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 250,
+    "progresso": 68.8,
+    "aproximacao": -60.6,
+    "contato": 14.4,
+    "penalidades": -95.6
+   }
+  },
+  {
+   "gen": 36,
+   "epsPerInd": 12,
+   "bestFit": 24.3,
+   "meanFit": -243,
+   "bestSucc": 0.083,
+   "meanSucc": 0.005,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -619.1,
+     "time": 51.67,
+     "final": 874,
+     "rate": 0,
+     "meanFit": -154.8,
+     "meanTime": 12.92,
+     "meanFinal": 218.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -631,
+     "time": 47.230000000000004,
+     "final": 970,
+     "rate": 0,
+     "meanFit": -157.8,
+     "meanTime": 11.81,
+     "meanFinal": 242.5
+    },
+    "3": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1541.6999999999998,
+     "time": 34.92,
+     "final": 1310,
+     "rate": 0.25,
+     "meanFit": 385.4,
+     "meanTime": 8.73,
+     "meanFinal": 327.5
+    }
+   },
+   "elapsedS": 145,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 20.7,
+    "aproximacao": -45.1,
+    "contato": 7.7,
+    "penalidades": -83.9
+   }
+  },
+  {
+   "gen": 37,
+   "epsPerInd": 12,
+   "bestFit": 2.5,
+   "meanFit": -216,
+   "bestSucc": 0.083,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1072.6000000000001,
+     "time": 33.78,
+     "final": 749,
+     "rate": 0.25,
+     "meanFit": 268.2,
+     "meanTime": 8.45,
+     "meanFinal": 187.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1129.6,
+     "time": 36,
+     "final": 1276,
+     "rate": 0,
+     "meanFit": -282.4,
+     "meanTime": 9,
+     "meanFinal": 319
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": 86.99999999999991,
+     "time": 40.32,
+     "final": 1506,
+     "rate": 0,
+     "meanFit": 21.7,
+     "meanTime": 10.08,
+     "meanFinal": 376.5
+    }
+   },
+   "elapsedS": 150,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": 44.7,
+    "aproximacao": -98.5,
+    "contato": 2.9,
+    "penalidades": -71.6
+   }
+  },
+  {
+   "gen": 38,
+   "epsPerInd": 12,
+   "bestFit": 339.36,
+   "meanFit": -191.8,
+   "bestSucc": 0.25,
+   "meanSucc": 0.011,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 835.5999999999999,
+     "time": 35.31,
+     "final": 812,
+     "rate": 0.25,
+     "meanFit": 208.9,
+     "meanTime": 8.83,
+     "meanFinal": 203
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -907.1000000000001,
+     "time": 46.28,
+     "final": 1006,
+     "rate": 0,
+     "meanFit": -226.8,
+     "meanTime": 11.57,
+     "meanFinal": 251.5
+    },
+    "3": {
+     "n": 4,
+     "succ": 2,
+     "fit": 4143.8,
+     "time": 33.57,
+     "final": 1010,
+     "rate": 0.5,
+     "meanFit": 1036,
+     "meanTime": 8.39,
+     "meanFinal": 252.5
+    }
+   },
+   "elapsedS": 156,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 107.2,
+    "aproximacao": -75.1,
+    "contato": 3.4,
+    "penalidades": -71.1
+   }
+  },
+  {
+   "gen": 39,
+   "epsPerInd": 12,
+   "bestFit": -80.9,
+   "meanFit": -247.8,
+   "bestSucc": 0.083,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1336.1,
+     "time": 36.089999999999996,
+     "final": 694,
+     "rate": 0.25,
+     "meanFit": 334,
+     "meanTime": 9.02,
+     "meanFinal": 173.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1163,
+     "time": 36,
+     "final": 1114,
+     "rate": 0,
+     "meanFit": -290.8,
+     "meanTime": 9,
+     "meanFinal": 278.5
+    },
+    "3": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1143.9,
+     "time": 36,
+     "final": 1877,
+     "rate": 0,
+     "meanFit": -286,
+     "meanTime": 9,
+     "meanFinal": 469.3
+    }
+   },
+   "elapsedS": 161,
+   "dev": {
+    "fitness": -451.35,
+    "successRate": 0,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 0,
+      "fit": -15390.5,
+      "time": 1400,
+      "final": 8992,
+      "rate": 0,
+      "meanFit": -384.8,
+      "meanTime": 35,
+      "meanFinal": 224.8
+     },
+     "2": {
+      "n": 40,
+      "succ": 0,
+      "fit": -19517.499999999996,
+      "time": 1400,
+      "final": 13303,
+      "rate": 0,
+      "meanFit": -487.9,
+      "meanTime": 35,
+      "meanFinal": 332.6
+     },
+     "3": {
+      "n": 40,
+      "succ": 0,
+      "fit": -19254.600000000002,
+      "time": 1400,
+      "final": 18976,
+      "rate": 0,
+      "meanFit": -481.4,
+      "meanTime": 35,
+      "meanFinal": 474.4
+     }
+    },
+    "compMean": {
+     "entrega": 0,
+     "progresso": -82.3,
+     "aproximacao": -97.6,
+     "contato": 3,
+     "penalidades": -274.4
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen039.json",
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 125,
+    "progresso": -33.7,
+    "aproximacao": -101.9,
+    "contato": 1.4,
+    "penalidades": -71.8
+   }
+  },
+  {
+   "gen": 40,
+   "epsPerInd": 16,
+   "bestFit": -8.56,
+   "meanFit": -240.8,
+   "bestSucc": 0.063,
+   "meanSucc": 0.001,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -985.5,
+     "time": 36.07,
+     "final": 964,
+     "rate": 0,
+     "meanFit": -246.4,
+     "meanTime": 9.02,
+     "meanFinal": 241
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1264.9,
+     "time": 36,
+     "final": 1450,
+     "rate": 0,
+     "meanFit": -316.2,
+     "meanTime": 9,
+     "meanFinal": 362.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2113.5000000000005,
+     "time": 109.77999999999999,
+     "final": 2868,
+     "rate": 0.125,
+     "meanFit": 264.2,
+     "meanTime": 13.72,
+     "meanFinal": 358.5
+    }
+   },
+   "elapsedS": 169,
+   "sigma": 0.376,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 55.3,
+    "aproximacao": -83.8,
+    "contato": 12.5,
+    "penalidades": -86.4
+   }
+  },
+  {
+   "gen": 41,
+   "epsPerInd": 16,
+   "bestFit": 314.1,
+   "meanFit": -224.3,
+   "bestSucc": 0.188,
+   "meanSucc": 0.004,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -896,
+     "time": 37.35,
+     "final": 949,
+     "rate": 0,
+     "meanFit": -224,
+     "meanTime": 9.34,
+     "meanFinal": 237.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1211.6,
+     "time": 36,
+     "final": 1374,
+     "rate": 0,
+     "meanFit": -302.9,
+     "meanTime": 9,
+     "meanFinal": 343.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7133.200000000001,
+     "time": 72.88,
+     "final": 1795,
+     "rate": 0.375,
+     "meanFit": 891.7,
+     "meanTime": 9.11,
+     "meanFinal": 224.4
+    }
+   },
+   "elapsedS": 176,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 174.1,
+    "aproximacao": -79.8,
+    "contato": 9.4,
+    "penalidades": -70.8
+   }
+  },
+  {
+   "gen": 42,
+   "epsPerInd": 16,
+   "bestFit": 74.13,
+   "meanFit": -221,
+   "bestSucc": 0.063,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1026.2,
+     "time": 36,
+     "final": 982,
+     "rate": 0,
+     "meanFit": -256.6,
+     "meanTime": 9,
+     "meanFinal": 245.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -822.1,
+     "time": 50.35,
+     "final": 1297,
+     "rate": 0,
+     "meanFit": -205.5,
+     "meanTime": 12.59,
+     "meanFinal": 324.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3034.3999999999996,
+     "time": 76.28999999999999,
+     "final": 2362,
+     "rate": 0.125,
+     "meanFit": 379.3,
+     "meanTime": 9.54,
+     "meanFinal": 295.3
+    }
+   },
+   "elapsedS": 183,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 117.9,
+    "aproximacao": -71.4,
+    "contato": 11.6,
+    "penalidades": -77.7
+   }
+  },
+  {
+   "gen": 43,
+   "epsPerInd": 16,
+   "bestFit": 116.57,
+   "meanFit": -228.5,
+   "bestSucc": 0.063,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -862.3000000000001,
+     "time": 36.58,
+     "final": 915,
+     "rate": 0,
+     "meanFit": -215.6,
+     "meanTime": 9.14,
+     "meanFinal": 228.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -638.6,
+     "time": 37.66,
+     "final": 972,
+     "rate": 0,
+     "meanFit": -159.7,
+     "meanTime": 9.41,
+     "meanFinal": 243
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3366.0999999999995,
+     "time": 75.48,
+     "final": 2195,
+     "rate": 0.125,
+     "meanFit": 420.8,
+     "meanTime": 9.44,
+     "meanFinal": 274.4
+    }
+   },
+   "elapsedS": 190,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 147.8,
+    "aproximacao": -53.5,
+    "contato": 8.9,
+    "penalidades": -80.3
+   }
+  },
+  {
+   "gen": 44,
+   "epsPerInd": 16,
+   "bestFit": 173.81,
+   "meanFit": -212.6,
+   "bestSucc": 0.125,
+   "meanSucc": 0.009,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1070,
+     "time": 36,
+     "final": 934,
+     "rate": 0,
+     "meanFit": -267.5,
+     "meanTime": 9,
+     "meanFinal": 233.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1183.8,
+     "time": 36,
+     "final": 1276,
+     "rate": 0,
+     "meanFit": -295.9,
+     "meanTime": 9,
+     "meanFinal": 319
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5034.7,
+     "time": 110.45,
+     "final": 2178,
+     "rate": 0.25,
+     "meanFit": 629.3,
+     "meanTime": 13.81,
+     "meanFinal": 272.3
+    }
+   },
+   "elapsedS": 196,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 151.9,
+    "aproximacao": -90.3,
+    "contato": 12.8,
+    "penalidades": -88.1
+   }
+  },
+  {
+   "gen": 45,
+   "epsPerInd": 16,
+   "bestFit": 410.86,
+   "meanFit": -202,
+   "bestSucc": 0.188,
+   "meanSucc": 0.005,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -740.5999999999999,
+     "time": 36.2,
+     "final": 840,
+     "rate": 0,
+     "meanFit": -185.1,
+     "meanTime": 9.05,
+     "meanFinal": 210
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1181.7,
+     "time": 45.1,
+     "final": 1390,
+     "rate": 0,
+     "meanFit": -295.4,
+     "meanTime": 11.28,
+     "meanFinal": 347.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 8496.099999999999,
+     "time": 71.78,
+     "final": 1178,
+     "rate": 0.375,
+     "meanFit": 1062,
+     "meanTime": 8.97,
+     "meanFinal": 147.3
+    }
+   },
+   "elapsedS": 203,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 249.4,
+    "aproximacao": -56.1,
+    "contato": 11.3,
+    "penalidades": -75
+   }
+  },
+  {
+   "gen": 46,
+   "epsPerInd": 16,
+   "bestFit": 142.17,
+   "meanFit": -223.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.005,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1085,
+     "time": 36,
+     "final": 954,
+     "rate": 0,
+     "meanFit": -271.3,
+     "meanTime": 9,
+     "meanFinal": 238.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1144.4,
+     "time": 37.2,
+     "final": 1075,
+     "rate": 0,
+     "meanFit": -286.1,
+     "meanTime": 9.3,
+     "meanFinal": 268.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 4504.1,
+     "time": 82.51,
+     "final": 2141,
+     "rate": 0.25,
+     "meanFit": 563,
+     "meanTime": 10.31,
+     "meanFinal": 267.6
+    }
+   },
+   "elapsedS": 208,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 114.9,
+    "aproximacao": -88.8,
+    "contato": 6.7,
+    "penalidades": -78.2
+   }
+  },
+  {
+   "gen": 47,
+   "epsPerInd": 16,
+   "bestFit": 172.95,
+   "meanFit": -209.2,
+   "bestSucc": 0.125,
+   "meanSucc": 0.005,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -978.7,
+     "time": 36,
+     "final": 959,
+     "rate": 0,
+     "meanFit": -244.7,
+     "meanTime": 9,
+     "meanFinal": 239.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1686.6000000000001,
+     "time": 44.52,
+     "final": 800,
+     "rate": 0.25,
+     "meanFit": 421.7,
+     "meanTime": 11.13,
+     "meanFinal": 200
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2059.3,
+     "time": 85.97,
+     "final": 2800,
+     "rate": 0.125,
+     "meanFit": 257.4,
+     "meanTime": 10.75,
+     "meanFinal": 350
+    }
+   },
+   "elapsedS": 213,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 121.7,
+    "aproximacao": -66.3,
+    "contato": 12.6,
+    "penalidades": -82.6
+   }
+  },
+  {
+   "gen": 48,
+   "epsPerInd": 16,
+   "bestFit": -4.49,
+   "meanFit": -227.2,
+   "bestSucc": 0.063,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1052,
+     "time": 36,
+     "final": 1014,
+     "rate": 0,
+     "meanFit": -263,
+     "meanTime": 9,
+     "meanFinal": 253.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1222.7,
+     "time": 36,
+     "final": 1295,
+     "rate": 0,
+     "meanFit": -305.7,
+     "meanTime": 9,
+     "meanFinal": 323.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2202.8999999999996,
+     "time": 98.27999999999999,
+     "final": 2535,
+     "rate": 0.125,
+     "meanFit": 275.4,
+     "meanTime": 12.28,
+     "meanFinal": 316.9
+    }
+   },
+   "elapsedS": 218,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 70.1,
+    "aproximacao": -88.6,
+    "contato": 10.3,
+    "penalidades": -90
+   }
+  },
+  {
+   "gen": 49,
+   "epsPerInd": 16,
+   "bestFit": 36.45,
+   "meanFit": -226.1,
+   "bestSucc": 0.063,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1208.2,
+     "time": 38.519999999999996,
+     "final": 1048,
+     "rate": 0,
+     "meanFit": -302.1,
+     "meanTime": 9.63,
+     "meanFinal": 262
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -723.9,
+     "time": 47,
+     "final": 1296,
+     "rate": 0,
+     "meanFit": -181,
+     "meanTime": 11.75,
+     "meanFinal": 324
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2515.3,
+     "time": 99.57,
+     "final": 2829,
+     "rate": 0.125,
+     "meanFit": 314.4,
+     "meanTime": 12.45,
+     "meanFinal": 353.6
+    }
+   },
+   "elapsedS": 223,
+   "dev": {
+    "fitness": -283.73,
+    "successRate": 0.033,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 0,
+      "fit": -18242.700000000004,
+      "time": 1400,
+      "final": 10080,
+      "rate": 0,
+      "meanFit": -456.1,
+      "meanTime": 35,
+      "meanFinal": 252
+     },
+     "2": {
+      "n": 40,
+      "succ": 0,
+      "fit": -19465.899999999998,
+      "time": 1400,
+      "final": 13604,
+      "rate": 0,
+      "meanFit": -486.6,
+      "meanTime": 35,
+      "meanFinal": 340.1
+     },
+     "3": {
+      "n": 40,
+      "succ": 4,
+      "fit": 3660.4999999999995,
+      "time": 1285.29,
+      "final": 13439,
+      "rate": 0.1,
+      "meanFit": 91.5,
+      "meanTime": 32.13,
+      "meanFinal": 336
+     }
+    },
+    "compMean": {
+     "entrega": 50,
+     "progresso": -4.6,
+     "aproximacao": -89.1,
+     "contato": 8.2,
+     "penalidades": -248.3
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen049.json",
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 77.8,
+    "aproximacao": -60.9,
+    "contato": 11.2,
+    "penalidades": -85.4
+   }
+  },
+  {
+   "gen": 50,
+   "epsPerInd": 16,
+   "bestFit": -48.99,
+   "meanFit": -238.9,
+   "bestSucc": 0.063,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -665,
+     "time": 47,
+     "final": 870,
+     "rate": 0,
+     "meanFit": -166.3,
+     "meanTime": 11.75,
+     "meanFinal": 217.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -759.5999999999999,
+     "time": 47.08,
+     "final": 1331,
+     "rate": 0,
+     "meanFit": -189.9,
+     "meanTime": 11.77,
+     "meanFinal": 332.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 640.6999999999999,
+     "time": 107.94,
+     "final": 3265,
+     "rate": 0.125,
+     "meanFit": 80.1,
+     "meanTime": 13.49,
+     "meanFinal": 408.1
+    }
+   },
+   "elapsedS": 229,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 17.6,
+    "aproximacao": -83.1,
+    "contato": 11,
+    "penalidades": -88.2
+   }
+  },
+  {
+   "gen": 51,
+   "epsPerInd": 16,
+   "bestFit": 274.19,
+   "meanFit": -211.7,
+   "bestSucc": 0.188,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -758,
+     "time": 36.27,
+     "final": 862,
+     "rate": 0,
+     "meanFit": -189.5,
+     "meanTime": 9.07,
+     "meanFinal": 215.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1175.7,
+     "time": 36,
+     "final": 1185,
+     "rate": 0,
+     "meanFit": -293.9,
+     "meanTime": 9,
+     "meanFinal": 296.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 6320.8,
+     "time": 81.15,
+     "final": 2126,
+     "rate": 0.375,
+     "meanFit": 790.1,
+     "meanTime": 10.14,
+     "meanFinal": 265.8
+    }
+   },
+   "elapsedS": 235,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 141.5,
+    "aproximacao": -75.7,
+    "contato": 7.2,
+    "penalidades": -80
+   }
+  },
+  {
+   "gen": 52,
+   "epsPerInd": 16,
+   "bestFit": 383.84,
+   "meanFit": -193.7,
+   "bestSucc": 0.188,
+   "meanSucc": 0.008,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1128.6,
+     "time": 31.78,
+     "final": 736,
+     "rate": 0.25,
+     "meanFit": 282.1,
+     "meanTime": 7.95,
+     "meanFinal": 184
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1903.3000000000002,
+     "time": 36.78,
+     "final": 772,
+     "rate": 0.25,
+     "meanFit": 475.8,
+     "meanTime": 9.2,
+     "meanFinal": 193
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3109.4999999999995,
+     "time": 89.17,
+     "final": 2127,
+     "rate": 0.125,
+     "meanFit": 388.7,
+     "meanTime": 11.15,
+     "meanFinal": 265.9
+    }
+   },
+   "elapsedS": 240,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 235.3,
+    "aproximacao": -66.1,
+    "contato": 9.4,
+    "penalidades": -76.1
+   }
+  },
+  {
+   "gen": 53,
+   "epsPerInd": 16,
+   "bestFit": 201.84,
+   "meanFit": -217.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1258.3999999999999,
+     "time": 32.370000000000005,
+     "final": 729,
+     "rate": 0.25,
+     "meanFit": 314.6,
+     "meanTime": 8.09,
+     "meanFinal": 182.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1300.4,
+     "time": 36,
+     "final": 1254,
+     "rate": 0,
+     "meanFit": -325.1,
+     "meanTime": 9,
+     "meanFinal": 313.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3271.400000000001,
+     "time": 83.07999999999998,
+     "final": 2283,
+     "rate": 0.125,
+     "meanFit": 408.9,
+     "meanTime": 10.38,
+     "meanFinal": 285.4
+    }
+   },
+   "elapsedS": 246,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 159.9,
+    "aproximacao": -83,
+    "contato": 10.4,
+    "penalidades": -73
+   }
+  },
+  {
+   "gen": 54,
+   "epsPerInd": 16,
+   "bestFit": 186.48,
+   "meanFit": -186.4,
+   "bestSucc": 0.125,
+   "meanSucc": 0.009,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -942.8,
+     "time": 36,
+     "final": 893,
+     "rate": 0,
+     "meanFit": -235.7,
+     "meanTime": 9,
+     "meanFinal": 223.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -876.3,
+     "time": 37.8,
+     "final": 1236,
+     "rate": 0,
+     "meanFit": -219.1,
+     "meanTime": 9.45,
+     "meanFinal": 309
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 4802.7,
+     "time": 75.51999999999998,
+     "final": 2447,
+     "rate": 0.25,
+     "meanFit": 600.3,
+     "meanTime": 9.44,
+     "meanFinal": 305.9
+    }
+   },
+   "elapsedS": 252,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 140.5,
+    "aproximacao": -77.3,
+    "contato": 7.8,
+    "penalidades": -72.1
+   }
+  },
+  {
+   "gen": 55,
+   "epsPerInd": 16,
+   "bestFit": 224.06,
+   "meanFit": -193.5,
+   "bestSucc": 0.125,
+   "meanSucc": 0.009,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1029.3000000000002,
+     "time": 36,
+     "final": 931,
+     "rate": 0,
+     "meanFit": -257.3,
+     "meanTime": 9,
+     "meanFinal": 232.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -977.8,
+     "time": 36.57,
+     "final": 1105,
+     "rate": 0,
+     "meanFit": -244.4,
+     "meanTime": 9.14,
+     "meanFinal": 276.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5592.099999999999,
+     "time": 80.09,
+     "final": 1906,
+     "rate": 0.25,
+     "meanFit": 699,
+     "meanTime": 10.01,
+     "meanFinal": 238.3
+    }
+   },
+   "elapsedS": 257,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 180,
+    "aproximacao": -80.3,
+    "contato": 8.2,
+    "penalidades": -71.3
+   }
+  },
+  {
+   "gen": 56,
+   "epsPerInd": 16,
+   "bestFit": 205.24,
+   "meanFit": -218.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -966.9000000000001,
+     "time": 36,
+     "final": 943,
+     "rate": 0,
+     "meanFit": -241.7,
+     "meanTime": 9,
+     "meanFinal": 235.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1266.8,
+     "time": 36,
+     "final": 1295,
+     "rate": 0,
+     "meanFit": -316.7,
+     "meanTime": 9,
+     "meanFinal": 323.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5517.500000000001,
+     "time": 75.61000000000001,
+     "final": 1844,
+     "rate": 0.25,
+     "meanFit": 689.7,
+     "meanTime": 9.45,
+     "meanFinal": 230.5
+    }
+   },
+   "elapsedS": 263,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 176,
+    "aproximacao": -87.1,
+    "contato": 7.2,
+    "penalidades": -78.3
+   }
+  },
+  {
+   "gen": 57,
+   "epsPerInd": 16,
+   "bestFit": 257.69,
+   "meanFit": -211,
+   "bestSucc": 0.188,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1120.2,
+     "time": 37.83,
+     "final": 930,
+     "rate": 0,
+     "meanFit": -280.1,
+     "meanTime": 9.46,
+     "meanFinal": 232.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1003.8,
+     "time": 37.75,
+     "final": 1330,
+     "rate": 0,
+     "meanFit": -250.9,
+     "meanTime": 9.44,
+     "meanFinal": 332.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 6247.099999999999,
+     "time": 83.21000000000001,
+     "final": 2319,
+     "rate": 0.375,
+     "meanFit": 780.9,
+     "meanTime": 10.4,
+     "meanFinal": 289.9
+    }
+   },
+   "elapsedS": 269,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 127,
+    "aproximacao": -75.6,
+    "contato": 8.8,
+    "penalidades": -83.8
+   }
+  },
+  {
+   "gen": 58,
+   "epsPerInd": 16,
+   "bestFit": 185.38,
+   "meanFit": -190.3,
+   "bestSucc": 0.125,
+   "meanSucc": 0.008,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1012.3,
+     "time": 36,
+     "final": 924,
+     "rate": 0,
+     "meanFit": -253.1,
+     "meanTime": 9,
+     "meanFinal": 231
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1240.6000000000001,
+     "time": 30.07,
+     "final": 848,
+     "rate": 0.25,
+     "meanFit": 310.2,
+     "meanTime": 7.52,
+     "meanFinal": 212
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2737.8,
+     "time": 80.04,
+     "final": 2747,
+     "rate": 0.125,
+     "meanFit": 342.2,
+     "meanTime": 10.01,
+     "meanFinal": 343.4
+    }
+   },
+   "elapsedS": 274,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 134.3,
+    "aproximacao": -72.2,
+    "contato": 11,
+    "penalidades": -75.3
+   }
+  },
+  {
+   "gen": 59,
+   "epsPerInd": 16,
+   "bestFit": 233.31,
+   "meanFit": -206.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1049,
+     "time": 36.78,
+     "final": 1072,
+     "rate": 0,
+     "meanFit": -262.3,
+     "meanTime": 9.2,
+     "meanFinal": 268
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": 19.400000000000034,
+     "time": 46.050000000000004,
+     "final": 762,
+     "rate": 0,
+     "meanFit": 4.9,
+     "meanTime": 11.51,
+     "meanFinal": 190.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 4762.5,
+     "time": 107.03,
+     "final": 2087,
+     "rate": 0.25,
+     "meanFit": 595.3,
+     "meanTime": 13.38,
+     "meanFinal": 260.9
+    }
+   },
+   "elapsedS": 280,
+   "dev": {
+    "fitness": -150.26,
+    "successRate": 0.083,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -15784.100000000004,
+      "time": 1369.27,
+      "final": 8973,
+      "rate": 0.025,
+      "meanFit": -394.6,
+      "meanTime": 34.23,
+      "meanFinal": 224.3
+     },
+     "2": {
+      "n": 40,
+      "succ": 1,
+      "fit": -17098.1,
+      "time": 1369.72,
+      "final": 12348,
+      "rate": 0.025,
+      "meanFit": -427.5,
+      "meanTime": 34.24,
+      "meanFinal": 308.7
+     },
+     "3": {
+      "n": 40,
+      "succ": 8,
+      "fit": 14850.500000000002,
+      "time": 1168.4199999999998,
+      "final": 11077,
+      "rate": 0.2,
+      "meanFit": 371.3,
+      "meanTime": 29.21,
+      "meanFinal": 276.9
+     }
+    },
+    "compMean": {
+     "entrega": 125,
+     "progresso": 84.1,
+     "aproximacao": -90.9,
+     "contato": 8.8,
+     "penalidades": -277.2
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen059.json",
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 191.6,
+    "aproximacao": -57.7,
+    "contato": 11.8,
+    "penalidades": -99.9
+   }
+  },
+  {
+   "gen": 60,
+   "epsPerInd": 16,
+   "bestFit": 63.11,
+   "meanFit": -220.9,
+   "bestSucc": 0.063,
+   "meanSucc": 0.002,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -926.8,
+     "time": 37.03,
+     "final": 948,
+     "rate": 0,
+     "meanFit": -231.7,
+     "meanTime": 9.26,
+     "meanFinal": 237
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1167,
+     "time": 36.019999999999996,
+     "final": 1483,
+     "rate": 0,
+     "meanFit": -291.8,
+     "meanTime": 9,
+     "meanFinal": 370.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3103.4999999999995,
+     "time": 103.18,
+     "final": 2255,
+     "rate": 0.125,
+     "meanFit": 387.9,
+     "meanTime": 12.9,
+     "meanFinal": 281.9
+    }
+   },
+   "elapsedS": 286,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 123.3,
+    "aproximacao": -79.2,
+    "contato": 10.6,
+    "penalidades": -85.3
+   }
+  },
+  {
+   "gen": 61,
+   "epsPerInd": 16,
+   "bestFit": 398.44,
+   "meanFit": -160.8,
+   "bestSucc": 0.25,
+   "meanSucc": 0.009,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1503.6999999999998,
+     "time": 49.25,
+     "final": 1299,
+     "rate": 0,
+     "meanFit": -375.9,
+     "meanTime": 12.31,
+     "meanFinal": 324.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1678.5,
+     "time": 53.980000000000004,
+     "final": 1493,
+     "rate": 0,
+     "meanFit": -419.6,
+     "meanTime": 13.5,
+     "meanFinal": 373.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9557.2,
+     "time": 100.25,
+     "final": 1200,
+     "rate": 0.5,
+     "meanFit": 1194.7,
+     "meanTime": 12.53,
+     "meanFinal": 150
+    }
+   },
+   "elapsedS": 292,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 172.7,
+    "aproximacao": -59.9,
+    "contato": 13.2,
+    "penalidades": -102.6
+   }
+  },
+  {
+   "gen": 62,
+   "epsPerInd": 16,
+   "bestFit": 206.23,
+   "meanFit": -199.5,
+   "bestSucc": 0.125,
+   "meanSucc": 0.012,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -935,
+     "time": 37.1,
+     "final": 935,
+     "rate": 0,
+     "meanFit": -233.8,
+     "meanTime": 9.28,
+     "meanFinal": 233.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1059.3,
+     "time": 38.08,
+     "final": 1427,
+     "rate": 0,
+     "meanFit": -264.8,
+     "meanTime": 9.52,
+     "meanFinal": 356.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5293.9,
+     "time": 94.86999999999999,
+     "final": 2065,
+     "rate": 0.25,
+     "meanFit": 661.7,
+     "meanTime": 11.86,
+     "meanFinal": 258.1
+    }
+   },
+   "elapsedS": 297,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 165.6,
+    "aproximacao": -68.2,
+    "contato": 10.8,
+    "penalidades": -89.4
+   }
+  },
+  {
+   "gen": 63,
+   "epsPerInd": 16,
+   "bestFit": 288.92,
+   "meanFit": -146.1,
+   "bestSucc": 0.125,
+   "meanSucc": 0.011,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1126.1999999999998,
+     "time": 31.97,
+     "final": 740,
+     "rate": 0.25,
+     "meanFit": 281.5,
+     "meanTime": 7.99,
+     "meanFinal": 185
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1282.8000000000002,
+     "time": 34.230000000000004,
+     "final": 884,
+     "rate": 0.25,
+     "meanFit": 320.7,
+     "meanTime": 8.56,
+     "meanFinal": 221
+    },
+    "3": {
+     "n": 8,
+     "succ": 0,
+     "fit": 2213.7000000000003,
+     "time": 102.21000000000001,
+     "final": 1914,
+     "rate": 0,
+     "meanFit": 276.7,
+     "meanTime": 12.78,
+     "meanFinal": 239.3
+    }
+   },
+   "elapsedS": 303,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 238.1,
+    "aproximacao": -64.2,
+    "contato": 12.7,
+    "penalidades": -85.2
+   }
+  },
+  {
+   "gen": 64,
+   "epsPerInd": 16,
+   "bestFit": 139.8,
+   "meanFit": -202.6,
+   "bestSucc": 0.063,
+   "meanSucc": 0.006,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -431.80000000000007,
+     "time": 48.55,
+     "final": 760,
+     "rate": 0,
+     "meanFit": -108,
+     "meanTime": 12.14,
+     "meanFinal": 190
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -218.79999999999998,
+     "time": 59.32,
+     "final": 756,
+     "rate": 0,
+     "meanFit": -54.7,
+     "meanTime": 14.83,
+     "meanFinal": 189
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 2887.3999999999996,
+     "time": 79.35999999999999,
+     "final": 2358,
+     "rate": 0.125,
+     "meanFit": 360.9,
+     "meanTime": 9.92,
+     "meanFinal": 294.8
+    }
+   },
+   "elapsedS": 309,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 93.8,
+    "progresso": 175.3,
+    "aproximacao": -55.3,
+    "contato": 19.8,
+    "penalidades": -93.7
+   }
+  },
+  {
+   "gen": 65,
+   "epsPerInd": 16,
+   "bestFit": 548.25,
+   "meanFit": -148.7,
+   "bestSucc": 0.313,
+   "meanSucc": 0.017,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 2,
+     "fit": 3085.7,
+     "time": 33.21,
+     "final": 531,
+     "rate": 0.5,
+     "meanFit": 771.4,
+     "meanTime": 8.3,
+     "meanFinal": 132.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1432,
+     "time": 49.2,
+     "final": 1439,
+     "rate": 0,
+     "meanFit": -358,
+     "meanTime": 12.3,
+     "meanFinal": 359.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7118.3,
+     "time": 91.24999999999999,
+     "final": 1822,
+     "rate": 0.375,
+     "meanFit": 889.8,
+     "meanTime": 11.41,
+     "meanFinal": 227.8
+    }
+   },
+   "elapsedS": 315,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 210.9,
+    "aproximacao": -57.4,
+    "contato": 16.1,
+    "penalidades": -90.1
+   }
+  },
+  {
+   "gen": 66,
+   "epsPerInd": 16,
+   "bestFit": 722.86,
+   "meanFit": -191.7,
+   "bestSucc": 0.375,
+   "meanSucc": 0.012,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -860.5,
+     "time": 44.050000000000004,
+     "final": 1009,
+     "rate": 0,
+     "meanFit": -215.1,
+     "meanTime": 11.01,
+     "meanFinal": 252.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1285.4,
+     "time": 36,
+     "final": 1510,
+     "rate": 0,
+     "meanFit": -321.4,
+     "meanTime": 9,
+     "meanFinal": 377.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 6,
+     "fit": 13711.599999999999,
+     "time": 80.47,
+     "final": 799,
+     "rate": 0.75,
+     "meanFit": 1713.9,
+     "meanTime": 10.06,
+     "meanFinal": 99.9
+    }
+   },
+   "elapsedS": 321,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 562.5,
+    "progresso": 306.4,
+    "aproximacao": -73.2,
+    "contato": 11.1,
+    "penalidades": -84
+   }
+  },
+  {
+   "gen": 67,
+   "epsPerInd": 16,
+   "bestFit": 248.39,
+   "meanFit": -172.3,
+   "bestSucc": 0.125,
+   "meanSucc": 0.012,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -772.1,
+     "time": 38.03,
+     "final": 920,
+     "rate": 0,
+     "meanFit": -193,
+     "meanTime": 9.51,
+     "meanFinal": 230
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -932.8000000000001,
+     "time": 40.12,
+     "final": 1147,
+     "rate": 0,
+     "meanFit": -233.2,
+     "meanTime": 10.03,
+     "meanFinal": 286.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5679.099999999999,
+     "time": 93.86,
+     "final": 1863,
+     "rate": 0.25,
+     "meanFit": 709.9,
+     "meanTime": 11.73,
+     "meanFinal": 232.9
+    }
+   },
+   "elapsedS": 326,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 201.3,
+    "aproximacao": -66.2,
+    "contato": 13.8,
+    "penalidades": -88
+   }
+  },
+  {
+   "gen": 68,
+   "epsPerInd": 16,
+   "bestFit": 248.06,
+   "meanFit": -187.1,
+   "bestSucc": 0.125,
+   "meanSucc": 0.008,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 977.8,
+     "time": 40.480000000000004,
+     "final": 926,
+     "rate": 0.25,
+     "meanFit": 244.4,
+     "meanTime": 10.12,
+     "meanFinal": 231.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1447.4,
+     "time": 40.08,
+     "final": 1353,
+     "rate": 0,
+     "meanFit": -361.9,
+     "meanTime": 10.02,
+     "meanFinal": 338.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 4438.5,
+     "time": 132.74,
+     "final": 1517,
+     "rate": 0.125,
+     "meanFit": 554.8,
+     "meanTime": 16.59,
+     "meanFinal": 189.6
+    }
+   },
+   "elapsedS": 332,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 218.8,
+    "aproximacao": -62.3,
+    "contato": 17,
+    "penalidades": -113
+   }
+  },
+  {
+   "gen": 69,
+   "epsPerInd": 16,
+   "bestFit": 221.89,
+   "meanFit": -187.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0.011,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -870.7,
+     "time": 36,
+     "final": 1019,
+     "rate": 0,
+     "meanFit": -217.7,
+     "meanTime": 9,
+     "meanFinal": 254.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1213.4999999999998,
+     "time": 34.24,
+     "final": 1321,
+     "rate": 0.25,
+     "meanFit": 303.4,
+     "meanTime": 8.56,
+     "meanFinal": 330.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3207.5,
+     "time": 97.87999999999998,
+     "final": 2419,
+     "rate": 0.125,
+     "meanFit": 400.9,
+     "meanTime": 12.23,
+     "meanFinal": 302.4
+    }
+   },
+   "elapsedS": 338,
+   "dev": {
+    "fitness": -249.82,
+    "successRate": 0.042,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 0,
+      "fit": -17661.200000000004,
+      "time": 1400,
+      "final": 9468,
+      "rate": 0,
+      "meanFit": -441.5,
+      "meanTime": 35,
+      "meanFinal": 236.7
+     },
+     "2": {
+      "n": 40,
+      "succ": 0,
+      "fit": -19363.999999999993,
+      "time": 1400,
+      "final": 13099,
+      "rate": 0,
+      "meanFit": -484.1,
+      "meanTime": 35,
+      "meanFinal": 327.5
+     },
+     "3": {
+      "n": 40,
+      "succ": 5,
+      "fit": 7046.800000000001,
+      "time": 1252.28,
+      "final": 12253,
+      "rate": 0.125,
+      "meanFit": 176.2,
+      "meanTime": 31.31,
+      "meanFinal": 306.3
+     }
+    },
+    "compMean": {
+     "entrega": 62.5,
+     "progresso": 38.6,
+     "aproximacao": -91.2,
+     "contato": 8.8,
+     "penalidades": -268.5
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen069.json",
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 167.5,
+    "aproximacao": -60.4,
+    "contato": 12.9,
+    "penalidades": -85.6
+   }
+  },
+  {
+   "gen": 70,
+   "epsPerInd": 16,
+   "bestFit": 221.57,
+   "meanFit": -184.7,
+   "bestSucc": 0.125,
+   "meanSucc": 0.003,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1080.3000000000002,
+     "time": 30.509999999999998,
+     "final": 767,
+     "rate": 0.25,
+     "meanFit": 270.1,
+     "meanTime": 7.63,
+     "meanFinal": 191.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -915,
+     "time": 41.42,
+     "final": 1252,
+     "rate": 0,
+     "meanFit": -228.8,
+     "meanTime": 10.36,
+     "meanFinal": 313
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3379.8,
+     "time": 97.84,
+     "final": 2101,
+     "rate": 0.125,
+     "meanFit": 422.5,
+     "meanTime": 12.23,
+     "meanFinal": 262.6
+    }
+   },
+   "elapsedS": 344,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 173.8,
+    "aproximacao": -63.3,
+    "contato": 9.3,
+    "penalidades": -85.8
+   }
+  },
+  {
+   "gen": 71,
+   "epsPerInd": 16,
+   "bestFit": 489.16,
+   "meanFit": -170.6,
+   "bestSucc": 0.25,
+   "meanSucc": 0.014,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -605.7,
+     "time": 40.92,
+     "final": 772,
+     "rate": 0,
+     "meanFit": -151.4,
+     "meanTime": 10.23,
+     "meanFinal": 193
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1624.2,
+     "time": 43.33,
+     "final": 808,
+     "rate": 0.25,
+     "meanFit": 406.1,
+     "meanTime": 10.83,
+     "meanFinal": 202
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 6808.000000000001,
+     "time": 68.72,
+     "final": 2239,
+     "rate": 0.375,
+     "meanFit": 851,
+     "meanTime": 8.59,
+     "meanFinal": 279.9
+    }
+   },
+   "elapsedS": 350,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 241.6,
+    "aproximacao": -69,
+    "contato": 12.3,
+    "penalidades": -70.8
+   }
+  },
+  {
+   "gen": 72,
+   "epsPerInd": 16,
+   "bestFit": 391.13,
+   "meanFit": -140.1,
+   "bestSucc": 0.188,
+   "meanSucc": 0.019,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 2,
+     "fit": 3076.7,
+     "time": 38.980000000000004,
+     "final": 472,
+     "rate": 0.5,
+     "meanFit": 769.2,
+     "meanTime": 9.75,
+     "meanFinal": 118
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -550.3,
+     "time": 58.88,
+     "final": 1192,
+     "rate": 0,
+     "meanFit": -137.6,
+     "meanTime": 14.72,
+     "meanFinal": 298
+    },
+    "3": {
+     "n": 8,
+     "succ": 1,
+     "fit": 3731.600000000001,
+     "time": 118.68,
+     "final": 1675,
+     "rate": 0.125,
+     "meanFit": 466.5,
+     "meanTime": 14.84,
+     "meanFinal": 209.4
+    }
+   },
+   "elapsedS": 356,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 253.8,
+    "aproximacao": -58,
+    "contato": 17.8,
+    "penalidades": -103.6
+   }
+  },
+  {
+   "gen": 73,
+   "epsPerInd": 16,
+   "bestFit": 417.86,
+   "meanFit": -117.1,
+   "bestSucc": 0.25,
+   "meanSucc": 0.033,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -982.9,
+     "time": 36,
+     "final": 879,
+     "rate": 0,
+     "meanFit": -245.7,
+     "meanTime": 9,
+     "meanFinal": 219.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1254.8999999999999,
+     "time": 36,
+     "final": 1153,
+     "rate": 0,
+     "meanFit": -313.7,
+     "meanTime": 9,
+     "meanFinal": 288.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 8923.6,
+     "time": 80.25000000000001,
+     "final": 1906,
+     "rate": 0.5,
+     "meanFit": 1115.5,
+     "meanTime": 10.03,
+     "meanFinal": 238.3
+    }
+   },
+   "elapsedS": 361,
+   "sigma": 0.485,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 200.3,
+    "aproximacao": -90.8,
+    "contato": 8.7,
+    "penalidades": -75.4
+   }
+  },
+  {
+   "gen": 74,
+   "epsPerInd": 16,
+   "bestFit": 451.75,
+   "meanFit": -165.8,
+   "bestSucc": 0.25,
+   "meanSucc": 0.013,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -778.5,
+     "time": 36.45,
+     "final": 900,
+     "rate": 0,
+     "meanFit": -194.6,
+     "meanTime": 9.11,
+     "meanFinal": 225
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1024.2,
+     "time": 36,
+     "final": 1083,
+     "rate": 0,
+     "meanFit": -256.1,
+     "meanTime": 9,
+     "meanFinal": 270.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9030.699999999999,
+     "time": 104.36999999999999,
+     "final": 1496,
+     "rate": 0.5,
+     "meanFit": 1128.8,
+     "meanTime": 13.05,
+     "meanFinal": 187
+    }
+   },
+   "elapsedS": 368,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 221.1,
+    "aproximacao": -66.1,
+    "contato": 11.7,
+    "penalidades": -90
+   }
+  },
+  {
+   "gen": 75,
+   "epsPerInd": 16,
+   "bestFit": 534.22,
+   "meanFit": -113.7,
+   "bestSucc": 0.25,
+   "meanSucc": 0.025,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1020.7,
+     "time": 36,
+     "final": 947,
+     "rate": 0,
+     "meanFit": -255.2,
+     "meanTime": 9,
+     "meanFinal": 236.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -518.3000000000001,
+     "time": 41.6,
+     "final": 1163,
+     "rate": 0,
+     "meanFit": -129.6,
+     "meanTime": 10.4,
+     "meanFinal": 290.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 10086.5,
+     "time": 74.02000000000001,
+     "final": 1133,
+     "rate": 0.5,
+     "meanFit": 1260.8,
+     "meanTime": 9.25,
+     "meanFinal": 141.6
+    }
+   },
+   "elapsedS": 375,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 309.4,
+    "aproximacao": -78.6,
+    "contato": 9.1,
+    "penalidades": -80.7
+   }
+  },
+  {
+   "gen": 76,
+   "epsPerInd": 16,
+   "bestFit": 481.74,
+   "meanFit": -146.8,
+   "bestSucc": 0.25,
+   "meanSucc": 0.015,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -603.4,
+     "time": 40.4,
+     "final": 853,
+     "rate": 0,
+     "meanFit": -150.8,
+     "meanTime": 10.1,
+     "meanFinal": 213.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1210.8,
+     "time": 36,
+     "final": 1118,
+     "rate": 0,
+     "meanFit": -302.7,
+     "meanTime": 9,
+     "meanFinal": 279.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9522,
+     "time": 84.64,
+     "final": 1365,
+     "rate": 0.5,
+     "meanFit": 1190.3,
+     "meanTime": 10.58,
+     "meanFinal": 170.6
+    }
+   },
+   "elapsedS": 382,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 248.7,
+    "aproximacao": -74,
+    "contato": 12.5,
+    "penalidades": -80.5
+   }
+  },
+  {
+   "gen": 77,
+   "epsPerInd": 16,
+   "bestFit": 381.81,
+   "meanFit": -129.6,
+   "bestSucc": 0.188,
+   "meanSucc": 0.018,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -735.9,
+     "time": 38.3,
+     "final": 836,
+     "rate": 0,
+     "meanFit": -184,
+     "meanTime": 9.57,
+     "meanFinal": 209
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1192.7,
+     "time": 36,
+     "final": 1115,
+     "rate": 0,
+     "meanFit": -298.2,
+     "meanTime": 9,
+     "meanFinal": 278.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 8037.5,
+     "time": 97.76999999999998,
+     "final": 1504,
+     "rate": 0.375,
+     "meanFit": 1004.7,
+     "meanTime": 12.22,
+     "meanFinal": 188
+    }
+   },
+   "elapsedS": 388,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 257.5,
+    "aproximacao": -80.5,
+    "contato": 11.8,
+    "penalidades": -88.2
+   }
+  },
+  {
+   "gen": 78,
+   "epsPerInd": 16,
+   "bestFit": 231.64,
+   "meanFit": -140,
+   "bestSucc": 0.125,
+   "meanSucc": 0.014,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1005,
+     "time": 36,
+     "final": 923,
+     "rate": 0,
+     "meanFit": -251.3,
+     "meanTime": 9,
+     "meanFinal": 230.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 2,
+     "fit": 3320.7000000000003,
+     "time": 30.4,
+     "final": 592,
+     "rate": 0.5,
+     "meanFit": 830.2,
+     "meanTime": 7.6,
+     "meanFinal": 148
+    },
+    "3": {
+     "n": 8,
+     "succ": 0,
+     "fit": 1390.6,
+     "time": 88.48,
+     "final": 2439,
+     "rate": 0,
+     "meanFit": 173.8,
+     "meanTime": 11.06,
+     "meanFinal": 304.9
+    }
+   },
+   "elapsedS": 395,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 183.9,
+    "aproximacao": -70.8,
+    "contato": 11.6,
+    "penalidades": -80.5
+   }
+  },
+  {
+   "gen": 79,
+   "epsPerInd": 16,
+   "bestFit": 312.95,
+   "meanFit": -145.5,
+   "bestSucc": 0.188,
+   "meanSucc": 0.023,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -836.7,
+     "time": 37.63,
+     "final": 959,
+     "rate": 0,
+     "meanFit": -209.2,
+     "meanTime": 9.41,
+     "meanFinal": 239.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1226.6,
+     "time": 36,
+     "final": 1409,
+     "rate": 0,
+     "meanFit": -306.6,
+     "meanTime": 9,
+     "meanFinal": 352.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7070.5,
+     "time": 99.58,
+     "final": 1682,
+     "rate": 0.375,
+     "meanFit": 883.8,
+     "meanTime": 12.45,
+     "meanFinal": 210.3
+    }
+   },
+   "elapsedS": 402,
+   "dev": {
+    "fitness": -18.99,
+    "successRate": 0.117,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -13592.499999999998,
+      "time": 1368.25,
+      "final": 8951,
+      "rate": 0.025,
+      "meanFit": -339.8,
+      "meanTime": 34.21,
+      "meanFinal": 223.8
+     },
+     "2": {
+      "n": 40,
+      "succ": 0,
+      "fit": -17745.2,
+      "time": 1400,
+      "final": 12728,
+      "rate": 0,
+      "meanFit": -443.6,
+      "meanTime": 35,
+      "meanFinal": 318.2
+     },
+     "3": {
+      "n": 40,
+      "succ": 13,
+      "fit": 29058.600000000002,
+      "time": 1040.29,
+      "final": 8830,
+      "rate": 0.325,
+      "meanFit": 726.5,
+      "meanTime": 26.01,
+      "meanFinal": 220.8
+     }
+    },
+    "compMean": {
+     "entrega": 175,
+     "progresso": 119.5,
+     "aproximacao": -85.4,
+     "contato": 7.3,
+     "penalidades": -235.4
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen079.json",
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 188.7,
+    "aproximacao": -78,
+    "contato": 10.8,
+    "penalidades": -89.8
+   }
+  },
+  {
+   "gen": 80,
+   "epsPerInd": 16,
+   "bestFit": 482.86,
+   "meanFit": -172.1,
+   "bestSucc": 0.25,
+   "meanSucc": 0.009,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1048.4,
+     "time": 36,
+     "final": 921,
+     "rate": 0,
+     "meanFit": -262.1,
+     "meanTime": 9,
+     "meanFinal": 230.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -936,
+     "time": 38.58,
+     "final": 1150,
+     "rate": 0,
+     "meanFit": -234,
+     "meanTime": 9.64,
+     "meanFinal": 287.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9710.2,
+     "time": 94.08999999999999,
+     "final": 1476,
+     "rate": 0.5,
+     "meanFit": 1213.8,
+     "meanTime": 11.76,
+     "meanFinal": 184.5
+    }
+   },
+   "elapsedS": 411,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 261.9,
+    "aproximacao": -83.6,
+    "contato": 11.1,
+    "penalidades": -81.6
+   }
+  },
+  {
+   "gen": 81,
+   "epsPerInd": 16,
+   "bestFit": 471.88,
+   "meanFit": -99.6,
+   "bestSucc": 0.188,
+   "meanSucc": 0.024,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1036.5,
+     "time": 36,
+     "final": 958,
+     "rate": 0,
+     "meanFit": -259.1,
+     "meanTime": 9,
+     "meanFinal": 239.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": 334.19999999999993,
+     "time": 45.91,
+     "final": 854,
+     "rate": 0,
+     "meanFit": 83.5,
+     "meanTime": 11.48,
+     "meanFinal": 213.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 8252.3,
+     "time": 122.72000000000001,
+     "final": 1235,
+     "rate": 0.375,
+     "meanFit": 1031.5,
+     "meanTime": 15.34,
+     "meanFinal": 154.4
+    }
+   },
+   "elapsedS": 419,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 348.7,
+    "aproximacao": -73.3,
+    "contato": 14.8,
+    "penalidades": -99.7
+   }
+  },
+  {
+   "gen": 82,
+   "epsPerInd": 16,
+   "bestFit": 442.44,
+   "meanFit": -133.5,
+   "bestSucc": 0.25,
+   "meanSucc": 0.018,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 985.3000000000001,
+     "time": 31.119999999999997,
+     "final": 822,
+     "rate": 0.25,
+     "meanFit": 246.3,
+     "meanTime": 7.78,
+     "meanFinal": 205.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1304.2,
+     "time": 36,
+     "final": 1439,
+     "rate": 0,
+     "meanFit": -326.1,
+     "meanTime": 9,
+     "meanFinal": 359.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7398,
+     "time": 77.28,
+     "final": 1742,
+     "rate": 0.375,
+     "meanFit": 924.8,
+     "meanTime": 9.66,
+     "meanFinal": 217.8
+    }
+   },
+   "elapsedS": 429,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 212.4,
+    "aproximacao": -81.9,
+    "contato": 12.2,
+    "penalidades": -75.3
+   }
+  },
+  {
+   "gen": 83,
+   "epsPerInd": 16,
+   "bestFit": 606.13,
+   "meanFit": -147.8,
+   "bestSucc": 0.313,
+   "meanSucc": 0.014,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1030.1,
+     "time": 36,
+     "final": 1017,
+     "rate": 0,
+     "meanFit": -257.5,
+     "meanTime": 9,
+     "meanFinal": 254.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1335.3,
+     "time": 37.32,
+     "final": 1349,
+     "rate": 0,
+     "meanFit": -333.8,
+     "meanTime": 9.33,
+     "meanFinal": 337.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 5,
+     "fit": 12063.5,
+     "time": 107.7,
+     "final": 1151,
+     "rate": 0.625,
+     "meanFit": 1507.9,
+     "meanTime": 13.46,
+     "meanFinal": 143.9
+    }
+   },
+   "elapsedS": 437,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 296.5,
+    "aproximacao": -81.5,
+    "contato": 14,
+    "penalidades": -91.7
+   }
+  },
+  {
+   "gen": 84,
+   "epsPerInd": 16,
+   "bestFit": 409.24,
+   "meanFit": -128,
+   "bestSucc": 0.25,
+   "meanSucc": 0.029,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1400.1999999999998,
+     "time": 43.6,
+     "final": 1198,
+     "rate": 0,
+     "meanFit": -350,
+     "meanTime": 10.9,
+     "meanFinal": 299.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1285.3000000000002,
+     "time": 55.7,
+     "final": 1376,
+     "rate": 0,
+     "meanFit": -321.3,
+     "meanTime": 13.93,
+     "meanFinal": 344
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9233.4,
+     "time": 73.82000000000001,
+     "final": 1666,
+     "rate": 0.5,
+     "meanFit": 1154.2,
+     "meanTime": 9.23,
+     "meanFinal": 208.3
+    }
+   },
+   "elapsedS": 446,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 169.6,
+    "aproximacao": -66.3,
+    "contato": 14.8,
+    "penalidades": -83.8
+   }
+  },
+  {
+   "gen": 85,
+   "epsPerInd": 16,
+   "bestFit": 509.92,
+   "meanFit": -86,
+   "bestSucc": 0.25,
+   "meanSucc": 0.013,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -595.8000000000001,
+     "time": 42.45,
+     "final": 830,
+     "rate": 0,
+     "meanFit": -149,
+     "meanTime": 10.61,
+     "meanFinal": 207.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -582.2,
+     "time": 42.379999999999995,
+     "final": 977,
+     "rate": 0,
+     "meanFit": -145.6,
+     "meanTime": 10.59,
+     "meanFinal": 244.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9336.699999999999,
+     "time": 93.12,
+     "final": 1465,
+     "rate": 0.5,
+     "meanFit": 1167.1,
+     "meanTime": 11.64,
+     "meanFinal": 183.1
+    }
+   },
+   "elapsedS": 456,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 274.1,
+    "aproximacao": -64.6,
+    "contato": 11.1,
+    "penalidades": -85.6
+   }
+  },
+  {
+   "gen": 86,
+   "epsPerInd": 16,
+   "bestFit": 202.76,
+   "meanFit": -144.2,
+   "bestSucc": 0.125,
+   "meanSucc": 0.012,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -962,
+     "time": 36,
+     "final": 979,
+     "rate": 0,
+     "meanFit": -240.5,
+     "meanTime": 9,
+     "meanFinal": 244.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1162.3000000000002,
+     "time": 36.8,
+     "final": 1137,
+     "rate": 0,
+     "meanFit": -290.6,
+     "meanTime": 9.2,
+     "meanFinal": 284.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 2,
+     "fit": 5368.5,
+     "time": 90.78,
+     "final": 1935,
+     "rate": 0.25,
+     "meanFit": 671.1,
+     "meanTime": 11.35,
+     "meanFinal": 241.9
+    }
+   },
+   "elapsedS": 464,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 187.5,
+    "progresso": 165.2,
+    "aproximacao": -74.3,
+    "contato": 12.2,
+    "penalidades": -87.9
+   }
+  },
+  {
+   "gen": 87,
+   "epsPerInd": 16,
+   "bestFit": 519.37,
+   "meanFit": -74,
+   "bestSucc": 0.25,
+   "meanSucc": 0.033,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1017.0999999999999,
+     "time": 29.72,
+     "final": 738,
+     "rate": 0.25,
+     "meanFit": 254.3,
+     "meanTime": 7.43,
+     "meanFinal": 184.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1135,
+     "time": 36,
+     "final": 1341,
+     "rate": 0,
+     "meanFit": -283.8,
+     "meanTime": 9,
+     "meanFinal": 335.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 8427.899999999998,
+     "time": 81.49000000000001,
+     "final": 1320,
+     "rate": 0.375,
+     "meanFit": 1053.5,
+     "meanTime": 10.19,
+     "meanFinal": 165
+    }
+   },
+   "elapsedS": 479,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 286.3,
+    "aproximacao": -76.9,
+    "contato": 8.5,
+    "penalidades": -73.5
+   }
+  },
+  {
+   "gen": 88,
+   "epsPerInd": 16,
+   "bestFit": 292.15,
+   "meanFit": -105,
+   "bestSucc": 0.188,
+   "meanSucc": 0.022,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1203.4,
+     "time": 36.82,
+     "final": 1054,
+     "rate": 0,
+     "meanFit": -300.9,
+     "meanTime": 9.21,
+     "meanFinal": 263.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1323.3,
+     "time": 47.31999999999999,
+     "final": 1292,
+     "rate": 0,
+     "meanFit": -330.8,
+     "meanTime": 11.83,
+     "meanFinal": 323
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7201.099999999999,
+     "time": 65.26,
+     "final": 1833,
+     "rate": 0.375,
+     "meanFit": 900.1,
+     "meanTime": 8.16,
+     "meanFinal": 229.1
+    }
+   },
+   "elapsedS": 493,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 140.8,
+    "aproximacao": -66.4,
+    "contato": 13.7,
+    "penalidades": -77.2
+   }
+  },
+  {
+   "gen": 89,
+   "epsPerInd": 16,
+   "bestFit": 454.26,
+   "meanFit": -136,
+   "bestSucc": 0.25,
+   "meanSucc": 0.017,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -886.5000000000001,
+     "time": 38.45,
+     "final": 903,
+     "rate": 0,
+     "meanFit": -221.6,
+     "meanTime": 9.61,
+     "meanFinal": 225.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -780.5,
+     "time": 41.03,
+     "final": 1001,
+     "rate": 0,
+     "meanFit": -195.1,
+     "meanTime": 10.26,
+     "meanFinal": 250.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 8935.1,
+     "time": 69.26,
+     "final": 1628,
+     "rate": 0.5,
+     "meanFit": 1116.9,
+     "meanTime": 8.66,
+     "meanFinal": 203.5
+    }
+   },
+   "elapsedS": 505,
+   "dev": {
+    "fitness": -69.61,
+    "successRate": 0.1,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -15468.699999999999,
+      "time": 1368,
+      "final": 9098,
+      "rate": 0.025,
+      "meanFit": -386.7,
+      "meanTime": 34.2,
+      "meanFinal": 227.4
+     },
+     "2": {
+      "n": 40,
+      "succ": 1,
+      "fit": -14760.900000000003,
+      "time": 1369.92,
+      "final": 11855,
+      "rate": 0.025,
+      "meanFit": -369,
+      "meanTime": 34.25,
+      "meanFinal": 296.4
+     },
+     "3": {
+      "n": 40,
+      "succ": 10,
+      "fit": 21875.900000000005,
+      "time": 1105.06,
+      "final": 9473,
+      "rate": 0.25,
+      "meanFit": 546.9,
+      "meanTime": 27.63,
+      "meanFinal": 236.8
+     }
+    },
+    "compMean": {
+     "entrega": 150,
+     "progresso": 121,
+     "aproximacao": -83.8,
+     "contato": 8.2,
+     "penalidades": -265.1
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen089.json",
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 224.1,
+    "aproximacao": -78.9,
+    "contato": 10.5,
+    "penalidades": -76.4
+   }
+  },
+  {
+   "gen": 90,
+   "epsPerInd": 16,
+   "bestFit": 606.47,
+   "meanFit": -26.9,
+   "bestSucc": 0.313,
+   "meanSucc": 0.051,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1089.7,
+     "time": 37.38,
+     "final": 1033,
+     "rate": 0,
+     "meanFit": -272.4,
+     "meanTime": 9.35,
+     "meanFinal": 258.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1098.9,
+     "time": 36.269999999999996,
+     "final": 1312,
+     "rate": 0,
+     "meanFit": -274.7,
+     "meanTime": 9.07,
+     "meanFinal": 328
+    },
+    "3": {
+     "n": 8,
+     "succ": 5,
+     "fit": 11892.099999999999,
+     "time": 65.21000000000001,
+     "final": 1239,
+     "rate": 0.625,
+     "meanFit": 1486.5,
+     "meanTime": 8.15,
+     "meanFinal": 154.9
+    }
+   },
+   "elapsedS": 520,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 275.1,
+    "aproximacao": -78.6,
+    "contato": 10.4,
+    "penalidades": -69.2
+   }
+  },
+  {
+   "gen": 91,
+   "epsPerInd": 16,
+   "bestFit": 594.16,
+   "meanFit": -24,
+   "bestSucc": 0.313,
+   "meanSucc": 0.045,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -820.9,
+     "time": 41.57,
+     "final": 873,
+     "rate": 0,
+     "meanFit": -205.2,
+     "meanTime": 10.39,
+     "meanFinal": 218.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1445.3000000000002,
+     "time": 37.85,
+     "final": 601,
+     "rate": 0.25,
+     "meanFit": 361.3,
+     "meanTime": 9.46,
+     "meanFinal": 150.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 8882.2,
+     "time": 77.94000000000001,
+     "final": 1727,
+     "rate": 0.5,
+     "meanFit": 1110.3,
+     "meanTime": 9.74,
+     "meanFinal": 215.9
+    }
+   },
+   "elapsedS": 535,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 255.7,
+    "aproximacao": -58.8,
+    "contato": 9.7,
+    "penalidades": -81.2
+   }
+  },
+  {
+   "gen": 92,
+   "epsPerInd": 16,
+   "bestFit": 395.11,
+   "meanFit": -126.3,
+   "bestSucc": 0.188,
+   "meanSucc": 0.018,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1054.1,
+     "time": 36,
+     "final": 827,
+     "rate": 0,
+     "meanFit": -263.5,
+     "meanTime": 9,
+     "meanFinal": 206.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1326.8,
+     "time": 36,
+     "final": 1247,
+     "rate": 0,
+     "meanFit": -331.7,
+     "meanTime": 9,
+     "meanFinal": 311.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 8702.599999999999,
+     "time": 120.38,
+     "final": 1063,
+     "rate": 0.375,
+     "meanFit": 1087.8,
+     "meanTime": 15.05,
+     "meanFinal": 132.9
+    }
+   },
+   "elapsedS": 549,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 281.3,
+    "progresso": 301,
+    "aproximacao": -97.7,
+    "contato": 12.9,
+    "penalidades": -102.3
+   }
+  },
+  {
+   "gen": 93,
+   "epsPerInd": 16,
+   "bestFit": 471.26,
+   "meanFit": -106.4,
+   "bestSucc": 0.25,
+   "meanSucc": 0.026,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -710.7,
+     "time": 36.980000000000004,
+     "final": 838,
+     "rate": 0,
+     "meanFit": -177.7,
+     "meanTime": 9.25,
+     "meanFinal": 209.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1248.7,
+     "time": 36,
+     "final": 1354,
+     "rate": 0,
+     "meanFit": -312.2,
+     "meanTime": 9,
+     "meanFinal": 338.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9499.5,
+     "time": 82.7,
+     "final": 1367,
+     "rate": 0.5,
+     "meanFit": 1187.4,
+     "meanTime": 10.34,
+     "meanFinal": 170.9
+    }
+   },
+   "elapsedS": 561,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 256.3,
+    "aproximacao": -84.4,
+    "contato": 9.8,
+    "penalidades": -85.4
+   }
+  },
+  {
+   "gen": 94,
+   "epsPerInd": 16,
+   "bestFit": 587.83,
+   "meanFit": -46.8,
+   "bestSucc": 0.313,
+   "meanSucc": 0.035,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -658.7,
+     "time": 39.36,
+     "final": 773,
+     "rate": 0,
+     "meanFit": -164.7,
+     "meanTime": 9.84,
+     "meanFinal": 193.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1050.5,
+     "time": 36,
+     "final": 1118,
+     "rate": 0,
+     "meanFit": -262.6,
+     "meanTime": 9,
+     "meanFinal": 279.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 5,
+     "fit": 11114.4,
+     "time": 67.94,
+     "final": 1321,
+     "rate": 0.625,
+     "meanFit": 1389.3,
+     "meanTime": 8.49,
+     "meanFinal": 165.1
+    }
+   },
+   "elapsedS": 575,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 255.3,
+    "aproximacao": -67.4,
+    "contato": 8.5,
+    "penalidades": -77.3
+   }
+  },
+  {
+   "gen": 95,
+   "epsPerInd": 16,
+   "bestFit": 437.44,
+   "meanFit": -125.2,
+   "bestSucc": 0.25,
+   "meanSucc": 0.013,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1005.5,
+     "time": 38.05,
+     "final": 882,
+     "rate": 0,
+     "meanFit": -251.4,
+     "meanTime": 9.51,
+     "meanFinal": 220.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1216.5,
+     "time": 36,
+     "final": 1200,
+     "rate": 0,
+     "meanFit": -304.1,
+     "meanTime": 9,
+     "meanFinal": 300
+    },
+    "3": {
+     "n": 8,
+     "succ": 4,
+     "fit": 9221.1,
+     "time": 104.64,
+     "final": 1421,
+     "rate": 0.5,
+     "meanFit": 1152.6,
+     "meanTime": 13.08,
+     "meanFinal": 177.6
+    }
+   },
+   "elapsedS": 589,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 228.6,
+    "aproximacao": -79.3,
+    "contato": 11.8,
+    "penalidades": -98.7
+   }
+  },
+  {
+   "gen": 96,
+   "epsPerInd": 16,
+   "bestFit": 469.84,
+   "meanFit": -39.8,
+   "bestSucc": 0.25,
+   "meanSucc": 0.039,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -945.3999999999999,
+     "time": 38.18,
+     "final": 893,
+     "rate": 0,
+     "meanFit": -236.3,
+     "meanTime": 9.54,
+     "meanFinal": 223.3
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1042.3999999999999,
+     "time": 32.33,
+     "final": 856,
+     "rate": 0.25,
+     "meanFit": 260.6,
+     "meanTime": 8.08,
+     "meanFinal": 214
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7420.4,
+     "time": 65.94,
+     "final": 1910,
+     "rate": 0.375,
+     "meanFit": 927.5,
+     "meanTime": 8.24,
+     "meanFinal": 238.8
+    }
+   },
+   "elapsedS": 601,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 223.8,
+    "aproximacao": -66.4,
+    "contato": 9.8,
+    "penalidades": -72.3
+   }
+  },
+  {
+   "gen": 97,
+   "epsPerInd": 16,
+   "bestFit": 616.08,
+   "meanFit": -109.9,
+   "bestSucc": 0.313,
+   "meanSucc": 0.019,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -973,
+     "time": 36,
+     "final": 882,
+     "rate": 0,
+     "meanFit": -243.3,
+     "meanTime": 9,
+     "meanFinal": 220.5
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -1171.7,
+     "time": 36,
+     "final": 1177,
+     "rate": 0,
+     "meanFit": -292.9,
+     "meanTime": 9,
+     "meanFinal": 294.3
+    },
+    "3": {
+     "n": 8,
+     "succ": 5,
+     "fit": 12002.000000000002,
+     "time": 96.35000000000001,
+     "final": 791,
+     "rate": 0.625,
+     "meanFit": 1500.3,
+     "meanTime": 12.04,
+     "meanFinal": 98.9
+    }
+   },
+   "elapsedS": 614,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 468.8,
+    "progresso": 311.4,
+    "aproximacao": -83.9,
+    "contato": 10.7,
+    "penalidades": -90.9
+   }
+  },
+  {
+   "gen": 98,
+   "epsPerInd": 16,
+   "bestFit": 495.32,
+   "meanFit": -52.4,
+   "bestSucc": 0.25,
+   "meanSucc": 0.046,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1045.1,
+     "time": 33.28,
+     "final": 688,
+     "rate": 0.25,
+     "meanFit": 261.3,
+     "meanTime": 8.32,
+     "meanFinal": 172
+    },
+    "2": {
+     "n": 4,
+     "succ": 0,
+     "fit": -907.6,
+     "time": 40.86,
+     "final": 1243,
+     "rate": 0,
+     "meanFit": -226.9,
+     "meanTime": 10.21,
+     "meanFinal": 310.8
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7787.7,
+     "time": 105.88000000000001,
+     "final": 1618,
+     "rate": 0.375,
+     "meanFit": 973.5,
+     "meanTime": 13.24,
+     "meanFinal": 202.3
+    }
+   },
+   "elapsedS": 629,
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 274.8,
+    "aproximacao": -73.7,
+    "contato": 12.5,
+    "penalidades": -93.2
+   }
+  },
+  {
+   "gen": 99,
+   "epsPerInd": 16,
+   "bestFit": 509.21,
+   "meanFit": -71.9,
+   "bestSucc": 0.25,
+   "meanSucc": 0.039,
+   "bestPerLevel": {
+    "1": {
+     "n": 4,
+     "succ": 0,
+     "fit": -988.3,
+     "time": 36,
+     "final": 859,
+     "rate": 0,
+     "meanFit": -247.1,
+     "meanTime": 9,
+     "meanFinal": 214.8
+    },
+    "2": {
+     "n": 4,
+     "succ": 1,
+     "fit": 1157.9,
+     "time": 32.18,
+     "final": 942,
+     "rate": 0.25,
+     "meanFit": 289.5,
+     "meanTime": 8.04,
+     "meanFinal": 235.5
+    },
+    "3": {
+     "n": 8,
+     "succ": 3,
+     "fit": 7977.8,
+     "time": 105.59,
+     "final": 1594,
+     "rate": 0.375,
+     "meanFit": 997.2,
+     "meanTime": 13.2,
+     "meanFinal": 199.3
+    }
+   },
+   "elapsedS": 640,
+   "dev": {
+    "fitness": 124,
+    "successRate": 0.183,
+    "perLevel": {
+     "1": {
+      "n": 40,
+      "succ": 1,
+      "fit": -14830.900000000003,
+      "time": 1368.5700000000002,
+      "final": 9333,
+      "rate": 0.025,
+      "meanFit": -370.8,
+      "meanTime": 34.21,
+      "meanFinal": 233.3
+     },
+     "2": {
+      "n": 40,
+      "succ": 1,
+      "fit": -15906.499999999998,
+      "time": 1369.83,
+      "final": 12428,
+      "rate": 0.025,
+      "meanFit": -397.7,
+      "meanTime": 34.25,
+      "meanFinal": 310.7
+     },
+     "3": {
+      "n": 40,
+      "succ": 20,
+      "fit": 45617.5,
+      "time": 878.8300000000002,
+      "final": 6379,
+      "rate": 0.5,
+      "meanFit": 1140.4,
+      "meanTime": 21.97,
+      "meanFinal": 159.5
+     }
+    },
+    "compMean": {
+     "entrega": 275,
+     "progresso": 164,
+     "aproximacao": -86.8,
+     "contato": 7.6,
+     "penalidades": -235.8
+    }
+   },
+   "checkpoint": "neural_2026-12-16T08-09-17-356Z_gen099.json",
+   "sigma": 0.5,
+   "compMeanBest": {
+    "entrega": 375,
+    "progresso": 289.6,
+    "aproximacao": -75.5,
+    "contato": 11.1,
+    "penalidades": -91
+   }
+  }
+ ]
+}

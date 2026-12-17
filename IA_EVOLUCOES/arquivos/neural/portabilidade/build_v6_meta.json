@@ -1,0 +1,30 @@
+{
+ "checkpoint": "neural/dagger_real/checkpoints/dagger_real_v6_r2_2026-12-16T09-47-42-807Z.json",
+ "checkpointBytes": 126949,
+ "checkpointSha256": "a56e66b698b6a341c298b94eb299a3fca733925940bf29ca3de8430e2f5ebdf9",
+ "genomeFloat32Sha256": "ebe6e46e065c9426000d3db181ff90548cbb83d5189c24a392557044e8910b29",
+ "arch": [
+  27,
+  64,
+  64,
+  4
+ ],
+ "genes": 6212,
+ "modulosVerbatimSha256": {
+  "etapa5/etapa5_box_transport_env.js": "b8ef9a41d31a34a703c5a18f148a1f866d7818f486545a23292d25c5afcf7be5",
+  "etapa5/etapa5_box_transport_agent.js": "55e04a037a6e68b46f78c3301cdb083d824fca576c830a482ba8d1b97d5051e2",
+  "etapa5/etapa5_frenteB_nivel4.js": "bbf74dba249912388349f48e86f68cb22ddcb2019f4c3195b4d5642520edf159",
+  "etapa5/etapa5_planejador_astar.js": "9a543f837ae604a6dffc8dd7ad916ed743a614a870144b1fb9e85e7234797b0e",
+  "etapa5/etapa7_execucao_jogador.js": "a4b72b7aae806160d02847015607054a6834da527bdac2246e5ceff894a7acee",
+  "etapa5/etapa10a_posicionamento.js": "6ea99130a7ad430f3c504517a9b353651ac5ee0973b6d904e89bb3e46c0fdbc3",
+  "etapa5/etapa11_posicionamento.js": "d8fe607dec99ba6001c51fb925434fef2863e6b5e60903dc9b90e099b9c94a4a",
+  "etapa5/etapa12_empurrao.js": "b924ce82fafac562773291eed6b515164c00e9f44222bca38afb5d78422f881b",
+  "etapa5/etapa12_env_fast.js": "d0236d3aa98fb265a6c0fd1da893805164b7da771c93126bc7997e6274f258a0",
+  "neural/neural_sensors.js": "6bedaeef8f645ddb3dc44f119517c27aa631814c8b446343fd5a368600d05211"
+ },
+ "coreBytes": 214559,
+ "coreSha256": "732fdae089fb35a1f16c04215d6355a2f9d58a9d246461b394f22385a080cc4d",
+ "htmlBytes": 221342,
+ "htmlSha256": "964100bef688211a961dd093eabc90d33d75e8f1643e41e60e68a80cb13ea311",
+ "nota": "v6 = motor neural inner 27-64-64-4 dentro do supervisor Etapa12 (posicionamento A* + supervisor), igual ao simulador avaliado; nao e rede sozinha."
+}

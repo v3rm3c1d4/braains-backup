@@ -1,0 +1,95 @@
+inicio dagger_r3 (anterior mapa real 35%, norte62 sul8)
+rede nova 27-96-64-4, entradas sem saturacao
+coletando professor mapa real 400 eps...
+professor rollout 98.6 norte 98 sul 99.2 amostras 303954
+  epoch 1/10 mse=0.10904
+  epoch 2/10 mse=0.06719
+  epoch 3/10 mse=0.06118
+  epoch 4/10 mse=0.05756
+  epoch 5/10 mse=0.05426
+  epoch 6/10 mse=0.05088
+  epoch 7/10 mse=0.04780
+  epoch 8/10 mse=0.04541
+  epoch 9/10 mse=0.04358
+  epoch 10/10 mse=0.04205
+{"round":1,"trainMse":null,"dataset":303954,"devGeral":45,"devNorte":72,"devSul":18,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v6_r1_2026-12-16T09-46-20-247Z.json","sha256":"3089c22faa22466b0984ca17f97828a4d723b50b1de56d17dba1102b6353d29d"}}
+DAgger rodada 2: aluno visita estados (beta professor=0.5)...
+ aluno rollout 96 norte 96 sul 96 amostras+ 248856
+  epoch 1/6 mse=0.05284
+  epoch 2/6 mse=0.04788
+  epoch 3/6 mse=0.04353
+  epoch 4/6 mse=0.04008
+  epoch 5/6 mse=0.03760
+  epoch 6/6 mse=0.03587
+{"round":2,"trainMse":null,"dataset":552810,"devGeral":95.5,"devNorte":98,"devSul":93,"checkpoint":{"file":"neural/dagger_real/checkpoints/dagger_real_v6_r2_2026-12-16T09-47-42-807Z.json","sha256":"ebe6e46e065c9426000d3db181ff90548cbb83d5189c24a392557044e8910b29"}}
+meta dev com margem atingida, parando rodadas
+validacao inedita 20M, 400 eps, atual vs anterior vs geodesico...
+{
+ "seeds": "20000000..20000399 pareadas",
+ "n": 400,
+ "atual": {
+  "geral": {
+   "n": 400,
+   "acertos": 374,
+   "taxa": 93.5
+  },
+  "norte": {
+   "n": 200,
+   "acertos": 191,
+   "taxa": 95.5
+  },
+  "sul": {
+   "n": 200,
+   "acertos": 183,
+   "taxa": 91.5
+  }
+ },
+ "anteriorDaggerR3": {
+  "geral": {
+   "n": 400,
+   "acertos": 152,
+   "taxa": 38
+  },
+  "norte": {
+   "n": 200,
+   "acertos": 134,
+   "taxa": 67
+  },
+  "sul": {
+   "n": 200,
+   "acertos": 18,
+   "taxa": 9
+  }
+ },
+ "geodesico": {
+  "geral": {
+   "n": 400,
+   "acertos": 54,
+   "taxa": 13.5
+  },
+  "norte": {
+   "n": 200,
+   "acertos": 36,
+   "taxa": 18
+  },
+  "sul": {
+   "n": 200,
+   "acertos": 18,
+   "taxa": 9
+  }
+ },
+ "transicoesAtualVsAnterior": {
+  "recuperacao": 227,
+  "regressao": 5,
+  "preservacao": 147,
+  "persistente": 21,
+  "pendente": 21
+ },
+ "criterios": {
+  "geral90": true,
+  "norte85": true,
+  "sul85": true,
+  "aprovado": true
+ }
+}
+relatorio /home/hatch/workspace/projects/braains-io/neural/dagger_real/dagger_real_v6_relatorio_2026-12-16T09-49-16-482Z.json ed5f8065ac651bcd2ac51d44e1f9bc0df9dff1f96629ded35e98e656b3f45ba1

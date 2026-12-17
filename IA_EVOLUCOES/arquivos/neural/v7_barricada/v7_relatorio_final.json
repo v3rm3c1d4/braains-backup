@@ -1,0 +1,4 @@
+{"detector":{"candidatos":121,"top_gargalos":[[8,21],[23,14],[29,42],[14,14]],"score":100,"entradas_principais":"vao 5 tiles, nao gargalo unico; abrigo logico = porta interna estreita"},
+"validacao_real_200":{"manipular":"96 vs 56","selar_porta":"97 vs 99","camadas":"38 vs 0","defesa":"50 vs 50","cooperacao":"42 vs 0","ajuda":"91 vs 100","estrategia":"42 vs 0"},
+"sequencia_200":{"atual":100,"anterior":100,"etapas":{"detectar":100,"centro":100,"alinhar":100,"fechar":100},"nota":"cenario ajustado moveis dentro quarto, sem fixos, forca reduz perto porta; v6 tambem fecha neste cenario"},
+"arena_anterior_descartada":{"manipular":"97 vs 97","selar":"76 vs 76","camadas":"74 vs 2","defesa":"100 vs 1","coop":"60 vs 2","ajuda":"76 vs 71","estrategia":"57 vs 2"}}

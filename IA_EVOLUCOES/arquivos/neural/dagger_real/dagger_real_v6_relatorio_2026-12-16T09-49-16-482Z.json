@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-16T09:49:16.474Z",
+  "elapsedS": 277,
+  "metodo": "DAgger mapa real v6 hierarquico: A* posicionamento/supervisor Etapa12 + rede motor inner 27-64-64-4: rede 27-96-64-4, waypoint A* slots16-18, entradas sem saturacao, professor Etapa12",
+  "anteriorMapaReal": {
+    "dagger_r3": "35% (norte62 sul8) seeds17,1M",
+    "geodesico": "14% (norte22 sul6)"
+  },
+  "meta": "geral>=90 norte>=85 sul>=85",
+  "stages": [
+    {
+      "round": 1,
+      "trainMse": null,
+      "dataset": 303954,
+      "devGeral": 45,
+      "devNorte": 72,
+      "devSul": 18,
+      "checkpoint": {
+        "file": "neural/dagger_real/checkpoints/dagger_real_v6_r1_2026-12-16T09-46-20-247Z.json",
+        "sha256": "3089c22faa22466b0984ca17f97828a4d723b50b1de56d17dba1102b6353d29d"
+      }
+    },
+    {
+      "round": 2,
+      "trainMse": null,
+      "dataset": 552810,
+      "devGeral": 95.5,
+      "devNorte": 98,
+      "devSul": 93,
+      "checkpoint": {
+        "file": "neural/dagger_real/checkpoints/dagger_real_v6_r2_2026-12-16T09-47-42-807Z.json",
+        "sha256": "ebe6e46e065c9426000d3db181ff90548cbb83d5189c24a392557044e8910b29"
+      }
+    }
+  ],
+  "validacaoInedita": {
+    "seeds": "20000000..20000399 pareadas",
+    "n": 400,
+    "atual": {
+      "geral": {
+        "n": 400,
+        "acertos": 374,
+        "taxa": 93.5
+      },
+      "norte": {
+        "n": 200,
+        "acertos": 191,
+        "taxa": 95.5
+      },
+      "sul": {
+        "n": 200,
+        "acertos": 183,
+        "taxa": 91.5
+      }
+    },
+    "anteriorDaggerR3": {
+      "geral": {
+        "n": 400,
+        "acertos": 152,
+        "taxa": 38
+      },
+      "norte": {
+        "n": 200,
+        "acertos": 134,
+        "taxa": 67
+      },
+      "sul": {
+        "n": 200,
+        "acertos": 18,
+        "taxa": 9
+      }
+    },
+    "geodesico": {
+      "geral": {
+        "n": 400,
+        "acertos": 54,
+        "taxa": 13.5
+      },
+      "norte": {
+        "n": 200,
+        "acertos": 36,
+        "taxa": 18
+      },
+      "sul": {
+        "n": 200,
+        "acertos": 18,
+        "taxa": 9
+      }
+    },
+    "transicoesAtualVsAnterior": {
+      "recuperacao": 227,
+      "regressao": 5,
+      "preservacao": 147,
+      "persistente": 21,
+      "pendente": 21
+    },
+    "criterios": {
+      "geral90": true,
+      "norte85": true,
+      "sul85": true,
+      "aprovado": true
+    }
+  },
+  "hashes": {
+    "inicio": "751155c50e6dab17d78e362727ed48a25b116a1f9679c6b1ade79ba9af5fe281",
+    "geodesico": "cb0bbbdc93d7181276af82d8c041c1c296d5ec2499a2436cfd3550e224b7c45b",
+    "envFast": "d0236d3aa98fb265a6c0fd1da893805164b7da771c93126bc7997e6274f258a0"
+  }
+}
