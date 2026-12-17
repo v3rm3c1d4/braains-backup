@@ -159,3 +159,8 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Benchmark 32 seeds episodios300s fisica intacta: 8 mundos18,9 eps/min, 16=15,6, 32=9,7. Resultados identicos: selou22/32, linha0/32, slots10/128, falso0.
 - Padrao operacional 8 mundos (maximo medido entre varios-mundos); nunca 1 mundo. v28_parallel.js padrao8, v28_trace_pool.js 8 mundos traces.
 - Video melhor video_equipe_v28_melhor.mp4 12,9s seed780400004: selo77,5s, linha1/4 incompleta, falso0.
+
+## Atualizacao 2026-12-17 v29 otimizacao pool (regra Joao nunca 1 mundo)
+- Pool persistente+batching v29_pool_otimizado.js, minimo2 mundos enforced, fisica dt1/60 intacta.
+- Benchmark v27 100eps: 2 workers58,9 eps/min, 4 workers66,4 eps/min (+12,7% sobre2; equipe28,5 era cenario300s nao comparavel direto).
+- Equivalencia cfg2 vs cfg4 100/100 identica, falso0. 500 nao fechou sob contencao CPU (timeout280s), nao inventado.
