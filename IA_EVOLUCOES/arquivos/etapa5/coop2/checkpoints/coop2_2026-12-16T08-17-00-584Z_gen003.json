@@ -1,0 +1,40 @@
+{
+ "runId": "2026-12-16T08-17-00-584Z",
+ "generation": 3,
+ "weights": {
+  "wDist": 1,
+  "wEntr": 0.15,
+  "wArea": 0.1
+ },
+ "fitness": 751.08,
+ "trainSeeds": [
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011
+ ],
+ "trainSummary": {
+  "mode": "coop",
+  "n": 12,
+  "successRate": 0.4166666666666667,
+  "deliveredAvg": 3.3333333333333335,
+  "timeAvg": 110.39,
+  "timeSuccessAvg": 54.94,
+  "collisionsAvg": 3205.1,
+  "duplicates": 0,
+  "shelters": {
+   "esquerda": 12
+  }
+ },
+ "createdAt": "2026-12-16T08:18:23.079Z",
+ "kind": "coop2_lider_pesos",
+ "sha256": "11636ced70170bc8a5865dd4775b23e3111c2561e4934ea3941fb95b867daa02"
+}

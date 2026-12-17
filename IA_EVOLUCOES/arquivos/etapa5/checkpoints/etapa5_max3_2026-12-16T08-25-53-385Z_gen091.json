@@ -1,0 +1,119 @@
+{
+ "runId": "2026-12-16T08-25-53-385Z",
+ "generation": 91,
+ "params": {
+  "alignTol": 0.7911250617861119,
+  "approachDist": 76.4260363603792,
+  "pushSpeed": 0.9552677249049057,
+  "moveSpeed": 0.9638064128959513,
+  "correctionGain": 2.974119868933994,
+  "repositionDist": 31.24404016709807,
+  "stuckTime": 2.3496617208578106,
+  "orbitGain": 1.6936235259961492,
+  "backoffTime": 0.2689287837589018,
+  "sideBias": 0.6602648231438151,
+  "waypointMargin": 63.98829583561381,
+  "slowNear": 84.59010725058991
+ },
+ "createdAt": "2026-12-16T08:57:13.968Z",
+ "seedCheckpoint": "/home/hatch/workspace/projects/braains-io/etapa5/checkpoints/etapa5_2026-12-16T06-55-48-801Z_gen061.json",
+ "kind": "max3-final-best",
+ "origem": "arquivo-gen90",
+ "dev2PerLevel": {
+  "1": {
+   "n": 100,
+   "successRate": 1,
+   "meanTime": 7.19,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 652.4,
+   "meanFinalDistance": 41.4,
+   "meanReward": 1317.16
+  },
+  "2": {
+   "n": 100,
+   "successRate": 1,
+   "meanTime": 8.02,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 670.89,
+   "meanFinalDistance": 41.37,
+   "meanReward": 1493.46
+  },
+  "3": {
+   "n": 1000,
+   "successRate": 0.959,
+   "meanTime": 11.87,
+   "meanCollisions": 1.38,
+   "meanStuck": 0.29,
+   "meanWasted": 855.38,
+   "meanFinalDistance": 47.01,
+   "meanReward": 1723.52
+  }
+ },
+ "validationPerLevel": {
+  "1": {
+   "n": 250,
+   "successRate": 1,
+   "meanTime": 7.52,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 692.02,
+   "meanFinalDistance": 41.46,
+   "meanReward": 1317.95
+  },
+  "2": {
+   "n": 250,
+   "successRate": 1,
+   "meanTime": 8.32,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 709.7,
+   "meanFinalDistance": 41.35,
+   "meanReward": 1494.22
+  },
+  "3": {
+   "n": 1000,
+   "successRate": 0.964,
+   "meanTime": 11.69,
+   "meanCollisions": 1.31,
+   "meanStuck": 0.29,
+   "meanWasted": 850.28,
+   "meanFinalDistance": 44.71,
+   "meanReward": 1729.02
+  }
+ },
+ "beforeValidationPerLevel": {
+  "1": {
+   "n": 250,
+   "successRate": 1,
+   "meanTime": 6.9,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 589.4,
+   "meanFinalDistance": 41.46,
+   "meanReward": 1325.49
+  },
+  "2": {
+   "n": 250,
+   "successRate": 1,
+   "meanTime": 8.04,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 640.15,
+   "meanFinalDistance": 41.48,
+   "meanReward": 1498.53
+  },
+  "3": {
+   "n": 1000,
+   "successRate": 0.958,
+   "meanTime": 12.22,
+   "meanCollisions": 1.45,
+   "meanStuck": 0.27,
+   "meanWasted": 811.03,
+   "meanFinalDistance": 48.41,
+   "meanReward": 1715.78
+  }
+ },
+ "sha256": "023273d55fffb80b19842fb8157be939a2167fabb670b2f2237fbacdf29d3e6f"
+}

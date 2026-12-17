@@ -1,0 +1,31 @@
+{
+ "etapa": 13,
+ "config": {
+  "sampleEvery": 3,
+  "windowSec": 3,
+  "graceSec": 2,
+  "cooldownSec": 2.5,
+  "wallStuckSec": 1.5,
+  "wallDispMax": 8,
+  "cmdSpeedMin": 50,
+  "wallNear": 28,
+  "oscWindowSec": 2,
+  "oscFlipsMin": 6,
+  "oscNetMax": 35,
+  "loopWindowSec": 2,
+  "loopDominance": 0.72,
+  "noProgressSec": 3,
+  "noProgressMinGain": 5,
+  "objectStuckSec": 2,
+  "objectDispMax": 4,
+  "contactDist": 78,
+  "exploreP0": 0.9,
+  "exploreDecay": 0.82,
+  "explorePMin": 0.15,
+  "exploreDurMin": 0.35,
+  "exploreDurMax": 0.9,
+  "exploreSpeedFrac": 0.85,
+  "validProbe": 48
+ },
+ "report": "etapa13_impasse_2026-12-16T08-32-11-773Z.json"
+}

@@ -1,0 +1,385 @@
+{
+ "gen": 4,
+ "fase": 0,
+ "stamp": "2026-12-17T00:40:58.577Z",
+ "best": {
+  "sizeW": 1.3121833968907595,
+  "forceNear": 0.08,
+  "switchT": 9.295820061862468,
+  "standOff": 22.88325166143477,
+  "pushScale": 1.2916821637935936,
+  "corrGain": 0.019506240729242563,
+  "batNavDist": 188.30486100912094,
+  "navBatPeriod": 4,
+  "recoveryT": 1.7263160752132536
+ },
+ "bestRes": {
+  "fitness": 975.08,
+  "pct": [
+   75,
+   93.8,
+   75,
+   50
+  ],
+  "counts": [
+   12,
+   15,
+   12,
+   2
+  ],
+  "ns": [
+   16,
+   16,
+   16,
+   4
+  ],
+  "grandePct": 0,
+  "centroMedio": 31.1,
+  "pontosMedio": 637.1,
+  "batContatoMedio": 877,
+  "tempoMedio": 41,
+  "porPorta": {
+   "8,21": {
+    "ok": 4,
+    "n": 4
+   },
+   "23,14": {
+    "ok": 4,
+    "n": 4
+   },
+   "29,42": {
+    "ok": 4,
+    "n": 4
+   },
+   "14,14": {
+    "ok": 0,
+    "n": 4
+   }
+  }
+ },
+ "populacao": [
+  {
+   "sizeW": 1.3121833968907595,
+   "forceNear": 0.08,
+   "switchT": 9.295820061862468,
+   "standOff": 22.88325166143477,
+   "pushScale": 1.2916821637935936,
+   "corrGain": 0.019506240729242563,
+   "batNavDist": 188.30486100912094,
+   "navBatPeriod": 4,
+   "recoveryT": 1.7263160752132536
+  },
+  {
+   "sizeW": 2.7218784214928746,
+   "forceNear": 0.2874480315744877,
+   "switchT": 7.833607719838619,
+   "standOff": 33.839704409241676,
+   "pushScale": 0.989818496517837,
+   "corrGain": 0.8038088683970273,
+   "batNavDist": 182.69975501298904,
+   "navBatPeriod": 9.638837206363679,
+   "recoveryT": 0.8983536329120398
+  },
+  {
+   "sizeW": 2.9207866061013195,
+   "forceNear": 0.2257279534928501,
+   "switchT": 15.883687646165491,
+   "standOff": 34.66313082287088,
+   "pushScale": 1.222170725875534,
+   "corrGain": 0.2676022588741034,
+   "batNavDist": 168.92902094870806,
+   "navBatPeriod": 8.265967593789101,
+   "recoveryT": 1.3139098457293585
+  },
+  {
+   "sizeW": 2.494073132798076,
+   "forceNear": 0.4229306441649795,
+   "switchT": 22.190499218553306,
+   "standOff": 32.575121304392816,
+   "pushScale": 1.1946770981382577,
+   "corrGain": 1.1154152379371225,
+   "batNavDist": 163.1664252087474,
+   "navBatPeriod": 12.701055493205788,
+   "recoveryT": 2.5619765574811026
+  },
+  {
+   "sizeW": 1.9039335574023426,
+   "forceNear": 0.2225884221881628,
+   "switchT": 14.541600012332202,
+   "standOff": 35.44374100547284,
+   "pushScale": 1.1359539387840778,
+   "corrGain": 1.3372792134061455,
+   "batNavDist": 157.59443072974682,
+   "navBatPeriod": 4.201432999670505,
+   "recoveryT": 1.9487488735700027
+  },
+  {
+   "sizeW": 0.6109948547556996,
+   "forceNear": 0.08,
+   "switchT": 12.392714972272517,
+   "standOff": 21.472171326261012,
+   "pushScale": 1.3176395891578867,
+   "corrGain": 1.3713835299015045,
+   "batNavDist": 152.05848908424377,
+   "navBatPeriod": 4.14136968165636,
+   "recoveryT": 2.118227095156908
+  },
+  {
+   "sizeW": 2.670551701402292,
+   "forceNear": 0.4129174115329981,
+   "switchT": 19.72932204909623,
+   "standOff": 28.80430448660627,
+   "pushScale": 1.3048344361651687,
+   "corrGain": 0.8653045911574735,
+   "batNavDist": 129.07076032459736,
+   "navBatPeriod": 15.985615188628437,
+   "recoveryT": 3
+  },
+  {
+   "sizeW": 1.1650427094195037,
+   "forceNear": 0.1150934047438204,
+   "switchT": 9.682816214188934,
+   "standOff": 36.361049256101246,
+   "pushScale": 1.1785959868701175,
+   "corrGain": 1.341313360305503,
+   "batNavDist": 179.34105551242828,
+   "navBatPeriod": 5.780684080123901,
+   "recoveryT": 1.7573715267004446
+  },
+  {
+   "sizeW": 2.322078964533284,
+   "forceNear": 0.23856576116830108,
+   "switchT": 10.9631196128577,
+   "standOff": 39.012459808774295,
+   "pushScale": 0.9792035848554225,
+   "corrGain": 0.40702227265574037,
+   "batNavDist": 214.16729671508074,
+   "navBatPeriod": 11.139087544232607,
+   "recoveryT": 2.1931626671226696
+  },
+  {
+   "sizeW": 2.974543383019045,
+   "forceNear": 0.24927333832085133,
+   "switchT": 12.359088489562271,
+   "standOff": 35.59364125998691,
+   "pushScale": 1.1046204939475284,
+   "corrGain": 1.7231550639960915,
+   "batNavDist": 152.3384344562888,
+   "navBatPeriod": 5.8257069292664525,
+   "recoveryT": 1.6183689767261968
+  },
+  {
+   "sizeW": 2.463937725313008,
+   "forceNear": 0.40121980697363613,
+   "switchT": 6,
+   "standOff": 30.424137578438966,
+   "pushScale": 1.005469930868596,
+   "corrGain": 0.5856168901082128,
+   "batNavDist": 148.49110016971827,
+   "navBatPeriod": 10.559176939725877,
+   "recoveryT": 0.5
+  },
+  {
+   "sizeW": 1.8586008358281108,
+   "forceNear": 0.14391808594837785,
+   "switchT": 10.122700894549489,
+   "standOff": 41.294995825551446,
+   "pushScale": 1.185040319765918,
+   "corrGain": 0.412236145674251,
+   "batNavDist": 183.86865277588367,
+   "navBatPeriod": 4,
+   "recoveryT": 1.680891555780545
+  }
+ ],
+ "history": [
+  {
+   "gen": 0,
+   "fase": 0,
+   "bestFitness": 919.86,
+   "pct": [
+    75,
+    81.3,
+    75,
+    25
+   ],
+   "grande": 0,
+   "centro": 34.4,
+   "pontos": 629.3,
+   "tempo": 36.1,
+   "bat": 675,
+   "cfg": {
+    "sizeW": 1,
+    "forceNear": 0.25,
+    "switchT": 14,
+    "standOff": 26,
+    "pushScale": 1,
+    "corrGain": 1,
+    "batNavDist": 160,
+    "navBatPeriod": 6,
+    "recoveryT": 1.6
+   },
+   "mediaFitness": 653.3,
+   "decorridoMin": 1.8
+  },
+  {
+   "gen": 1,
+   "fase": 0,
+   "bestFitness": 923.89,
+   "pct": [
+    75,
+    81.3,
+    75,
+    25
+   ],
+   "grande": 0,
+   "centro": 40.1,
+   "pontos": 639.8,
+   "tempo": 41.7,
+   "bat": 843,
+   "cfg": {
+    "sizeW": 1.3121833968907595,
+    "forceNear": 0.08,
+    "switchT": 9.295820061862468,
+    "standOff": 22.88325166143477,
+    "pushScale": 1.2916821637935936,
+    "corrGain": 0.019506240729242563,
+    "batNavDist": 188.30486100912094,
+    "navBatPeriod": 4,
+    "recoveryT": 1.7263160752132536
+   },
+   "mediaFitness": 716.6,
+   "decorridoMin": 2.8
+  },
+  {
+   "gen": 2,
+   "fase": 0,
+   "bestFitness": 927.23,
+   "pct": [
+    75,
+    81.3,
+    62.5,
+    25
+   ],
+   "grande": 25,
+   "centro": 43.3,
+   "pontos": 604.9,
+   "tempo": 39.5,
+   "bat": 717,
+   "cfg": {
+    "sizeW": 2.173250216804445,
+    "forceNear": 0.3688607177086175,
+    "switchT": 18.01948179587722,
+    "standOff": 28.303896086104213,
+    "pushScale": 1.306755917293951,
+    "corrGain": 0.7900240526534617,
+    "batNavDist": 208.46909096091986,
+    "navBatPeriod": 10.20208441719413,
+    "recoveryT": 2.059117346000858
+   },
+   "mediaFitness": 729.6,
+   "decorridoMin": 3.8
+  },
+  {
+   "gen": 3,
+   "fase": 0,
+   "bestFitness": 933.94,
+   "pct": [
+    75,
+    81.3,
+    75,
+    50
+   ],
+   "grande": 0,
+   "centro": 33.6,
+   "pontos": 633.6,
+   "tempo": 49.2,
+   "bat": 925,
+   "cfg": {
+    "sizeW": 1.3121833968907595,
+    "forceNear": 0.08,
+    "switchT": 9.295820061862468,
+    "standOff": 22.88325166143477,
+    "pushScale": 1.2916821637935936,
+    "corrGain": 0.019506240729242563,
+    "batNavDist": 188.30486100912094,
+    "navBatPeriod": 4,
+    "recoveryT": 1.7263160752132536
+   },
+   "mediaFitness": 772.9,
+   "decorridoMin": 4.7
+  },
+  {
+   "gen": 4,
+   "fase": 0,
+   "bestFitness": 975.08,
+   "pct": [
+    75,
+    93.8,
+    75,
+    50
+   ],
+   "grande": 0,
+   "centro": 31.1,
+   "pontos": 637.1,
+   "tempo": 41,
+   "bat": 877,
+   "cfg": {
+    "sizeW": 1.3121833968907595,
+    "forceNear": 0.08,
+    "switchT": 9.295820061862468,
+    "standOff": 22.88325166143477,
+    "pushScale": 1.2916821637935936,
+    "corrGain": 0.019506240729242563,
+    "batNavDist": 188.30486100912094,
+    "navBatPeriod": 4,
+    "recoveryT": 1.7263160752132536
+   },
+   "mediaFitness": 775.8,
+   "decorridoMin": 5.6
+  }
+ ],
+ "anterior": {
+  "fitness": 706.01,
+  "pct": [
+   74,
+   74,
+   67,
+   32
+  ],
+  "counts": [
+   74,
+   74,
+   67,
+   8
+  ],
+  "ns": [
+   100,
+   100,
+   100,
+   25
+  ],
+  "grandePct": 0,
+  "centroMedio": 45,
+  "pontosMedio": 587.3,
+  "batContatoMedio": 718,
+  "tempoMedio": 38.6,
+  "porPorta": {
+   "8,21": {
+    "ok": 18,
+    "n": 25
+   },
+   "23,14": {
+    "ok": 25,
+    "n": 25
+   },
+   "29,42": {
+    "ok": 24,
+    "n": 25
+   },
+   "14,14": {
+    "ok": 0,
+    "n": 25
+   }
+  }
+ }
+}

@@ -1,5 +1,5 @@
 # BRAAINS CONTROL CENTER — STATE
-Atualizado: 2026-12-16T05:13-03:00 (America/Sao_Paulo) · Repo: v3rm3c1d4/braains-backup · Chat atual: backup 6 (backup 5 cheio após Resp32)
+Atualizado: 2026-12-16T14:33-03:00 · Repo: v3rm3c1d4/braains-backup · Chat atual: backup 7
 
 ## Como usar (novo chat ChatGPT)
 1. Ler este STATE.md (raw). 2. Ler TASKS/CURRENT.md. 3. Se precisar de detalhe, abrir INDEX.md -> secoes/parte_XX.txt (backup completo 5.031.158 caracteres, 21 partes) ou EVIDENCE/manifest.json.
@@ -39,3 +39,33 @@ Unidades: Human Speed140, Zombie145, King155, Sick10. Corpos 40x40 dens3 fric/re
 
 ## Proxima acao
 Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / proxima etapa; neural GA piloto256 rodando linha isolada.
+
+## Atualizacao v7 2026-12-16 tarde
+- v6 A54 rodou sem travar, mas caixa lugar aberto nao selava porta. Regra: arrastar ja sabe; treino fechar porta de verdade, caixa lugar aleatorio nao conta.
+- SOMENTE cenarios/quartos/objetos reais Two Houses JSON2018, nada inventado/pequeno. Moveis soltos dentro quarto colados parede -> centro -> detector gargalo parede-nada-parede -> alinhar -> fechar forca cai perto objetivo. Sem parede fixa dentro quarto, sem objeto fixo impedindo.
+- Auditoria definitiva APROVADA 14:33: inventario neural/v10_auditoria_real/ SHA auditoria 463123f5..., JSON 24f13d69... Inventados quarentena preservados.
+- Quartos reais v9: 50 vs 28,5 anterior 200 pareado; portas (8,21)/(23,14) 100%, (29,42)/(14,14) 0%. Camadas/cooperacao fracas. Nada integrado principal.
+- GitHub sempre atualizado/enviado ChatGPT, principalmente backup novo. Visual sempre preparado.
+
+## Atualizacao v11 2026-12-16 14:55
+- Motor de empurrao isolado (autorizado ChatGPT backup7 14:42) sobre v9 quartos reais: v11 100% (200/200 pareado, 500/500 ineditas) vs v9 50%; 4 portas reais 50/50 (antes 100/100/0/0). So controle; cenario/fisica/criterio verbatim; principal/v6/v7/v8/v9 intactos; sem integracao.
+- Ressalva: variacao so spawn+quarto, movel real 56x56/58x58; camadas/cooperacao/ajuda/movel grande NAO provados. Proxima decisao ChatGPT backup7.
+- Arquivos: neural/v11_motor_empurrao/ (v11_motor.js a9156541..., visual_v11_ao_vivo.html), relatorios/BRAAINS_IO_RELATORIO_V11_MOTOR_EMPURRAO_2026-12-16.txt 287306 B 29143406...
+- ChatGPT backup7 14:54 aprovou v11 baseline motor; autorizou só Etapa 12A móveis grandes reais (128x56 quarto 8,21 primeiro). Backup7 contexto cheio: próximo chat = backup 8 declarado por limite.
+
+## Atualizacao backup8 2026-12-16 19:00
+- Chat atual: backup 8. Decisao ChatGPT: UMA BUILD. Treino/validacao SOMENTE build principal braains-two-houses (mapa/objetos/fisica/raios dela). Laboratorio e Space braains-treino-ia ARQUIVADOS historico, resultados lab nao sao validacao jogo real. Cenarios reais JSON2018 somente.
+- Joao 18:59 APROVOU build principal e mandou recomecar treinamentos nela, acompanhar ao vivo, SEM descartar ja treinado. Regra: sempre consultar ChatGPT a cada mensagem Joao e executar decisao dele. Caixa so conta centro do vao. Parar treino antes mandar build aprovacao.
+- Inventario retomada: 927 arquivos checkpoints/controladores (v2 565, neural GA 209, zumbis 77, v6 dagger_real 14, coop2 16, dagger 4, geodesico 3, v7/v9 3, v8 26, v11 4, v12 6). Baselines importados por copia identica sem sobrescrever: neural/build_principal_retomada/importados/ (9 arquivos, hashes conferidos). Inventario SHA 18bca842...
+- Historico rotulado (lab, nao build principal): v11 100 vs 50 v9; v12 movel grande 100 vs 0 v11; v6 93.5-94.5. Build principal teste construtor: 50 vs 41.7 anterior, amostra pequena.
+- Proximo: verificacao 10 episodios ao vivo build principal portas reais (8,21)(23,14)(29,42)(14,14), criterio selo topologico + centro vao <=22px; depois 200 pareado.
+
+## Atualizacao 2026-12-16 22:00 -03 fila unica (ChatGPT backup 8 (1))
+- Joao: desorganizado, sem evolucao; ChatGPT assumiu organizacao, FILA UNICA etapas 0-8, sem frentes paralelas.
+- Treino oficial PAUSADO (ordem Joao 21:44); gen2 noturno e gen11 taco BLOQUEADAS ate auditoria+autorizacao expressa.
+- Noturno gen000-gen002 CONTAMINADO sem taco fisico; campeao identico anterior; validacao 100 vs 100 todos niveis, centro 13.05=13.05px.
+- Taco fisico gen000-gen010 CANDIDATO INCOMPLETO: campeao mudou/repetiu, sem validacao inedita (parou gen10/12).
+- IA_EVOLUCOES local 1180 arquivos hashes OK; GitHub commit 1ceb5c5 so README+MANIFESTO.sha256; artefatos/MANIFESTO.json nao remotos; taco fora do manifesto local.
+- Relatorio: RECUPERACAO_EVOLUTIVA_STATUS_2026-12-16.txt (relatorios/ e repo_backup/).
+- Proxima tarefa: fechar Etapa1 backup remoto restauravel (incluir taco), publicar STATE/LOG/CURRENT+relatorio, enviar raw ChatGPT.
+- Etapa1 local 22:02: treino_taco_fisico incluido append-only no IA_EVOLUCOES (17 arq; total 1197, hashes 1197/1197 OK; manifesto 2131 preservado). Publicacao git pendente credencial (ver LOG).

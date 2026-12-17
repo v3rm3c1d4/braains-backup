@@ -26,3 +26,8 @@ Restaurar: `gzip -dk arquivo.bin.gz` e conferir o hash contra `sha256_original` 
    pontos por centro do vao). Plano equipe futuro: L4 detectar juntos, L5 buscar fora, L6 taco em equipe,
    L7 linha porta->parede oposta, L8 preencher quarto, L9 zumbis empurrando, L10 segurar/consertar dos dois lados.
 5. Assets originais (JSON/sprites 2018) NAO estao aqui: licenca nao resolvida, ficam locais.
+
+## Atualizacao 2026-12-16 22:02 -03 (append-only)
+- Incluido `arquivos/neural/treino_taco_fisico/` (17 arquivos: gen000-gen010, tentativa1 gen000+log, treino_taco.js, v14_motor_taco.js, worker.js, log).
+- Total novo: 1197 arquivos, 145531324 bytes originais, 97826785 bytes armazenados. Manifesto anterior preservado: `MANIFESTO_2026-12-16_2131.json` (1180 arquivos).
+- `sha256sum -c MANIFESTO.sha256` local: 1197/1197 OK.

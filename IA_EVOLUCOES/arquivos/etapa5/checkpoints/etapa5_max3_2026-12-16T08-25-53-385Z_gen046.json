@@ -1,0 +1,57 @@
+{
+ "runId": "2026-12-16T08-25-53-385Z",
+ "generation": 46,
+ "params": {
+  "alignTol": 0.7473916582443282,
+  "approachDist": 76.31179104377027,
+  "pushSpeed": 0.9241499519685494,
+  "moveSpeed": 0.9588579657064066,
+  "correctionGain": 3,
+  "repositionDist": 23.458768020249487,
+  "stuckTime": 2.726668558065468,
+  "orbitGain": 1.4137161810703573,
+  "backoffTime": 0.3206958340412777,
+  "sideBias": 0.8589743309862164,
+  "waypointMargin": 67.06391611761025,
+  "slowNear": 84.6791707897481
+ },
+ "createdAt": "2026-12-16T08:44:00.755Z",
+ "seedCheckpoint": "/home/hatch/workspace/projects/braains-io/etapa5/checkpoints/etapa5_2026-12-16T06-55-48-801Z_gen061.json",
+ "kind": "max3-generation-best",
+ "fitness": 1430.75,
+ "trainSeedBase": 21460000,
+ "trainPerLevel": {
+  "1": {
+   "n": 6,
+   "successRate": 1,
+   "meanTime": 7.38,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 676,
+   "meanFinalDistance": 41.33,
+   "meanReward": 1298.88
+  },
+  "2": {
+   "n": 6,
+   "successRate": 1,
+   "meanTime": 9.63,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 805.33,
+   "meanFinalDistance": 41.67,
+   "meanReward": 1589.28
+  },
+  "3": {
+   "n": 64,
+   "successRate": 1,
+   "meanTime": 10.73,
+   "meanCollisions": 0.92,
+   "meanStuck": 0.09,
+   "meanWasted": 755.47,
+   "meanFinalDistance": 41.58,
+   "meanReward": 1766.69
+  }
+ },
+ "sigma": 0.03351707849752472,
+ "sha256": "ce665dca9d7e7ab701a21a869b449e23497fb50302dfb7e6f4758191e00dd2d2"
+}

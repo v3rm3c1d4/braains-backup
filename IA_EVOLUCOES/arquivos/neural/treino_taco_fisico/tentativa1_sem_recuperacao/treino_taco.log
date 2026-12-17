@@ -1,0 +1,3 @@
+inicio 2026-12-17T00:32:53.486Z workers 3 pop 18 gens 14
+ANTERIOR cfg-base taco-fisico {"fitness":476.26,"pct":[50,50,47,20],"counts":[50,50,47,5],"ns":[100,100,100,25],"grandePct":0,"centroMedio":68.1,"pontosMedio":413.3,"batContatoMedio":888,"tempoMedio":22.8,"porPorta":{"8,21":{"ok":22,"n":25},"23,14":{"ok":25,"n":25},"29,42":{"ok":0,"n":25},"14,14":{"ok":0,"n":25}}}
+{"gen":0,"fase":0,"bestFitness":599.76,"pct":[50,50,45,40],"grande":0,"centro":66.8,"pontos":428.3,"tempo":21.9,"bat":1266,"cfg":{"sizeW":-0.6301154885441065,"forceNear":0.12361877562105653,"switchT":7.7952791273593895,"standOff":28.951256847009063,"pushScale":1.2170378655567764,"corrGain":0.8024485222995281},"mediaFitness":534.5,"decorridoMin":3.8}

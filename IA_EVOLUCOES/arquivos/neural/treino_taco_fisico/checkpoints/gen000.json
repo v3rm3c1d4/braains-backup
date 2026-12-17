@@ -1,0 +1,269 @@
+{
+ "gen": 0,
+ "fase": 0,
+ "stamp": "2026-12-17T00:40:58.577Z",
+ "best": {
+  "sizeW": 1,
+  "forceNear": 0.25,
+  "switchT": 14,
+  "standOff": 26,
+  "pushScale": 1,
+  "corrGain": 1,
+  "batNavDist": 160,
+  "navBatPeriod": 6,
+  "recoveryT": 1.6
+ },
+ "bestRes": {
+  "fitness": 919.86,
+  "pct": [
+   75,
+   81.3,
+   75,
+   25
+  ],
+  "counts": [
+   12,
+   13,
+   12,
+   1
+  ],
+  "ns": [
+   16,
+   16,
+   16,
+   4
+  ],
+  "grandePct": 0,
+  "centroMedio": 34.4,
+  "pontosMedio": 629.3,
+  "batContatoMedio": 675,
+  "tempoMedio": 36.1,
+  "porPorta": {
+   "8,21": {
+    "ok": 4,
+    "n": 4
+   },
+   "23,14": {
+    "ok": 4,
+    "n": 4
+   },
+   "29,42": {
+    "ok": 4,
+    "n": 4
+   },
+   "14,14": {
+    "ok": 0,
+    "n": 4
+   }
+  }
+ },
+ "populacao": [
+  {
+   "sizeW": 1,
+   "forceNear": 0.25,
+   "switchT": 14,
+   "standOff": 26,
+   "pushScale": 1,
+   "corrGain": 1,
+   "batNavDist": 160,
+   "navBatPeriod": 6,
+   "recoveryT": 1.6
+  },
+  {
+   "sizeW": 1.4742709184065461,
+   "forceNear": 0.4940244498848915,
+   "switchT": 14.649980077147484,
+   "standOff": 14.740986810997128,
+   "pushScale": 1.085562525410205,
+   "corrGain": 0.7543321885168552,
+   "batNavDist": 128.39207369089127,
+   "navBatPeriod": 4,
+   "recoveryT": 2.312988500017673
+  },
+  {
+   "sizeW": 1.0693779550492764,
+   "forceNear": 0.2554671435505152,
+   "switchT": 6.28682398200035,
+   "standOff": 30.927438845857978,
+   "pushScale": 1.1583833801746368,
+   "corrGain": 1.4458569707348943,
+   "batNavDist": 217.9867389202118,
+   "navBatPeriod": 4,
+   "recoveryT": 0.7954269749112428
+  },
+  {
+   "sizeW": 1.4051534561440349,
+   "forceNear": 0.2900189043730497,
+   "switchT": 11.66322178095579,
+   "standOff": 25.110556669533253,
+   "pushScale": 1.062139819022268,
+   "corrGain": 1.4300853181630373,
+   "batNavDist": 146.23585650324821,
+   "navBatPeriod": 4,
+   "recoveryT": 0.6306470417417586
+  },
+  {
+   "sizeW": 1.369658412411809,
+   "forceNear": 0.08195144218206402,
+   "switchT": 13.746436548233032,
+   "standOff": 36.27694823592901,
+   "pushScale": 1.0356992741115392,
+   "corrGain": 0.911309705581516,
+   "batNavDist": 177.29137662053108,
+   "navBatPeriod": 4,
+   "recoveryT": 1.21498243175447
+  },
+  {
+   "sizeW": -0.5427043680101635,
+   "forceNear": 0.4020796620696783,
+   "switchT": 11.362411642074585,
+   "standOff": 33.27244506403804,
+   "pushScale": 1.0790363259799778,
+   "corrGain": 1.7843477046117187,
+   "batNavDist": 107.83630436658859,
+   "navBatPeriod": 4,
+   "recoveryT": 0.9536749090999366
+  },
+  {
+   "sizeW": 1.4918761411681771,
+   "forceNear": 0.4236302924454213,
+   "switchT": 12.10350581407547,
+   "standOff": 33.99973519705236,
+   "pushScale": 1.0037048040516674,
+   "corrGain": 1.3137953830882907,
+   "batNavDist": 192.0320576429367,
+   "navBatPeriod": 7.859127339720726,
+   "recoveryT": 2.022586559318006
+  },
+  {
+   "sizeW": 2.7218784214928746,
+   "forceNear": 0.2874480315744877,
+   "switchT": 7.833607719838619,
+   "standOff": 33.839704409241676,
+   "pushScale": 0.989818496517837,
+   "corrGain": 0.8038088683970273,
+   "batNavDist": 182.69975501298904,
+   "navBatPeriod": 9.638837206363679,
+   "recoveryT": 0.8983536329120398
+  },
+  {
+   "sizeW": 1.6700533479452133,
+   "forceNear": 0.4045797831565142,
+   "switchT": 14.719171704351902,
+   "standOff": 14.547051085159183,
+   "pushScale": 1.0070020984113217,
+   "corrGain": 0.9478537384420633,
+   "batNavDist": 199.91979160904884,
+   "navBatPeriod": 11.404540887475015,
+   "recoveryT": 2.2778686149045826
+  },
+  {
+   "sizeW": 1.855330852791667,
+   "forceNear": 0.08,
+   "switchT": 16.087501768767833,
+   "standOff": 17.634437449276447,
+   "pushScale": 1.0293040995858609,
+   "corrGain": 0.04444898944348097,
+   "batNavDist": 115.35471150279045,
+   "navBatPeriod": 6.09644033908844,
+   "recoveryT": 1.2619781916961075
+  },
+  {
+   "sizeW": 1.9279898265376687,
+   "forceNear": 0.09706164520978924,
+   "switchT": 13.863922654092312,
+   "standOff": 17.234725458547473,
+   "pushScale": 0.841688782144338,
+   "corrGain": 0.5755452173762023,
+   "batNavDist": 155.33264654874802,
+   "navBatPeriod": 4,
+   "recoveryT": 1.9787071998231114
+  },
+  {
+   "sizeW": 1.3121833968907595,
+   "forceNear": 0.08,
+   "switchT": 9.295820061862468,
+   "standOff": 22.88325166143477,
+   "pushScale": 1.2916821637935936,
+   "corrGain": 0.019506240729242563,
+   "batNavDist": 188.30486100912094,
+   "navBatPeriod": 4,
+   "recoveryT": 1.7263160752132536
+  }
+ ],
+ "history": [
+  {
+   "gen": 0,
+   "fase": 0,
+   "bestFitness": 919.86,
+   "pct": [
+    75,
+    81.3,
+    75,
+    25
+   ],
+   "grande": 0,
+   "centro": 34.4,
+   "pontos": 629.3,
+   "tempo": 36.1,
+   "bat": 675,
+   "cfg": {
+    "sizeW": 1,
+    "forceNear": 0.25,
+    "switchT": 14,
+    "standOff": 26,
+    "pushScale": 1,
+    "corrGain": 1,
+    "batNavDist": 160,
+    "navBatPeriod": 6,
+    "recoveryT": 1.6
+   },
+   "mediaFitness": 653.3,
+   "decorridoMin": 1.8
+  }
+ ],
+ "anterior": {
+  "fitness": 706.01,
+  "pct": [
+   74,
+   74,
+   67,
+   32
+  ],
+  "counts": [
+   74,
+   74,
+   67,
+   8
+  ],
+  "ns": [
+   100,
+   100,
+   100,
+   25
+  ],
+  "grandePct": 0,
+  "centroMedio": 45,
+  "pontosMedio": 587.3,
+  "batContatoMedio": 718,
+  "tempoMedio": 38.6,
+  "porPorta": {
+   "8,21": {
+    "ok": 18,
+    "n": 25
+   },
+   "23,14": {
+    "ok": 25,
+    "n": 25
+   },
+   "29,42": {
+    "ok": 24,
+    "n": 25
+   },
+   "14,14": {
+    "ok": 0,
+    "n": 25
+   }
+  }
+ }
+}

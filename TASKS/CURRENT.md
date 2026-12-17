@@ -12,3 +12,24 @@ Atualizado: 2026-12-16T05:13-03:00
 - [ ] Zumbis no jogo sem vibracao (validacao Joao).
 ## Bloqueado
 - Marco nivel3 >=99%: nao atingido (94.6-95.2%). Nao declarar.
+
+## v7 2026-12-16 14:33
+- [x] Auditoria JSON2018 aprovada, inventados quarentena.
+- [ ] Treino quartos reais v9 destravar (29,42)/(14,14); camadas/cooperacao/ajuda.
+- [ ] Publicar STATE/LOG/CURRENT GitHub e enviar raw backup7 confirmacao leitura.
+- [ ] Visual mapa real Space braains-treino-ia sempre preparado.
+
+## Backup8 2026-12-16 19:00
+- [x] Build principal aprovada Joao; lab/Space arquivados; inventario/importacao baselines.
+- [ ] Verificacao 10 episodios ao vivo build principal (portas reais, centro vao).
+- [ ] Publicar STATE/LOG/CURRENT GitHub e enviar raw backup8.
+- [ ] Treino evolutivo na build principal apos verificacao, 200 pareado atual vs anterior.
+
+## Fila unica 2026-12-16 22:00 -03 (substitui frentes paralelas)
+- [x] Etapa0 congelar/inventariar gen000-gen010 + hashes.
+- [x] Etapa1 local: treino_taco_fisico incluido append-only (1197 arq, hashes OK).
+- [ ] Etapa1 remoto: publicar artefatos+MANIFESTO.json+STATE/LOG/CURRENT+relatorio (git), baixar/hash/restaurar isolado. Bloqueio credencial git a confirmar.
+- [x] Etapa2 auditoria gen1-gen10 + 100vs100 (relatorio RECUPERACAO_EVOLUTIVA_STATUS_2026-12-16.txt).
+- [ ] Publicar STATE/LOG/CURRENT+relatorio GitHub, enviar raw ChatGPT backup 8 (1).
+- [ ] Etapa3 mecanica taco/pontuacao reproduzivel; Etapa4 visual celular aprovacao Joao; Etapa5 diagnostico isolado.
+- BLOQUEADO: gen2/gen11, treino oficial, L4-L10, integracao Two Houses ate autorizacao expressa Joao.

@@ -1,0 +1,92 @@
+{
+ "runId": "2026-12-16T06-32-06-362Z",
+ "generation": 0,
+ "params": {
+  "alignTol": 0.45,
+  "approachDist": 78,
+  "pushSpeed": 0.62,
+  "moveSpeed": 0.85,
+  "correctionGain": 0.8,
+  "repositionDist": 55,
+  "stuckTime": 2.2,
+  "orbitGain": 0.7,
+  "backoffTime": 0.6,
+  "sideBias": 0,
+  "waypointMargin": 25,
+  "slowNear": 110
+ },
+ "fitness": 1841.19,
+ "trainSeeds": {
+  "1": [
+   1100,
+   1101,
+   1102,
+   1103,
+   1104,
+   1105,
+   1106,
+   1107,
+   1108,
+   1109
+  ],
+  "2": [
+   1200,
+   1201,
+   1202,
+   1203,
+   1204,
+   1205,
+   1206,
+   1207,
+   1208,
+   1209
+  ],
+  "3": [
+   1300,
+   1301,
+   1302,
+   1303,
+   1304,
+   1305,
+   1306,
+   1307,
+   1308,
+   1309
+  ]
+ },
+ "createdAt": "2026-12-16T06:32:06.655Z",
+ "kind": "baseline",
+ "validation": {
+  "1": {
+   "n": 20,
+   "successRate": 0.75,
+   "meanTime": 13.66,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 1231.45,
+   "meanFinalDistance": 158.1,
+   "meanReward": 787.14
+  },
+  "2": {
+   "n": 20,
+   "successRate": 0.95,
+   "meanTime": 8.9,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 552.75,
+   "meanFinalDistance": 56.75,
+   "meanReward": 1347.16
+  },
+  "3": {
+   "n": 20,
+   "successRate": 0.7,
+   "meanTime": 18.67,
+   "meanCollisions": 2,
+   "meanStuck": 0.35,
+   "meanWasted": 1005.6,
+   "meanFinalDistance": 118.2,
+   "meanReward": 1271.56
+  }
+ },
+ "sha256": "bc1afa9b382bc13532cd0e5262d9f71e5a95bd83576a2c97bd93c92e19389710"
+}

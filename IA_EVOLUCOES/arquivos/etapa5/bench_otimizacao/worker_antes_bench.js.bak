@@ -1,0 +1,14 @@
+// Worker treino max3 (frente nível 3): avalia 1 indivíduo, fitness moldado
+// por episódio. Env/agente/eval originais intactos.
+'use strict';
+const {parentPort}=require('worker_threads');
+const {evaluate}=require('./etapa5_box_transport_eval.js');
+parentPort.on('message',({id,params,seeds})=>{
+  const r=evaluate(params,seeds);
+  const l3=r.episodes.filter(e=>e.level===3);
+  const shaped=l3.reduce((s,e)=>s+(e.success?1000:0)
+    -Math.min(e.finalDistance,250)*1.2-e.time*1.5-e.stuck*15-e.collisions*2,0)/(l3.length||1);
+  const fitness=shaped+250*(r.perLevel[1].successRate+r.perLevel[2].successRate);
+  parentPort.postMessage({id,fitness,perLevel:r.perLevel,overall:r.overall,
+    failSeeds3:l3.filter(e=>!e.success).map(e=>e.seed)});
+});

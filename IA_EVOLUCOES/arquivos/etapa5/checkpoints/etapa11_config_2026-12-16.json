@@ -1,0 +1,1 @@
+{"etapa":11,"base":"Etapa10AAgent","config":{"stagWindow":1.5,"navCap":8,"escape":true,"escapeAttempts":2,"escapeSeconds":2},"dev6400000":{"etapa10a":0.918,"etapa11":0.926},"validacaoInedita6500000":{"n":500,"etapa11":0.924,"etapa10a":0.912,"recuperacao":7,"regressao":1},"arquivo":"etapa11_posicionamento.js","validacao":"etapa11_validacao_2026-12-16T08-23-08-866Z.json"}

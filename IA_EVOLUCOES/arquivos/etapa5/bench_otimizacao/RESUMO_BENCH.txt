@@ -1,0 +1,24 @@
+Benchmark otimizacao treino Braains (ordem ChatGPT) — 2026-12-16
+Carga/rep: 1824 eps (24 individuos x 76: 64 nivel3 + 6 + 6), mesmos seeds
+(51M, fora treino/dev/val) e params em todas configs, 3 reps ordem rotativa.
+RAM: resourceLimits 256MB old + 32MB young por worker.
+Determinismo/fisica: succ 1709/1824, reward 2926488.6, steps identicos em
+TODAS configs/reps. Fisica intacta (Env dt=1/60, Agent.act).
+
+Config  media eps/min  min     max     wall medio  peakRSS
+A 2w x 4mundos   18647   17081   21539   5935ms      113MB
+B 2w x 8mundos   15266   10354   21421   7828ms      116MB
+D 3w x 12mundos  14303   11789   16295   7794ms      124MB
+C 2w x 12mundos  11172    9517   14413  10170ms      112MB
+Heap/worker: 10-14MB. Extra 2w x 1/2/4 mundos: 14396/13097/13741 eps/min
+(indistinguiveis; >4 mundos/worker piora). Variancia alta: VM com outras
+frentes em paralelo (neural pop512, max3, coop, zumbis) durante o bench.
+
+Escolha: A (2 workers x 4 mundos) — melhor media e melhor minimo entre A-D.
+Aplicado em etapa5_train_max3_nivel3.js (WORKERS/WORLDS via env, padrao
+2/4, resourceLimits) e etapa5_train_max3_worker.js (mundos intercalados).
+Fitness verificado identico ao worker antigo (1367.1555, failSeeds iguais).
+Processo max3 ja em execucao nao afetado; vale pras proximas execucoes.
+Auditoria: treinador era NW=2 fixo, eps sequenciais/worker, sem limite RAM;
+frenteA/max2 antigos NW=4. Gargalo real e contencao entre frentes paralelas
+na VM 4 nucleos, nao mundos/worker.

@@ -1,0 +1,203 @@
+{
+ "createdAt": "2026-12-16T08:29:40.675Z",
+ "jobsPerRep": 1824,
+ "ramLimitMBperWorker": 256,
+ "deterministic": true,
+ "summary": [
+  {
+   "config": "A0",
+   "workers": 2,
+   "worlds": 1,
+   "meanWallMs": 8271.3,
+   "meanEpsPerMin": 14396.1,
+   "minEpsPerMin": 10407,
+   "maxEpsPerMin": 20602.4,
+   "meanPeakRSSMB": 111.7
+  },
+  {
+   "config": "A",
+   "workers": 2,
+   "worlds": 4,
+   "meanWallMs": 8789.7,
+   "meanEpsPerMin": 13740.8,
+   "minEpsPerMin": 8769.2,
+   "maxEpsPerMin": 18980.2,
+   "meanPeakRSSMB": 110.3
+  },
+  {
+   "config": "A2",
+   "workers": 2,
+   "worlds": 2,
+   "meanWallMs": 8914,
+   "meanEpsPerMin": 13097,
+   "minEpsPerMin": 9677.2,
+   "maxEpsPerMin": 17847.4,
+   "meanPeakRSSMB": 112.7
+  }
+ ],
+ "results": [
+  {
+   "config": "A0",
+   "workers": 2,
+   "worlds": 1,
+   "wallMs": 10516,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 10407,
+   "stepsPerSec": 139074,
+   "peakRSSMB": 115,
+   "workerHeapMB": [
+    10,
+    12
+   ],
+   "rep": 1
+  },
+  {
+   "config": "A2",
+   "workers": 2,
+   "worlds": 2,
+   "wallMs": 9301,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 11766.5,
+   "stepsPerSec": 157241,
+   "peakRSSMB": 114,
+   "workerHeapMB": [
+    12,
+    12
+   ],
+   "rep": 1
+  },
+  {
+   "config": "A",
+   "workers": 2,
+   "worlds": 4,
+   "wallMs": 12480,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 8769.2,
+   "stepsPerSec": 117188,
+   "peakRSSMB": 109,
+   "workerHeapMB": [
+    9,
+    12
+   ],
+   "rep": 1
+  },
+  {
+   "config": "A2",
+   "workers": 2,
+   "worlds": 2,
+   "wallMs": 6132,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 17847.4,
+   "stepsPerSec": 238503,
+   "peakRSSMB": 111,
+   "workerHeapMB": [
+    12,
+    11
+   ],
+   "rep": 2
+  },
+  {
+   "config": "A",
+   "workers": 2,
+   "worlds": 4,
+   "wallMs": 5766,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 18980.2,
+   "stepsPerSec": 253642,
+   "peakRSSMB": 111,
+   "workerHeapMB": [
+    12,
+    11
+   ],
+   "rep": 2
+  },
+  {
+   "config": "A0",
+   "workers": 2,
+   "worlds": 1,
+   "wallMs": 5312,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 20602.4,
+   "stepsPerSec": 275320,
+   "peakRSSMB": 110,
+   "workerHeapMB": [
+    12,
+    12
+   ],
+   "rep": 2
+  },
+  {
+   "config": "A",
+   "workers": 2,
+   "worlds": 4,
+   "wallMs": 8123,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 13472.9,
+   "stepsPerSec": 180045,
+   "peakRSSMB": 111,
+   "workerHeapMB": [
+    12,
+    11
+   ],
+   "rep": 3
+  },
+  {
+   "config": "A0",
+   "workers": 2,
+   "worlds": 1,
+   "wallMs": 8986,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 12178.9,
+   "stepsPerSec": 162753,
+   "peakRSSMB": 110,
+   "workerHeapMB": [
+    11,
+    10
+   ],
+   "rep": 3
+  },
+  {
+   "config": "A2",
+   "workers": 2,
+   "worlds": 2,
+   "wallMs": 11309,
+   "done": 1824,
+   "succ": 1709,
+   "rewardSum": 2926488.6,
+   "stepsSum": 1462502,
+   "epsPerMin": 9677.2,
+   "stepsPerSec": 129322,
+   "peakRSSMB": 113,
+   "workerHeapMB": [
+    12,
+    12
+   ],
+   "rep": 3
+  }
+ ],
+ "note": "VM sob contencao de outras frentes paralelas durante o bench"
+}

@@ -1,0 +1,23 @@
+{
+ "runId": "2026-12-16T07-31-35-266Z",
+ "front": "B",
+ "generation": 25,
+ "params": {
+  "alignTol": 0.6883453636041805,
+  "approachDist": 74.19328463729482,
+  "pushSpeed": 0.7151972228348382,
+  "moveSpeed": 0.5442433169418945,
+  "correctionGain": 1.9056445460602642,
+  "repositionDist": 32.4312105816789,
+  "stuckTime": 3.3312512120982594,
+  "orbitGain": 2.303175557942392,
+  "backoffTime": 0.11650602934844792,
+  "sideBias": 0.6744055639885367,
+  "waypointMargin": 58.99405568882675,
+  "slowNear": 71.55762689952553
+ },
+ "fitness": 147777.30493307728,
+ "trainSuccess": 0.844,
+ "createdAt": "2026-12-16T07:36:36.866Z",
+ "sha256": "904cdde4d5a4b2cc3c0f379424977b4ddde04cce7a4cb07a607065dd1d4eab64"
+}

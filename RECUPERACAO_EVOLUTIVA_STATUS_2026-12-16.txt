@@ -1,0 +1,105 @@
+RECUPERACAO_EVOLUTIVA_STATUS_2026-12-16
+Gerado: 2026-12-16T22:02:09-03:00 (America/Sao_Paulo) | Fila unica ChatGPT etapas 0-2 | SEM treino oficial, SEM geracao nova
+Estado: treino oficial PAUSADO por ordem do Joao 2026-12-16 21:44. gen2 (noturno) e gen11 (taco) BLOQUEADAS.
+
+== RESUMO DIRETO ==
+- Nao ha prova de evolucao. Noturno: campeao identico ao anterior, 100 vs 100, contaminado (sem taco fisico).
+- Taco fisico gen000-gen010: campeao mudou algumas vezes, mas SEM validacao inedita pareada (parou gen10 de 12; validacao final nunca rodou). Candidato incompleto, nao promovido.
+- Backup IA_EVOLUCOES local integro (1180/1180 hashes OK), mas GitHub so tem README+MANIFESTO.sha256 (commit 1ceb5c5, inspecao ChatGPT); artefatos e MANIFESTO.json NAO confirmados remotos. Restauracao remota PENDENTE.
+- Treino taco (gen000-gen010) ainda NAO esta no IA_EVOLUCOES local (manifesto gerado 21:31, treino comecou 21:40).
+
+== ETAPA 0 - CONGELAR/PRESERVAR (inventario) ==
+neural/: 382 arquivos, 127171906 bytes
+etapa5/: 678 arquivos, 9111651 bytes
+frenteC_zumbis/: 89 arquivos, 133603 bytes
+build_etapa3/: 8 arquivos, 937408 bytes
+relatorios/: 42 arquivos, 8189402 bytes
+Nada apagado/sobrescrito nesta auditoria. Checkpoints abaixo somente leitura.
+
+== LINHAGEM A - treino_noturno (v13, SEM taco fisico = CONTAMINADO) ==
+gen | arquivo_sha256 | bytes | pop | unicos | dup | campeao_hash(cfg) | campeao=anterior | fitness_best | media | pct L0-L3 | centro_px | tempo_s
+gen000 | ea5b050156f51b6153ace079528780e0bf5bd1a9286c4fc00ad72207cdef00c4 | 5802 | 36 | 36 | 0 | 5e9e34656927825e53779b90b625ea625e6cca64eabc6d172c349822e9379c7a | - | 888.92 | 846.8 | [100, 100, 100, 100] counts=[48, 48, 48, 12]/[48, 48, 48, 12] | 12.4 | 24.5
+gen001 | 8e797b93b5f338c33e8020219540370568d5b3edc4fb2835054ac1f3f8da5e51 | 6172 | 36 | 36 | 0 | 5e9e34656927825e53779b90b625ea625e6cca64eabc6d172c349822e9379c7a | True | 889.27 | 843.4 | [100, 100, 100, 100] counts=[48, 48, 48, 12]/[48, 48, 48, 12] | 11.9 | 23.9
+gen002 | 774d06508ff8b696b8493ee67c62803aa487abe7d333ef0f019c0e30b16a7569 | 6441 | 36 | 36 | 0 | 5e9e34656927825e53779b90b625ea625e6cca64eabc6d172c349822e9379c7a | True | 889.27 | 860.3 | [100, 100, 100, 100] counts=[48, 48, 48, 12]/[48, 48, 48, 12] | 11.9 | 23.9
+gen003 | AUSENTE (nunca gerado; linhagem parou antes)
+gen004 | AUSENTE (nunca gerado; linhagem parou antes)
+gen005 | AUSENTE (nunca gerado; linhagem parou antes)
+gen006 | AUSENTE (nunca gerado; linhagem parou antes)
+gen007 | AUSENTE (nunca gerado; linhagem parou antes)
+gen008 | AUSENTE (nunca gerado; linhagem parou antes)
+gen009 | AUSENTE (nunca gerado; linhagem parou antes)
+gen010 | AUSENTE (nunca gerado; linhagem parou antes)
+
+== LINHAGEM B - treino_taco_fisico (v14, taco fisico = CANDIDATO INCOMPLETO) ==
+gen | arquivo_sha256 | bytes | pop | unicos | dup | campeao_hash(cfg) | campeao=anterior | fitness_best | media | pct L0-L3 | centro_px | tempo_s
+gen000 | 8d24e25fafe62e3a1d7761947683eb9bae4e274950593d26ae77e007ca1b762a | 5318 | 12 | 12 | 0 | 4e6265b1950d76a8153d2ef697fc08d85e4a998dcc895a8bd3b41c63b61c62ea | - | 919.86 | 653.3 | [75, 81.3, 75, 25] counts=[12, 13, 12, 1]/[16, 16, 16, 4] | 34.4 | 36.1
+gen001 | 91de22a02ca0503acb80c2ffe5508d39df3e6a2fe2df79591e754df354111b27 | 5947 | 12 | 12 | 0 | 1b0d6658f48ac65083e346c3459a8d9107ded40efc32aa3e229b781cde981c47 | False | 923.89 | 716.6 | [75, 81.3, 75, 25] counts=[12, 13, 12, 1]/[16, 16, 16, 4] | 40.1 | 41.7
+gen002 | 5ee19128c00db7dbaf12c9a53db06529c534d43ea2006d8e790e0b7771102647 | 6667 | 12 | 12 | 0 | 110045f659c118513fceaeda5f98af625b2a0df1790826e307ae52129d57e2d9 | False | 927.23 | 729.6 | [75, 81.3, 62.5, 25] counts=[12, 13, 10, 1]/[16, 16, 16, 4] | 43.3 | 39.5
+gen003 | 67e6ceba54cd96d4275fe5cbf3eb3fd5fef98d49fb7413f7fcceddc9765e91fb | 7388 | 12 | 12 | 0 | 1b0d6658f48ac65083e346c3459a8d9107ded40efc32aa3e229b781cde981c47 | False | 933.94 | 772.9 | [75, 81.3, 75, 50] counts=[12, 13, 12, 2]/[16, 16, 16, 4] | 33.6 | 49.2
+gen004 | 9a94048accc721612230a5f817c521d723d5939bef1e624ed8495361b939f246 | 7892 | 12 | 12 | 0 | 1b0d6658f48ac65083e346c3459a8d9107ded40efc32aa3e229b781cde981c47 | True | 975.08 | 775.8 | [75, 93.8, 75, 50] counts=[12, 15, 12, 2]/[16, 16, 16, 4] | 31.1 | 41
+gen005 | 8b45d7b263e39dc3a54417becdf1ecb5354860d63964ab16f1006d023116f8bb | 8374 | 12 | 12 | 0 | 1867e4de627859b64301dc87892ea320a67eb5a53865f82f3950d0c13e024709 | False | 839.76 | 695.1 | [75, 75, 68.8, 50] counts=[12, 12, 11, 2]/[16, 16, 16, 4] | 34.7 | 32.1
+gen006 | 551a1597fa4a0dcce8efa18e72062ecb933860538426d4cfa437f2a11b685c69 | 8784 | 12 | 12 | 0 | c0567ea2cb4940c90c18f7b2d2a230f2b4dba38d508bdb045df41f2508d1e38e | False | 869.47 | 693.3 | [75, 75, 75, 25] counts=[12, 12, 12, 1]/[16, 16, 16, 4] | 33.1 | 30.7
+gen007 | 58bff6515b5321194712d1944e200942c92402b641fa5f6864228fd1f112d940 | 9421 | 12 | 12 | 0 | 1867e4de627859b64301dc87892ea320a67eb5a53865f82f3950d0c13e024709 | False | 874.93 | 765.9 | [75, 75, 75, 50] counts=[12, 12, 12, 2]/[16, 16, 16, 4] | 33.8 | 29.8
+gen008 | 966b8ac8ef5b799985f42e921e94c69b79c2a0b6c4a7b7568ef17da98dffde8f | 9871 | 12 | 12 | 0 | 64f87bf04762d765428b75e8fb417d5fd6d4905f99e14e09947f4417cfb1b7e3 | False | 888.73 | 764.8 | [75, 75, 75, 50] counts=[12, 12, 12, 2]/[16, 16, 16, 4] | 31.8 | 29.3
+gen009 | 475e05cf7b7e3e4003d46fbc057a42c31a2940007e30915f01c0380d16708fb6 | 10566 | 12 | 12 | 0 | 64f87bf04762d765428b75e8fb417d5fd6d4905f99e14e09947f4417cfb1b7e3 | True | 891.29 | 822.6 | [75, 81.3, 75, 50] counts=[12, 13, 12, 2]/[16, 16, 16, 4] | 36.1 | 26.9
+gen010 | e3fdff3ba36e332232f6c6f68b721adacb5a6e2a08ab24335dfa49038cedb91e | 11061 | 12 | 12 | 0 | 64f87bf04762d765428b75e8fb417d5fd6d4905f99e14e09947f4417cfb1b7e3 | True | 842.54 | 793.5 | [75, 75, 75, 50] counts=[12, 12, 12, 2]/[16, 16, 16, 4] | 31.8 | 27.9
+
+Tentativa1 taco (historico incompleto): neural/treino_taco_fisico/tentativa1_sem_recuperacao/gen000.json
+  sha256=0b3540768cfee24890e7ca41b3dc18ce6dd371996af83a5087aa30c748f3b8aa bytes=5486 pop=18 genes=6 (sem batNavDist/navBatPeriod/recoveryT) fitness_best=599.76 pct=[50, 50, 45, 40]; gen001+ AUSENTES.
+
+== CODIGO/LOGS (hashes) ==
+10ec965b4c51f240cc53f274b47802ad5b10678d82c9400bfcb10260f90c4b77  5006B  neural/treino_noturno/treino_noturno.js
+240135db49e595ee93a8ded0e673c08026681f116723386e51e5002de98884c3  30879B  neural/treino_noturno/v13_motor_centro.js
+fc9c6f95f02191ae8808e2f946a10e762be2962232fde88c5d2df88abdd07aa4  2089B  neural/treino_noturno/worker.js
+b0c549f877af7015343dfc660be4c8b2f29147fbd26d09a287f9101a5d200281  823B  neural/treino_noturno/logs/treino_noturno.log
+72e8afa43ae77c02666f5ed5c5c25d219992ff69552c3e93c221829f45d96bc1  879B  neural/treino_noturno/logs/treino_noturno_resume.log
+84afcaced3f9f25c9d0c618c35407e234aa623964796621284b959f5475efb76  3196B  neural/treino_noturno/validacao_gen1_2026-12-17T00-12-30-094Z.json
+ad0a7636da0de5b21b4cdc62b1847087ec452b6a6a0458ed9091b44fbba86671  1841B  neural/treino_noturno/congelado_gen1/MANIFESTO_AUDITORIA_GEN1.json
+be53799137a7539f61c34ff635b091c99faf3382f9dc4b0f2ec879681082ec03  5344B  neural/treino_taco_fisico/treino_taco.js
+228fe0558dab18b1188efaccab81340971c11567187a1cc8a2572bdde476738a  33161B  neural/treino_taco_fisico/v14_motor_taco.js
+8cb5412b5d7c943ba9ee34dcb437c52bdf6c053a7532fcd1e6550f2e307198d3  2230B  neural/treino_taco_fisico/worker.js
+ae07d2668b05b6a21f1063f991ce044f37185f94d8ca52ad2c03356179cd589b  4808B  neural/treino_taco_fisico/logs/treino_taco.log
+154440390d1d5d7f992ebf9e6364d0b306ffa5bc5795150c3e7c354626e93487  725B  neural/treino_taco_fisico/tentativa1_sem_recuperacao/treino_taco.log
+
+== ETAPA 2 - AUDITORIA EVOLUTIVA ==
+Operadores (codigo, nao log):
+- Noturno: pop36, elites6 copiados verbatim, resto crossover uniforme + mutacao uniforme sigma0.18 (g<20), RNG mulberry32 seed20261216, seeds avaliacao 110M+g*1M, NPER12.
+- Taco: pop12, elites5 copiados verbatim, resto crossover uniforme + mutacao sigma0.22 (g<8) / 0.10, RNG seed202612162130, seeds 420M+g*1M, NPER4 (16 eps/nivel, L3 4 eps: pct grosso/ruidoso), fases g0-4=fase0, g5-9=fase1, g10-11=fase2 (fitness NAO comparavel entre fases).
+Diversidade: genomas unicos 36/36 (noturno) e 12/12 (taco) em TODAS as geracoes, duplicatas=0. Mas desvio dos genes taco caiu (ex. batNavDist std 33.3->5.9, recoveryT 0.57->0.02 gen0->gen10): convergencia parcial.
+Campeao noturno: MESMO hash gen000=gen001=gen002=cfg v12 anterior (sizeW1 forceNear0.25 switchT14 finalScale1). Populacao mudou, elite nao. Ganho evolutivo zero por construcao; centro 11.9px no treino = variacao de seed.
+Campeao taco: mudou gen0->1->2, repetiu gen1=gen3=gen4, gen5=gen7, gen8=gen9=gen10. Fitness best nao monotono e muda de fase; sem validacao inedita nao prova melhora.
+Anterior taco (cfg base, fase2, seeds410M, n=100/100/100/25): fitness706.01 pct[74,74,67,32] centro45px tempo38.6s. Campeao gen10 avaliado em treino fase2 n=16/16/16/4 pct[75,75,75,50] centro31.8px: amostras/seeds diferentes, NAO pareado, NAO e prova.
+LACUNAS explicitas (nao reconstruidas):
+- Checkpoints NAO guardam fitness individual: distribuicao (min/mediana/std/empates/saturacao) irrecuperavel; so best+media por geracao.
+- Sem log por individuo de selecao/crossover/mutacao (pais, filhos, rejeitados): so operadores no codigo.
+- Estado do RNG nao checkpointado: retomada exata da sequencia evolutiva nao garantida.
+- Noturno gen003-gen010 nunca existiram (VM reiniciou; resumes morreram). Taco relatorio final/validacao 430M nunca rodaram.
+- Lab dt1/60 AABB sem rotacao, nao Box2D; L3 sequencial proxy, nao equipe simultanea; raios so no visual.
+
+== 100 vs 100 EVIDENCIADO (validacao gen1 noturno) ==
+Arquivo 84afcaced3f9f25c9d0c618c35407e234aa623964796621284b959f5475efb76 stamp=2026-12-17T00:12:30.094Z seeds ineditas base300M, cfgGen1==cfgAnterior: True
+L0: gen1 200/200=100% vs anterior 200/200=100% delta=0pp IC95=[98.12, 100] discordantes=0
+L1: gen1 200/200=100% vs anterior 200/200=100% delta=0pp IC95=[98.12, 100] discordantes=0
+L2: gen1 200/200=100% vs anterior 200/200=100% delta=0pp IC95=[98.12, 100] discordantes=0
+L3: gen1 300/300=100% vs anterior 300/300=100% delta=0pp IC95=[98.74, 100] discordantes=0
+Centro vao 13.05 vs 13.05px; tempo 24.4 vs 24.4s. Conclusao: igualdade exata, evolucao zero; e contaminado sem taco fisico.
+
+== ETAPA 1 - BACKUP IA_EVOLUCOES ==
+Local: repo_backup/IA_EVOLUCOES/arquivos 1180 arquivos 97683742 bytes armazenados (145388281 originais). sha256sum -c MANIFESTO.sha256: 1180 OK, 0 FAILED (verificado nesta auditoria).
+README.md sha256=d0f61fd1520bb54f375f37757bb06ba4c7997f9d5109d13878ca7778dea4e7ba MANIFESTO.json sha256=53154cdff21e39abaafe17abd141cadf5b7b9da97ba53fdbc8f6c69f47100499 MANIFESTO.sha256 sha256=41ad9f1803e8c8e30e24c285c4b01412ccdd57672978536256d4fa7318aa7d37
+Manifesto (21:31-03) inclui treino_noturno gen000-gen002+validacao, NAO inclui treino_taco_fisico (comecou 21:40) nem scripts de auditoria 21:53. neural/ atual 382 arquivos vs 363 no manifesto (+19).
+Restauracao LOCAL amostra: gen001.json+validacao copiados p/ diretorio isolado, hashes identicos ao manifesto, JSON parse OK, pop36. Restauracao completa isolada: NAO feita.
+GitHub v3rm3c1d4/braains-backup IA_EVOLUCOES: README raw confirmado legivel nesta auditoria; commit 1ceb5c5 contem so README.md+MANIFESTO.sha256 (inspecao ChatGPT). MANIFESTO.json e os 1180 artefatos NAO confirmados remotos. Backup remoto NAO restauravel ainda.
+STATE/LOG/CURRENT publicos desatualizados (STATE publicado 05:13 backup6); locais atualizados com esta auditoria, publicacao pendente.
+
+== CLASSIFICACAO ==
+- noturno gen000-gen002: CONTAMINADO (sem taco fisico), historico, nunca promover.
+- taco gen000-gen010: CANDIDATO INCOMPLETO (taco fisico, sem validacao inedita, sem backup remoto).
+- tentativa1 gen000: HISTORICO INCOMPLETO.
+- 100vs100: VALIDO como prova de igualdade, INVALIDO como prova de evolucao.
+
+== PROXIMA TAREFA (fila unica, nesta ordem) ==
+1. Etapa1 fechar: adicionar treino_taco_fisico+auditoria ao IA_EVOLUCOES (append-only, novo manifesto), publicar artefatos+MANIFESTO.json no GitHub (git, arquivo 33.7MB > limite web 25MB), baixar, conferir hashes, restaurar isolado. Sem isso, sem treino.
+2. Publicar STATE/LOG/CURRENT + este relatorio no GitHub e enviar raw ao ChatGPT backup 8 (1) p/ confirmacao.
+3. Etapa3: comprovar mecanica taco/pontuacao reproduzivel; Etapa4 visual celular + aprovacao Joao; Etapa5 diagnostico isolado 100 descendentes (processos de auditoria isolada iniciados 21:53 ainda rodando no snapshot, resultado pendente).
+4. gen11/gen2/treino oficial/integracao: so com autorizacao expressa do Joao apos 1-3.

@@ -1,0 +1,38 @@
+{
+ "etapa": 12,
+ "base": "Etapa11Agent",
+ "config": {
+  "alignTimeout": 4.5,
+  "stallWindow": 6,
+  "destStallWindow": 10,
+  "forceExtractAfter": 2,
+  "maxInterventions": 16
+ },
+ "dev6400000": {
+  "etapa11": "463/500 92.6%",
+  "etapa12": "490/500 98.0% rec27 reg0"
+ },
+ "validacaoInedita6600000": {
+  "n": 500,
+  "etapa12": 0.976,
+  "etapa11": 0.894,
+  "transicoes": {
+   "recuperacao": 43,
+   "regressao": 2,
+   "preservacao": 445,
+   "persistente": 10
+  }
+ },
+ "throughputEpsSec": 15.42,
+ "workers": 2,
+ "arquivo": "etapa12_empurrao.js",
+ "validacao": "etapa12_validacao_2026-12-16T08-32-39-045Z.json",
+ "hashes": {
+  "etapa12": "b924ce82fafac562773291eed6b515164c00e9f44222bca38afb5d78422f881b",
+  "etapa11": "d8fe607dec99ba6001c51fb925434fef2863e6b5e60903dc9b90e099b9c94a4a",
+  "envFast": "d0236d3aa98fb265a6c0fd1da893805164b7da771c93126bc7997e6274f258a0",
+  "frenteB": "bbf74dba249912388349f48e86f68cb22ddcb2019f4c3195b4d5642520edf159",
+  "planejador": "9a543f837ae604a6dffc8dd7ad916ed743a614a870144b1fb9e85e7234797b0e",
+  "agenteV2": "55e04a037a6e68b46f78c3301cdb083d824fca576c830a482ba8d1b97d5051e2"
+ }
+}

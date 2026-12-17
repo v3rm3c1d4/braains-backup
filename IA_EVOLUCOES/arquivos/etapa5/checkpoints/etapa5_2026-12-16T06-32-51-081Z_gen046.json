@@ -1,0 +1,178 @@
+{
+ "runId": "2026-12-16T06-32-51-081Z",
+ "generation": 46,
+ "params": {
+  "alignTol": 0.5462534858130887,
+  "approachDist": 75.62358763841694,
+  "pushSpeed": 1,
+  "moveSpeed": 0.9353545702051358,
+  "correctionGain": 2.7499023997452423,
+  "repositionDist": 45.022229705874324,
+  "stuckTime": 4,
+  "orbitGain": 1.4557977522042698,
+  "backoffTime": 0.9302882474570715,
+  "sideBias": 1,
+  "waypointMargin": 37.1835479858838,
+  "slowNear": 131.80485928641824
+ },
+ "fitness": 3300.94,
+ "trainSeeds": {
+  "1": [
+   1100,
+   1101,
+   1102,
+   1103,
+   1104,
+   1105,
+   1106,
+   1107,
+   1108,
+   1109
+  ],
+  "2": [
+   1200,
+   1201,
+   1202,
+   1203,
+   1204,
+   1205,
+   1206,
+   1207,
+   1208,
+   1209
+  ],
+  "3": [
+   1300,
+   1301,
+   1302,
+   1303,
+   1304,
+   1305,
+   1306,
+   1307,
+   1308,
+   1309,
+   1310,
+   1311,
+   1312,
+   1313,
+   1314,
+   1315,
+   1316,
+   1317,
+   1318,
+   1319,
+   1320,
+   1321
+  ]
+ },
+ "createdAt": "2026-12-16T06:33:43.257Z",
+ "kind": "final-best",
+ "validation": {
+  "1": {
+   "n": 20,
+   "successRate": 1,
+   "meanTime": 7.57,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 662.25,
+   "meanFinalDistance": 41.7,
+   "meanReward": 1319
+  },
+  "2": {
+   "n": 20,
+   "successRate": 1,
+   "meanTime": 8.09,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 638.15,
+   "meanFinalDistance": 41.55,
+   "meanReward": 1535.52
+  },
+  "3": {
+   "n": 20,
+   "successRate": 1,
+   "meanTime": 11.11,
+   "meanCollisions": 0.95,
+   "meanStuck": 0.15,
+   "meanWasted": 823.7,
+   "meanFinalDistance": 41.7,
+   "meanReward": 1769.13
+  }
+ },
+ "validationOverall": {
+  "n": 60,
+  "successRate": 1,
+  "meanTime": 8.92,
+  "meanCollisions": 0.32,
+  "meanStuck": 0.05,
+  "meanWasted": 708.03,
+  "meanFinalDistance": 41.65,
+  "meanReward": 1541.22
+ },
+ "train": {
+  "1": {
+   "n": 10,
+   "successRate": 1,
+   "meanTime": 7.66,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 683.4,
+   "meanFinalDistance": 41.9,
+   "meanReward": 1290.58
+  },
+  "2": {
+   "n": 10,
+   "successRate": 1,
+   "meanTime": 8.23,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 665.4,
+   "meanFinalDistance": 41.2,
+   "meanReward": 1493.81
+  },
+  "3": {
+   "n": 22,
+   "successRate": 1,
+   "meanTime": 10.79,
+   "meanCollisions": 1.09,
+   "meanStuck": 0.05,
+   "meanWasted": 731.41,
+   "meanFinalDistance": 41.82,
+   "meanReward": 1795.58
+  }
+ },
+ "baselineValidation": {
+  "1": {
+   "n": 20,
+   "successRate": 0.9,
+   "meanTime": 9.66,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 688.7,
+   "meanFinalDistance": 117.75,
+   "meanReward": 1057.31
+  },
+  "2": {
+   "n": 20,
+   "successRate": 1,
+   "meanTime": 9.18,
+   "meanCollisions": 0,
+   "meanStuck": 0,
+   "meanWasted": 459.85,
+   "meanFinalDistance": 41.8,
+   "meanReward": 1539.86
+  },
+  "3": {
+   "n": 20,
+   "successRate": 0.95,
+   "meanTime": 13.63,
+   "meanCollisions": 1.4,
+   "meanStuck": 0.7,
+   "meanWasted": 525,
+   "meanFinalDistance": 60.85,
+   "meanReward": 1671.55
+  }
+ },
+ "sha256": "5abd0bad3ea7a1c29934d6cae732c65dfa103aa92abe0f2fbe871451e2959c98"
+}
