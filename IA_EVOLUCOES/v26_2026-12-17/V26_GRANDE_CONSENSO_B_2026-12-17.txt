@@ -1,0 +1,22 @@
+V26 GRANDE149 CONSENSO B — 2026-12-17 (Box2D, falha=0, sem permissao)
+Staging oeste sem mover id17/row22 como requisito: rota nao exige mover
+id17 nem parede row22 (intacta). Contato incidental desloca id17 ~34px
+norte (283,1600)->(284,1566) no replay; registrado, nao escondido.
+Sequencia: extracao v24 -> diagonal NE -> limpa id153 p/ oeste (staging
+norte/oeste livre) -> staging oeste COM -> leste vertical x448 -> stand
+sul -> norte vertical y1330 -> staging leste-sul (gate contato x>=488)
+-> rotacao ponta sul p/ oeste y fixo1408 (gate trajetoria para -12deg,
+forca cap56) -> rota norte x348 (gate exato 348,1386) -> stand norte
+-> sul horizontal eixo porta -> staging oeste acesso norte -> final
+leste COM centro vao (forca cap52, gate angulo).
+A/B PAREADO 25 grande seeds INEDITAS 740000000+i, 4 workers:
+v26 23/25 vs v25 0/25. Meta >=20/25 ATINGIDA. Falso sucesso 0/50,
+falha com pontos 0. Centro mediana 19px (v25 116), tempo mediano
+sucesso 75.5s, batContact mediana 10 (empurrao corpo+taco fisico).
+Falhas 2/25 seeds 740000009/016: extracao nao completou, caixa
+(320,1687) ang0, centro383. Gen12/confirmacao100 seguem bloqueadas
+ate visual Joao + decisao; meta95/100 cada caso nao provada (92% aqui).
+Prints/replay: prints_grande149_v26/ (9 frames + replay_trace.json
+seed740000000 ok centro20). Motor v26_motor_box2d.js.
+Proximo: visual Joao, confirmacao 100 grande + regressao portas,
+corrigir extracao seeds falha e deslocamento incidental id17.

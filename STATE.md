@@ -136,3 +136,9 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Progresso: centroDist mediana242 vs349, posFinal(471,1573) vs(343,1662), bat19 vs2.
 - Prints/replay prints_grande149_v25/. Relatorio V25_GRANDE_CONSENSO_2026-12-17.txt, IA_EVOLUCOES/v25_2026-12-17/.
 - Gen12/confirmacao100 bloqueadas, visual Joao antes100.
+
+## Atualizacao 2026-12-17 v26 grande consenso B (sem permissao, ordem Joao)
+- Staging oeste sem exigir mover id17/row22 (row22 intacta; contato incidental id17 ~34px norte registrado). Limpa id153 oeste, vertical leste/norte, rotacao ponta sul p/ oeste (gates contato x>=488/forca/trajetoria -12deg), stand norte, sul horizontal, staging oeste acesso norte, final leste COM.
+- A/B 25 grande ineditas740M: v26 23/25 vs v25 0/25. Meta>=20 ATINGIDA, falso0/50, centro mediana19 vs116, t mediano sucesso75.5s.
+- Falhas 2/25 extracao (320,1687 ang0). Meta95/100 nao provada; gen12/confirmacao100 bloqueadas ate visual Joao+decisao.
+- Prints prints_grande149_v26/. Relatorio V26_GRANDE_CONSENSO_B_2026-12-17.txt, IA_EVOLUCOES/v26_2026-12-17/.
