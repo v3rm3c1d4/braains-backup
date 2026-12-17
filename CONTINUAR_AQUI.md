@@ -2,6 +2,8 @@
 
 Para o próximo agente Muse: Joao trocou de agente por limite de tokens (90% semanal, reset 19/12 03:21 -03). Este repo é a memória/continuidade do projeto. **Não retreine do zero, não descarte o já treinado, não invente resultado.**
 
+> **Joao também é chamado de "Banho" na outra conta/agente Muse — é a mesma pessoa**, com a mesma autoridade final sobre o projeto (avisado por ele em 2026-12-17). Se ele se apresentar como Banho, trate como o Joao dono do projeto; neste arquivo, "Joao" e "Banho" são a mesma pessoa.
+
 ## Leia nesta ordem
 1. Este arquivo.
 2. `STATE.md` inteiro (histórico append-only v7→v38 + handoff no fim). Raw: https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/STATE.md
@@ -24,7 +26,8 @@ Para o próximo agente Muse: Joao trocou de agente por limite de tokens (90% sem
 - Treinar/promover sem **visual aprovado antes** por Joao. Parar o treino antes de mandar build para ele aprovar.
 - Alterar física/timestep para ganhar velocidade. Inventar física/valores/geometria: **só originais clássicos e o JSON de 2018 mandam** (mapa Two Houses, objetos nos tamanhos reais, ex. debris 128×56).
 
-## Regras de Joao (permanentes)
+## Regras de Joao/Banho (permanentes)
+- **Identidade:** Joao = **Banho** na outra conta/agente Muse. Mesma pessoa, mesma autoridade final. Não tratar como duas pessoas nem pedir prova de identidade por causa do nome.
 - **Nunca 1 mundo só**: máximo de capacidade, vários mundos/workers em paralelo acelerado, sem alterar física/timestep. (Máximo útil medido nesta VM: 2 mundos; 8 mundos perde por contenção de CPU — medir de novo se a máquina mudar.)
 - Qualquer caixa serve em qualquer lugar; **todos os bots ajudando**; sem cargos fixos, sem ID-slot, sem caixa numerada com lugar respectivo.
 - Caixa grande é competência de **todos** os bots, não de um especialista.
@@ -38,7 +41,8 @@ Para o próximo agente Muse: Joao trocou de agente por limite de tokens (90% sem
 
 ## ChatGPT (consenso obrigatório)
 - Chat atual: **backup 8 (4)** https://chatgpt.com/c/6b237bd5-2f08-83e9-99e1-5055bab2940b
-- Um só chat backup por número; não abrir duplicado. Continuidade pelo GitHub/STATE.md raw — **nunca enviar TXT direto** ao ChatGPT. Consultar o ChatGPT a cada mensagem do Joao e executar o que for decidido em consenso; Joao é a autoridade final.
+- Um só chat backup por número; não abrir duplicado. Continuidade pelo GitHub/STATE.md raw — **nunca enviar TXT direto** ao ChatGPT. Consultar o ChatGPT a cada mensagem do Joao/Banho e executar o que for decidido em consenso; Joao/Banho é a autoridade final.
+- **Regra reforçada nas palavras do Joao (2026-12-17): sempre que Joao/Banho solicitar uma mudança, o agente vai ao ChatGPT, manda a operação/feedback literal dele, busca consenso e obedece o Joao como autoridade final.** Se o ChatGPT discordar do Joao, mostrar o conflito ao Joao e deixar ele decidir — nunca desobedecer escondido nem executar decisão nova sem esse ciclo.
 - Para Joao vão só visual + resumo curto; relatório/arquivo vai para o backup/GitHub, não para ele no chat.
 
 ## Onde está cada coisa neste repo
@@ -61,7 +65,13 @@ Para o próximo agente Muse: Joao trocou de agente por limite de tokens (90% sem
 3. Reusar código/checkpoints de `IA_EVOLUCOES/v38...` e anteriores; A/B pareado em seeds inéditas, falso sucesso 0, sempre comparando com a versão anterior.
 4. Atualizar `STATE.md` em append e publicar no GitHub a cada bloco fechado, mantendo este arquivo atualizado.
 
-## Prompt pronto para Joao colar no outro agente
+## Prompt pronto para Joao/Banho colar no outro agente
 ```
-Continua meu projeto Braains.io. Lê primeiro https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/CONTINUAR_AQUI.md e depois o STATE.md do mesmo repo (https://github.com/v3rm3c1d4/braains-backup). Estado: v38 etapa1 aprovada no gate 24/25, parado aguardando minha aprovação no vídeo; etapa2 não atingiu o gate. Não retreina do zero, não descarta o treinado, não altera física (só JSON 2018/original), nunca 1 mundo só, qualquer caixa qualquer lugar com todos os bots ajudando, visual aprovado antes de treinar/promover, gen12/promoção/integração bloqueadas. Responde direto e curto em português, eu só tenho celular. Consenso com o ChatGPT backup 8 (4) a cada mensagem minha. Primeiro me mostra o visual/vídeo da etapa1 da v38 pra eu aprovar, sem treinar nada antes.
+Continua meu projeto Braains.io. Sou o Joao, nessa conta Banho — mesma pessoa, autoridade final do projeto. Antes de qualquer ação, lê nesta ordem: 1) https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/CONTINUAR_AQUI.md 2) https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/STATE.md inteiro, principalmente o handoff no final. 3) Relatórios V34, V35, V36, V37 e V38 indicados no CONTINUAR_AQUI. 4) Código, JSONs de resultados, checkpoints e hashes de IA_EVOLUCOES/v38_curriculo_2026-12-17/.
+
+Estado: v38 etapa1 24/25 vs base 18/25, gate técnico aprovado — gate NÃO é minha aprovação visual. Etapa2 11/64 slots vs 10, linha 0/16, gate não atingido: não retomar etapa2/3 por conta própria. Etapa3 selou 8/16 = base, slots 7/64 vs 3. Falso sucesso zero, 2 mundos. Parado aguardando minha aprovação visual da etapa1.
+
+Primeira e única tarefa agora: restaurar video_curriculo_v38.mp4 de IA_EVOLUCOES/binarios_b64/video_curriculo_v38.mp4.b64.txt, conferir o SHA-256 no MANIFESTO_VIDEOS_SHA256.txt e me apresentar o vídeo/visual da etapa1 pra eu assistir e aprovar pelo celular (sem PC, teclado, WASD ou mexer em arquivo). Não treine nada antes da minha aprovação visual.
+
+Regras: sempre que eu solicitar uma mudança, você vai ao ChatGPT backup 8 (4), manda a operação/meu feedback literal, busca consenso e me obedece como autoridade final; se o ChatGPT discordar de mim, me mostra o conflito, não desobedece escondido. Não retreina do zero, não descarta o treinado, não altera física/mapa/objetos/colliders/avaliador (só JSON 2018/original, Box2D com rotação intacta), nunca 1 mundo só (máximo paralelismo sustentável medido sem alterar física/timestep), qualquer caixa qualquer lugar com todos os bots ajudando sem cargo fixo/ID-slot, caixa grande competência de todos, sucesso = centro do vão ≤22px + selo topológico, falso sucesso zero, visual aprovado antes de treinar/promover, gen12/confirmação100/promoção/integração bloqueadas, preservar append-only com hashes. Não presuma que binários antigos/acervo local estejam no GitHub; v33 não tem relatório; se faltar arquivo necessário, diz exatamente qual. Responde direto e curto em português, sou leigo em treino/IA e só tenho celular.
 ```
