@@ -1,0 +1,18 @@
+V39 IMITACAO TEACH (Joao aprovou visual e liberou treino; ChatGPT revogou teto 2 mundos)
+Dados: 50 boas (10/porta Teach + 10 grande), export gettrainingdata stride6, 6159 frames.
+Divisao 40 treino/10 holdout (8+2/grupo). Treino MLP relativo 20-48-4, 5 epocas,
+5048 frames treino, loss 0.08757->0.07289, holdout 1111 frames loss 0.07412.
+Checkpoints ep0-ep5 com SHA em v39_treino_resultado.json. Fisica dt1/60 intacta.
+DIVERGENCIA: Porta4 Teach centro (800,3040) tile (12,47), nao (14,14) do protocolo;
+triagem grupo3 usou (14,14) base/BC. Teach jogador comeca dentro do comodo perto da
+caixa; triagem spawn original longe = mudanca de distribuicao (sem navegacao ensinada).
+CAPACIDADE medida mesma carga 50 eps base, resultados identicos ok44:
+2 mundos 123.8 eps/min; 3=146.0; 4=164.7 (maximo sustentavel); 6=138.8; 8=127.7; 12=90.8.
+Usado 4 mundos, nunca 1, sem alterar fisica/timestep.
+TRIAGEM pareada 25/grupo seeds 781200000+g*10000+i, sucesso selo+centro<=22, falso 0:
+BASE v27/v38: porta8,21 19/25, 23,14 25/25, 29,42 25/25, 14,14 24/25, grande 22/25 = 115/125, 211.9 eps/min.
+BC Teach puro: 0/25 todos grupos = 0/125, 229.8 eps/min, falso sucesso 0.
+GATE NAO ATINGIDO. REJEITADO, nao promover/integrar. Proximo: hibrido navegacao base +
+BC so no empurrao fino perto da caixa, ou Teach comecando do spawn.
+Video video_imitacao_v39.mp4 (base selou vs BC falhou, falhas visiveis).
+Backup IA_EVOLUCOES/v39_imitacao_teach_2026-12-17/.

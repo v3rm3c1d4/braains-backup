@@ -233,3 +233,10 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - Joao enviou 50/50 demonstracoes boas: 10 por porta real (4 portas) + 10 caixa grande 128x56; total Space 51 episodios, 50 fecharam centro <=22px + selo, IDs boas 2-51.
 - Backup IA_EVOLUCOES/teach_v1_2026-12-17/ (README, MANIFESTO.json, SHA256.txt). LIMITACAO: exportepisodes devolve URLs relativas de blobs, nao conteudo JSONL ao agente; JSONL integral segue no Space, baixavel pela UI dele. Nao alegar JSONL integral neste repo.
 - Proximo: treino imitacao so com consenso ChatGPT backup 9 (https://chatgpt.com/c/6b23b526-abb4-83e8-9bc2-26f81d24ecca) + aprovacao Joao. Gen12/promocao/integracao bloqueados. V38 intacta/parada.
+
+## Atualizacao 2026-12-17 v39 imitacao Teach (Joao aprovou visual)
+- 40 treino/10 holdout, MLP 20-48-4, 5 epocas, loss 0.08757->0.07289, holdout 0.07412.
+- Capacidade medida: 2 mundos 123.8 eps/min, 3=146.0, 4=164.7 maximo, 6=138.8, 8=127.7, 12=90.8. Usado 4 mundos, fisica intacta. Teto 2 revogado.
+- Triagem 25/grupo pareada: base 115/125 (19,25,25,24,22), BC puro 0/125, falso 0. REJEITADO nao promover.
+- Causa provavel: Teach comeca dentro comodo; triagem spawn longe sem navegacao ensinada. Porta4 Teach (12,47) != 14,14 protocolo.
+- Video video_imitacao_v39.mp4; relatorio V39_IMITACAO_TEACH_2026-12-17.txt; backup IA_EVOLUCOES/v39_imitacao_teach_2026-12-17/.
