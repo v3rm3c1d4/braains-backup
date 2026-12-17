@@ -1,0 +1,8 @@
+V28 EQUIPE LINHA (Joao 2026-12-17) — demo 3 bots porta8,21, sem gen12/A/B
+Papeis: selador (grande149 v27, depois ajuda id154), transportador (17->slotB388,1366, 15->slotC334,1386), posicionador (153->slotA442,1376). Linha atras do selo ate parede oposta oeste: grande + slots 153/17/15/154(280,1376), moveis reais JSON2018, Box2D real, taco fisico, selo mantido.
+Criterio linha completa: selo topologico + grande centro<=22px + 4 caixas <=20px do slot. Falso sucesso=0 por construcao/verificacao.
+Resultado demo seeds780400000-7 (300s sim, paralelo): selou 6/8, linha completa 0/8, slotsOk total2/32, falso0. Seed video780400001: selo82s, 17 dist18 slot, 153/15/154 nao fecharam (64/124/126px). HONESTO: linha completa NAO provada ainda; gargalo caixas bolso SW (15/17) e canto NW (154) empurrao leste por ratchet SW->NE (+~12px/golpe micro-teste).
+Paralelo maximo medido (fisica/timestep intactos dt1/60, 8 seeds demo300s): 1 worker 29,0 eps/min, 2 workers 28,5, 4 workers 21,5 (celula1,5CPU contencao). Maximo medido=1 worker; equivalencia serial/paralelo resultados identicos 8/8. v28_parallel.js/v28_worker.js worker_threads.
+Video video_equipe_v28_linha.mp4 14s 720x896 replay real seed780400001 (selador fecha grande, equipe bota caixas na linha; linha nao completa no fim).
+Motor v28_equipe_linha.js SHA fdbd90ff...; IA_EVOLUCOES/v28_2026-12-17/.
+Proximo: Joao aprova visual/video antes A/B; melhorar ratchet/rota 15/154; gen12/integracao bloqueados.

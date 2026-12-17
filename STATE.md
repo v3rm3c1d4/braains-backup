@@ -148,3 +148,9 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - A/B 25/caso ineditas780M: v27 117/125 (93,6%) vs v26 114/125 (91,2%); 8,21 21vs20, 23,14 25=25, 29,42 25vs23, 14,14 25=25, grande21=21. Falso0/250.
 - Meta95/100 nao provada; gen12/confirmacao100 bloqueadas ate visual Joao. Prints prints_v27_centro/ linhas centro.
 - Grupo 2 bots mesmo lugar: so preparacao (GRUPO_2BOTS_PREPARACAO.json), 1 movel sem zumbis, A/B vs 1 bot apos visual. Relatorio V27_ALINHAMENTO_CENTRO_2026-12-17.txt, IA_EVOLUCOES/v27_2026-12-17/.
+
+## Atualizacao 2026-12-17 v28 equipe linha (Joao, demo antes A/B)
+- 3 bots porta8,21: selador grande149 v27 (+ajuda154), transportador 17/15, posicionador153. Linha atras selo ate parede oeste slots153(442,1376) 17(388,1366) 15(334,1386) 154(280,1376), moveis reais Box2D, selo mantido.
+- Demo seeds780400000-7 300s: selou6/8, linha completa0/8, slots2/32, falso0. Video seed780400001 selo82s, 17 dist18, demais nao fecharam. Linha completa NAO provada; gargalo bolso SW/canto NW ratchet leste.
+- Paralelo maximo medido fisica intacta: 1 worker29,0 eps/min, 2=28,5, 4=21,5 (1,5CPU); equivalencia identica8/8. v28_parallel.js.
+- Video video_equipe_v28_linha.mp4 14s. Relatorio V28_EQUIPE_LINHA_2026-12-17.txt, IA_EVOLUCOES/v28_2026-12-17/. Joao aprova visual antes A/B; gen12 bloqueada.
