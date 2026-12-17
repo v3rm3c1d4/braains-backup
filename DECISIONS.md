@@ -16,3 +16,9 @@
 - D11 Operacao (Joao 2026-12-17): nunca parar; backup GitHub sempre se possivel; relatorio+prints sempre
   pro ChatGPT (backup150 lotou contexto, autorizado novo chat com resumo automatico); obedecer
   estrategia do Chat; pesquisar IAs no GitHub; Muse+Chat comandam o projeto; Joao autoridade final.
+
+## 2026-12-17 noite mesa v4
+- Governanca: consenso entre agentes, Muse cobra 15/15min, sem pedir autorizacao ao Joao;
+  backup 150 pivo/referencia; recomeco zero autorizado sem apagar historico.
+- Fila: B0 -> A1 -> comparacao controlada (BC / BC+sintetico / BC+SAC / HER vs recuperacao+HER).
+- Gate: dev>=55, inedita>=42, falso0, sem sala zerada. Sintetico rotulado. Fisica intacta.

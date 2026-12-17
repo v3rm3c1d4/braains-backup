@@ -51,3 +51,10 @@ Atualizado: 2026-12-16T05:13-03:00
 - [ ] Relatorio+prints sempre pro ChatGPT (novo chat autorizado, backup150 lotou); obedecer estrategia dele.
 - [ ] Backup GitHub sempre; pesquisar IAs no GitHub. Muse+Chat comandam; Joao autoridade final.
 - BLOQUEADO: promocao/integracao ate gate + validacao Joao. Lacuna: JSONL Teach integral so no Space.
+
+## Mesa v4 2026-12-17 noite (vigente)
+- [x] Ata consenso v4 + agentes ChatGPT/Gemini/DeepSeek registrados; A1 implementado/smoke.
+- [ ] B0 fechar lote+combo+diagnostico; g4 congelar sem g5.
+- [ ] A1 fila_a1.sh 0 32 pos-B0; comparacao controlada mesmo orcamento/seeds.
+- [ ] Backup GitHub a cada etapa; relatorio+cobranca mesa 15/15min; handoff se lotar.
+- BLOQUEADO promocao/integracao ate gate dev55/inedita42/falso0/sem zerada + visual.

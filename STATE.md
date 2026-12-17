@@ -309,3 +309,24 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - Ordens Joao 2026-12-17: relatorio+prints sempre pro ChatGPT (backup150 lotou contexto; autorizado novo
   chat com resumo automatico); obedecer estrategia do Chat; nunca parar; backup GitHub sempre se possivel;
   pesquisar IAs no GitHub; Muse+Chat comandam o projeto; Joao autoridade final.
+
+## Mesa de agentes v4 (2026-12-17 noite, lote backup)
+- Governanca (ordem Joao 20:17-20:21): nao pedir autorizacao; agentes discutem e decidem por consenso;
+  Muse principal cobra de 15 em 15 min; plano unico sincronizado; backup GitHub sempre;
+  se chat/agente lotar, handoff com link repo + raw STATE + ata + fila/cortes + ultimo numero.
+  Backup 150 e pivo/referencia do que Joao quer; recomeco do zero autorizado (init nova, historico preservado);
+  Joao deixa uma semana trabalhando.
+- Agentes externos: ChatGPT backup 150 (1) https://chatgpt.com/c/6b246356-c2fc-83ea-b9ed-39d02267eddc
+  (backup 150 original lotou) | Gemini https://gemini.google.com/app/26071100c3e961a5 |
+  DeepSeek https://chat.deepseek.com/a/chat/s/9110e0e5-e77e-4f7a-9519-02342cf99a83
+- Numeros: v43 combo 43/125 dev [0,21,1,21,0] inedita 32/125 (referencia); v44 g0 3, g1 6, g2 1,
+  g3 4/125 [0,3,1,0,0], 3.125 eps avaliados, g4 termina e congela, sem g5 especialista;
+  B0 generalista melhor individuo 8/125, combo por sala dev 14/125. Nada promovido/integrado.
+- Fila consensual: B0 fecha -> A1 BC balanceado+goal+egocentrico (neural/a1_mesa, fila_a1.sh 0 32 pos-B0)
+  -> comparacao controlada BC vs BC+sintetico/perturbacao validado no motor vs BC+SAC
+  (+ braco HER puro vs recuperacao+HER, DeepSeek) -> vencedor escala.
+- Gate promocao: dev>=55/125, inedita>=42/125, falso 0, nenhuma sala zerada, comportamento visivel.
+  Corte sinal: macro>=20/125 e salas fracas>=8/25 (Gemini). Fisica JSON dt1/60 intacta;
+  sucesso selo+centro<=22px; sintetico sempre rotulado sintetico; 2 mundos fila unica.
+- Ata integral: IA_EVOLUCOES/mesa_agentes_v4_2026-12-17/MESA_AGENTES_CONSENSO_2026-12-17.txt
+  A1 handoff: IA_EVOLUCOES/mesa_agentes_v4_2026-12-17/A1_HANDOFF.md

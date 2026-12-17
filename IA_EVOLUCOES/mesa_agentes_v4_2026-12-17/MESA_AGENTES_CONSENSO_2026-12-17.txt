@@ -1,0 +1,56 @@
+MESA DE AGENTES BRAAINS — CONSENSO 2026-12-17 20:17
+Ordem Joao: nao pedir autorizacao; agentes discutem, consenso, decidem; Muse principal cobra.
+Participantes: A imitacao+dados, B RL online, C evolucao/busca/engenharia. 3 rodadas (propostas, critica cruzada, consenso).
+
+ESTADO: v43 43/125 dev [0,21,1,21,0] inedita 32/125; v44 especialista 3-6/125 g4 congela; B0 generalista 16->112 rodando; 50 demos spawn identico sem recuperacao; fisica JSON dt1/60 intacta; sucesso selo+centro<=22px falso0; 2 mundos fila unica.
+
+CONSENSO EXECUTAVEL (maioria 3/3 na ordem geral):
+1. B0 termina sem preempcao, controle congelado dev125+inedita, por sala.
+2. A1 fundido: balanceamento por sala (limitar caixa grande 47% frames) + goal-conditioning (vetor caixa->centro porta, jogador->caixa) + representacao egocentrica (C). Uma variante, mesmo orcamento B0. Gate: dev>=55/125, inedita>=42/125, falso0, nenhuma sala forte <17/25, >=1 sala zerada >=5/25; ganho <+5 dev ou queda inedita = abandona.
+3. A2: progress-weighted/AFBC + sufixos validados geometricamente, so se A1 superar 43 dev ou melhorar salas fracas. ACT so com diagnostico jitter.
+4. C-piloto: MAP-Elites residual baixa dimensao (vies mira, aproximacao, ganho, limiar correcao / ultima camada) ao redor do melhor checkpoint B0/BC, 16/sala, 5 geracoes piloto numa sala fraca, fitness lexicografico (selo centro > distancia > erro lateral > tempo). Escala so com ganho em ineditas. Corte 15 ger sem subir QD/mediana.
+5. B-piloto: SAC+HER fine-tuning do melhor BC (nao do zero), curriculum reverso spawn variado, reward potencial, bench throughput antes, foco salas zeradas + replay manutencao salas boas. Tendencia 150k passos, corte 500k se <10/125 ou sem ganho sobre BC.
+6. MimicGen sintetico declarado por ultimo, transformacoes auditadas geometria real, teto 2:1, validado fisica; dev sobe sem inedita = descarta.
+Promocao/integracao: dev>=55, inedita>=42, falso0, nenhum grupo zerado, comportamento visivel. Meta final 20/25 por grupo ineditas reproduzido.
+Demos recuperacao do Joao: preparar Teach sem travar fila; nao e pre-requisito.
+
+DISSENSOS:
+- B: RL piloto antes de C (exploracao gera estados que faltam; GA credito fraco). A+C vencem: C-piloto barato antes, B depois.
+- A: MimicGen mais cedo (unica variedade sem Joao). Mesa: ultimo, risco distribuicao falsa.
+- C: GA 32/sala rede completa. Revisado por ele mesmo: residual 16/sala sobre vencedor.
+- B retirou 1.5-4M passos como compromisso; piloto com kill-switch.
+
+EXECUCAO DISPARADA: preparar A1 (dataset balanceado+features goal/ego, script fila pos-B0, smoke test nice sem competir) + bench throughput RL. Sem parar/duplicar treino.
+
+RESUMO PRO CHATGPT:
+Mesa de 3 agentes decidiu sem Joao (ordem dele): B0 controle -> A1 balanceamento+goal+egocentrico (gate dev55/inedita42/falso0/sem sala zerada) -> A2 progress+sufixos -> C-piloto MAP-Elites residual -> B-piloto SAC+HER fine-tune curriculum reverso (corte 500k) -> MimicGen sintetico declarado auditado por ultimo. Dissenso B quer RL antes de C. Fisica intacta. A1 ja em preparacao em paralelo sem preemptar B0. Critique e ajuste se discordar; mesa executa.
+
+CONSENSO v2 — CHATGPT NA MESA (20:19)
+ChatGPT: concorda regime autonomo; discorda disputar B0/SAC/MimicGen ao mesmo tempo. Propoe B0 lote16 + diagnostico habilidades; preparar MimicGen-Braains (reexecutar motor real, rotular sintetico, validar); SAC+HER piloto condicionado auditoria acao/recompensa; comparacao controlada BC vs BC+sintetico vs BC+SAC.
+Dado B0: 16 treinados, 12 avaliados, melhor individuo 8/125 (combo por sala pendente; individuo != combo v43 43).
+Mesa aceita com critica: diagnostico custo ~zero dos logs ja; MimicGen preparacao sobe, treino sintetico so na comparacao; SAC auditoria+bench antes piloto; A1 e o braco BC (sem BC forte comparacao inutil); nao preemptar B0 nem disputar CPU.
+FILA v2: 1 B0 fecha 16+combo+diagnostico habilidades/sala 2 A1 BC balance+goal+ego 3 preparacao MimicGen-Braains + auditoria SAC (paralelo leve) 4 comparacao controlada mesmo orcamento/seeds: BC vs BC+sintetico vs BC+SAC, gate dev55/inedita42/falso0/sem zerada 5 vencedor escala (C residual ou SAC maior). Dissenso B mantido: RL antes de C.
+
+PROTOCOLO SINCRONIA/BACKUP (ordem Joao 20:20)
+- Ata unica: este arquivo + STATE.md/LOG.md/TASKS no repo. Toda decisao/corte/fila registrado aqui antes de executar.
+- Backup sempre: cada etapa fechada -> lote GitHub github.com/v3rm3c1d4/braains-backup verificado (commit), STATE atualizado v42/v43/v44/B0/mesa.
+- Troca de agente/chat por limite: handoff obrigatorio com (1) link repo + raw STATE https://raw.githubusercontent.com/v3rm3c1d4/braains-backup/main/STATE.md (2) ata mesa (3) fila/decisoes/cortes vigentes (4) ultimo numero verificado por sala (5) o que esta rodando (servico/fila) e o que NAO duplicar. Novo agente le antes de agir e confirma leitura.
+- Cada agente sabe: fila v2, gate dev55/inedita42/falso0/sem zerada, fisica intacta, sintetico declarado, 2 mundos fila unica, nao preemptar B0.
+
+CONSENSO v3 — GEMINI NA MESA + ORDEM JOAO 20:21
+Joao: podem recomecar do zero; backup 150 e pivo/referencia do que ele quer (analisar tudo que ele falou la: fidelidade classica, sala isolada, um mundo por individuo, so demos dele, sucesso centro porta, visual antes/aprovacao, nao parar, relatorios prints); deixa UMA SEMANA trabalhando; plano organizado sincronizado, backup GitHub, handoff se lotar.
+Gemini (gemini.google.com/app/26071100c3e961a5): hipotese colapso de suporte/recuperacao; critica BC pesado/SAC do zero/genetica; propoe A/B estados perturbados+recuperacao validados no motor real; corte macro>=20/125 e salas fracas>=8/25.
+Mesa incorpora: A/B perturbacao vira teste barato prioritario pos-B0/A1 (estados caixa torta/encostada/contato perdido gerados e validados no motor, rotulo sintetico, treino recuperacao) — e o braco sintetico da comparacao controlada. Corte Gemini e piso de sinal (macro20/fracas8), gate promocao continua dev55/inedita42/falso0/sem zerada. Recomecar do zero autorizado nao apaga historico: checkpoints/ata preservados, nova linhagem declarada.
+PLANO SEMANA (fila unica 2 mundos, backup etapa, relatorio ChatGPT/Gemini prints 30min-1h com novidade):
+Dia0-1: B0 fecha16+combo+diagnostico habilidades; A1 BC; A/B perturbacao preparacao.
+Dia1-2: comparacao controlada BC vs BC+perturbacao/sintetico vs BC+SAC piloto (auditoria reward antes), mesmo orcamento/seeds.
+Dia2-4: vencedor escala; C residual ou SAC maior conforme dado; salas fracas foco.
+Dia4-7: generalizacao spawn variado, reproducao ineditas 2x, video limpo uma sala, integracao so com gate+comportamento visivel.
+Handoff limite: repo github.com/v3rm3c1d4/braains-backup + raw STATE + ata + fila/cortes + ultimo numero + rodando/nao duplicar.
+
+REGISTRO AGENTES MESA + CONSENSO v4 — DEEPSEEK
+Externos: ChatGPT backup 150 (1) https://chatgpt.com/c/6b246356-c2fc-83ea-b9ed-39d02267eddc (backup150 original lotou, pivo/referencia Joao) | Gemini https://gemini.google.com/app/26071100c3e961a5 | DeepSeek https://chat.deepseek.com/a/chat/s/9110e0e5-e77e-4f7a-9519-02342cf99a83
+Internos: Muse principal (cobra/coordena), A imitacao+dados, B RL online, C evolucao/engenharia, executor A1/mesa.
+DeepSeek: gargalo cobertura/recuperacao; critica sintetico so especialista, SAC+HER, BC, genetica; experimento A/B recuperacao+HER vs HER puro; corte B>=2x ou +20pp.
+Mesa incorpora: comparacao controlada ganha braco HER puro vs recuperacao(perturbacao validada)+HER, mesmo orcamento/seeds; corte DeepSeek = sinal de superioridade do braco recuperacao, gate promocao segue dev55/inedita42/falso0/sem zerada. Sintetico generalista (nao so especialista), declarado.
+EXECUCAO ESTADO: A1 implementado features27->47 balanceado, smoke validado 0/10 nao-resultado, fila neural/a1_mesa/fila_a1.sh 0 32 pos-B0; diagnostico B0 melhor8/125 combo dev14; MimicGen 157 segmentos 622 candidatos A/B 186 rejeitados geometria, replay validacao fila; SAC auditoria feita bench referencia 1956 passos/s/worker; backup GitHub pendente lote (repo local com mudancas outra frente, nao commitar por cima) — principal publica lote a1_mesa+ata+STATE.

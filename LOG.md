@@ -49,3 +49,16 @@
   518,4 eps/min max medido, so 50 humanas Teach 2-51, fisica dt1/60, falso 0, nada promovido.
 - Lote: STATE/LOG/DECISIONS/CURRENT + relatorios v42/v43/v44 + IA_EVOLUCOES v42/v43/v44 + manifesto
   snapshot v43. Lacunas: checkpoints individuais v44/snapshot integral so hashes; JSONL Teach no Space.
+
+## 2026-12-17 19:56 -03 checagem v44 (cron 10min)
+- Servico braains-v44.service active desde 19:06 -03, 2 mundos (maximo medido, bench 518,4 eps/min), sem duplicar.
+- Geracao 3 concluida 19:53 -03: combo dev 4/125 [0,3,1,0,0] (g0 3/125, g1 6/125, g2 1/125; referencia combo_v43 43/125 [0,21,1,21,0]). Episodios avaliados v44: 3.125. Avaliacao g3: 211,4 eps/min (carga paralela na VM).
+- Melhores g3/sala: sala0 0/25 (166px), sala1 g3_sala1_ind5 3/25 (185px), sala2 0/25 (85px), sala3 g3_sala3_ind3 1/25 (79px), sala4 0/25 (272px).
+- combo_g3.json sha256 48ef6bc2fec327566b95be38435ea6e44978ac62c53525998dc0888bd5a7d94c; geracoes.jsonl sha256 983b15db15e920a94fd54b1dccdd34575f218e857d7ea4c5ec8864ddf187ad93.
+- Geracao 4 treinando (30 individuos, init nova, so 50 demos Teach IDs 2-51). Nada promovido/integrado. Relatorio+print g3 ao backup 150 (1) em envio nesta checagem; lote GitHub com este registro pendente de publicacao/verificacao remota.
+- Relatorio+print g3 enviados ao backup 150 (1) e resposta recebida 19:59 -03: plano A-E mantido; nao interromper g4, congelar ao fim e NAO iniciar g5 especialista; proxima prioridade B0 generalista 5 salas (max 112 candidatos, init nova, H64, 125 epochs, LR 0,003, moveScale 0,65, lotes 16/32/64/112, corte sem contato util e <10% melhora minCentro, falso sucesso>0 rejeita); fila unica, 2 mundos, sem g5 paralelo ao B0; relatorio pos-g4 com minCentro mediano/medio, distancia da caixa, contatos uteis, comparacao pareada g3xg4 e hashes; B0 reportar por lote de 16.
+
+## 2026-12-17 noite -03 mesa agentes v4 lote backup
+- Mesa 3 agentes internos + ChatGPT backup 150 (1) + Gemini + DeepSeek; consenso v4 na ata
+  IA_EVOLUCOES/mesa_agentes_v4_2026-12-17/. B0 combo dev 14/125, g3 4/125, A1 pronto pos-B0.
+- Lote: ata + A1 HANDOFF + STATE/LOG/DECISIONS/TASKS atualizados, commit unico verificado remoto.
