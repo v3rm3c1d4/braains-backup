@@ -42,3 +42,12 @@ Atualizado: 2026-12-16T05:13-03:00
 - [ ] Publicar lote GitHub (STATE/CURRENT/relatorio/v16) e enviar raw ChatGPT backup 8 (2).
 - [ ] Visual v16 aprovacao Joao no celular (sem treinar).
 - BLOQUEADO: gen12, promocao, L4-L10 treino, integracao, ate revalidacao+autorizacao expressa.
+
+## V44 2026-12-17 19:36 -03 (vigente)
+- [x] Snapshot v43 antes do v44 (manifesto ba9849a3...; integral local 33MB).
+- [x] V44 um mundo/individuo/quarto isolado, 2 mundos 518,4 eps/min, so 50 humanas, fisica intacta.
+- [x] g0 3/125, g1 6/125, g2 1/125; 2.375 eps avaliados; falso 0; nada promovido/integrado.
+- [ ] g3+ treinando sem parar (braains-v44.service); salas 0/2/caixa grande ~0 destravar via estrategia Chat.
+- [ ] Relatorio+prints sempre pro ChatGPT (novo chat autorizado, backup150 lotou); obedecer estrategia dele.
+- [ ] Backup GitHub sempre; pesquisar IAs no GitHub. Muse+Chat comandam; Joao autoridade final.
+- BLOQUEADO: promocao/integracao ate gate + validacao Joao. Lacuna: JSONL Teach integral so no Space.

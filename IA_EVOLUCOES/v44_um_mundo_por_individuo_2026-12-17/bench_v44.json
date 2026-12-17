@@ -1,0 +1,115 @@
+{
+ "quando": "2026-12-17T18:18:51.350Z",
+ "equivalenciaDiferencas": 0,
+ "bench": [
+  {
+   "mundos": 2,
+   "eps": 60,
+   "segundos": 6.9,
+   "epsPorMin": 518.4,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 1,
+   "rssMB": 321,
+   "load1": 5.52
+  },
+  {
+   "mundos": 4,
+   "eps": 60,
+   "segundos": 8.8,
+   "epsPorMin": 407.1,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 2.7,
+   "rssMB": 438,
+   "load1": 4.3
+  },
+  {
+   "mundos": 6,
+   "eps": 60,
+   "segundos": 10.2,
+   "epsPorMin": 351.5,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 4.3,
+   "rssMB": 578,
+   "load1": 3.71
+  },
+  {
+   "mundos": 8,
+   "eps": 60,
+   "segundos": 12.6,
+   "epsPorMin": 286.8,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 5.8,
+   "rssMB": 762,
+   "load1": 2.73
+  },
+  {
+   "mundos": 12,
+   "eps": 60,
+   "segundos": 17.4,
+   "epsPorMin": 206.8,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 8.2,
+   "rssMB": 961,
+   "load1": 1.87
+  },
+  {
+   "mundos": 16,
+   "eps": 60,
+   "segundos": 20.6,
+   "epsPorMin": 174.5,
+   "ok": 3,
+   "porGrupo": [
+    0,
+    0,
+    0,
+    3,
+    0
+   ],
+   "erros": 0,
+   "startupS": 8.4,
+   "rssMB": 1091,
+   "load1": 1.98
+  }
+ ],
+ "escolhido": 2
+}

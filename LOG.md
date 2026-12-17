@@ -40,3 +40,12 @@
 
 ## 2026-12-16 22:02 -03 Etapa1 local
 - treino_taco_fisico incluido IA_EVOLUCOES append-only: +17 arquivos, total 1197, sha256sum -c OK. MANIFESTO.json 60aeae4b..., MANIFESTO.sha256 27d48433...
+
+## 2026-12-17 19:36 -03 backup v42/v43/v44
+- Joao: sempre backup no GitHub se possivel; relatorio+prints sempre pro ChatGPT (backup150 lotou,
+  autorizado novo chat com resumo automatico); obedecer estrategia do Chat; nunca parar; pesquisar
+  IAs no GitHub; Muse+Chat comandam, Joao autoridade final.
+- v44 g0 3/125, g1 6/125, g2 1/125, g3 treinando (braains-v44.service), 2.375 eps avaliados, 2 mundos
+  518,4 eps/min max medido, so 50 humanas Teach 2-51, fisica dt1/60, falso 0, nada promovido.
+- Lote: STATE/LOG/DECISIONS/CURRENT + relatorios v42/v43/v44 + IA_EVOLUCOES v42/v43/v44 + manifesto
+  snapshot v43. Lacunas: checkpoints individuais v44/snapshot integral so hashes; JSONL Teach no Space.

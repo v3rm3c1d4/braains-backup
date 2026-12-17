@@ -258,3 +258,54 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - Relatorio IA_EVOLUCOES/v42_zero_so_humanas_2026-12-17/AUDITORIA_JSONL_HUMANAS_2026-12-17.txt + auditoria_por_episodio.json.
 - Proximo: treinar do zero so humanas com filtros da auditoria, holdout por episodio, maximo mundos medido,
   fisica intacta, video; sem promover/integrar sem validacao Joao.
+
+## Atualizacao 2026-12-17 v42 zero humano (Joao descartou treino antigo; backup10)
+- Modelo novo do zero so 50 Teach, nenhum controlador/peso antigo. MLP26-96-96-4 canonico+espelho, 40/10, 20 epocas, loss treino0.02688 holdout0.03715.
+- Auditoria: starts identicos/grupo; ids26/32 selados centro>22; porta4 Teach (12,47).
+- Maximo mundos medido 2=279.6 eps/min (3=238,4=211,6=171,8=136), fisica intacta.
+- Teach jitter25/grupo: 0,2,4,2,0=8/125; exato2/50; spawn0/125; falso0. GATE20/25 NAO atingido. REJEITADO nao promover.
+- Video video_zero_humano_v42.mp4; relatorio V42_ZERO_HUMANO_2026-12-17.txt; backup IA_EVOLUCOES/v42_zero_humano_2026-12-17/.
+
+## Atualizacao 2026-12-17 v43 SALA ISOLADA milhares (Joao: uma sala so; backup150 min10k apresentacoes)
+- Zero so 50 humanas Teach ids2-51 stride2; 40/10 holdout; sem antigo/DAgger/hibrido. Sala isolada por episodio, fisica dt1/60 intacta.
+- Benchmark: 2 mundos=295.9 eps/min MAXIMO (3=268.7,4=210.7,6=171.9,8=154.4,12=110.6). Usado 2, ~400 eps/min ~600x.
+- 72 treinos, 89.2M apresentacoes; 7.425 episodios avaliados registrados.
+- Combo especialistas/sala dev jitter20: 0,21,1,21,0=43/125 vs v42 8/125, falso0. Inedito 32/125; 50/grupo inedito 71/250 (0,34,0,37,0).
+- Gate20/25 NAO atingido (8,21/29,42/grande ~0). NAO promover/integrar. Continuar ciclos grupos 0/2/4.
+- Video video_sala_isolada_v43.mp4; relatorio V43_SALA_ISOLADA_2026-12-17.txt; backup IA_EVOLUCOES/v43_sala_isolada_2026-12-17/.
+
+## Atualizacao 2026-12-17 v44 UM MUNDO POR INDIVIDUO (ordem Joao 15:12; consenso backup150)
+- Ordem: um mundo por individuo, cada um em um quarto; salvar progresso antes; maximo de mundos.
+- Snapshot integral v43 ANTES da alteracao: repo_backup/IA_EVOLUCOES/v43_snapshot_antes_um_mundo_por_individuo_2026-12-17_20261217T181333Z/ (119 checkpoints, logs, metricas, relatorio, STATE, video; SHA256.txt).
+- Nova versao experimental neural/v44_um_mundo_por_individuo/, sem sobrescrever v43. Cada individuo: mundo Box2D proprio,
+  quarto real isolado (geometria original identica), estado fisico independente, sem comunicacao fisica entre salas.
+  Compartilham so os dados das 50 humanas Teach 2-51; init nova por individuo; sem controlador/DAgger/hibrido/peso antigo.
+- Benchmark progressivo mesmos 60 eps: 2=518,4 eps/min MAXIMO; 4=407,1; 6=351,5; 8=286,8; 12=206,8; 16=174,5.
+  Resultado identico (3 ok) em todos os N; equivalencia worker v43xv44: 0 diferencas em 25 jobs. Fisica dt1/60 intacta.
+  Regime: 2 mundos simultaneos (maior throughput estavel; mais mundos degrada, nao e aceleracao valida).
+- Ciclo continuo desacoplado (rodar.sh, flock compartilhado com v43/cron): geracoes de 30 individuos (6/sala),
+  avaliacao 25 eps/individuo no seu quarto, combo melhor-por-sala dev125 vs v43 43/125, inedito250 se passar.
+  Logs append-only geracoes.jsonl/avaliacoes_v44.jsonl/treinos_v44.jsonl, status.json. Sem promocao automatica.
+
+## V44 persistencia (2026-12-17 16:51 -03)
+- Causa das mortes entre checagens: treino lancado na sessao do cron/agente; fim da sessao matava a arvore (7 INICIO_V44, 0 CICLO_MORREU/erro). Travado 25/30 g0, 0 eps.
+- Correcao: servico systemd `braains-v44.service` (Restart=always, flock anti-duplicacao, unit+instalar.sh em `neural/v44_um_mundo_por_individuo/supervisor/`; reinstalar apos reboot). Checagens de 10min NAO devem lancar rodar.sh solto: verificar `systemctl is-active braains-v44` e, se inativo, `supervisor/instalar.sh`.
+- Resultado: g0 30/30, combo dev 3/125 [0,0,0,3,0] vs combo_v43 43/125, 875 eps avaliados, 522,8 eps/min. Kill -9 no MainPID -> auto-restart em 5s provado. Geracao 1 treinando, 2 mundos, nada promovido/integrado.
+
+## Atualizacao 2026-12-17 19:36 -03 v44 resultados g0-g2 + ordens Joao (backup GitHub)
+- v44 um mundo por individuo, cada um no seu quarto real isolado; 2 mundos maximo medido 518,4 eps/min;
+  so 50 demos humanas Teach IDs 2-51; init nova; sem antigo/DAgger/hibrido como fonte; fisica dt1/60
+  intacta; sucesso selo+centro<=22px, falso 0. Servico braains-v44.service ativo (nao parar/duplicar).
+- Combo dev125: v42 8/125; v43 43/125 [0,21,1,21,0]; v44 g0 3/125 [0,0,0,3,0], g1 6/125 [0,5,0,1,0],
+  g2 1/125 [0,1,0,0,0]; g3 treinando; 2.375 eps avaliados v44; salas 0/2/caixa grande ~0.
+  Nada promovido/integrado. Referencia segue combo_v43 43/125.
+- Snapshot v43 pre-v44: IA_EVOLUCOES/v43_snapshot_antes_um_mundo_por_individuo_2026-12-17_20261217T181333Z/
+  (manifesto SHA256.txt ba9849a3e0c928a9ad48fc4b3b230974f62601632aad76af651142386dd19ca5; integral 33MB local).
+- Backup neste lote: IA_EVOLUCOES/v42_zero_humano_2026-12-17/, v43_sala_isolada_2026-12-17/,
+  v44_um_mundo_por_individuo_2026-12-17/ (metricas/logs/relatorios/prints .b64/codigo supervisor).
+  Lacunas: checkpoints v44 individuais+combo (tentativa 6,53MiB rejeitada HTTP 413) e snapshot v43
+  integral so hashes/inventario;
+  JSONL integral Teach segue no Space braains-teach-v1, nao neste repo.
+- Ordens Joao 2026-12-17: relatorio+prints sempre pro ChatGPT (backup150 lotou contexto; autorizado novo
+  chat com resumo automatico); obedecer estrategia do Chat; nunca parar; backup GitHub sempre se possivel;
+  pesquisar IAs no GitHub; Muse+Chat comandam o projeto; Joao autoridade final.

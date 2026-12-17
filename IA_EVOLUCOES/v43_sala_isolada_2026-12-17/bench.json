@@ -1,0 +1,35 @@
+{
+ "bench": [
+  {
+   "mundos": 2,
+   "epsPorMin": 295.9,
+   "ok": 3
+  },
+  {
+   "mundos": 3,
+   "epsPorMin": 268.7,
+   "ok": 3
+  },
+  {
+   "mundos": 4,
+   "epsPorMin": 210.7,
+   "ok": 3
+  },
+  {
+   "mundos": 6,
+   "epsPorMin": 171.9,
+   "ok": 3
+  },
+  {
+   "mundos": 8,
+   "epsPorMin": 154.4,
+   "ok": 3
+  },
+  {
+   "mundos": 12,
+   "epsPorMin": 110.6,
+   "ok": 3
+  }
+ ],
+ "mundos": 2
+}

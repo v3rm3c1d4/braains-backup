@@ -1,0 +1,13 @@
+V43 SALA ISOLADA (Joao: uma sala so, nao todas conectadas; treinar milhares, maximo mundos/velocidade, sem alterar fisica)
+Zero somente 50 humanas Teach ids2-51 (stride2 18428 frames, sha a425331c...), 40 treino/10 holdout por episodio.
+Proibido/nao usado: controlador/peso/professor/DAgger/hibrido antigo. Fisica Box2D/Planck dt1/60, taco, mapa/objetos originais da sala; moldura arena isola a sala.
+Benchmark mundos: 2=295.9 eps/min MAXIMO, 3=268.7, 4=210.7, 6=171.9, 8=154.4, 12=110.6 (resultados identicos no bench). Usado 2 mundos, ~400 eps/min, ~600x agregado.
+Ciclos: 72 treinos registrados, 89.247.400 apresentacoes humanas; 118 avaliacoes, 7.425 episodios registrados (milhares).
+Achado execucao: moveScale0.65 (joystick mais fino) 7/125 -> 21/125 no mesmo modelo.
+Combo especialistas por sala (selecao dev): sp0_7 + s5_e150 + sp2_3 + c00_e100 + sp4_2.
+Dev jitter20 25/grupo: 0,21,1,21,0 = 43/125 vs v42 8/125. Falso sucesso 0 (selo+centro<=22 sustentado).
+Inedito seeds novas: 32/125 (0,12,0,20,0); outra inedita 50/grupo: 71/250 (0,34,0,37,0).
+Gate 20/25 por grupo NAO atingido: portas 8,21 / 29,42 / grande seguem ~0 (caixa quase nao move, horizonte longo/obstaculos).
+Porta 23,14 e 12,47 aprendidas de verdade (inedito 34/50 e 37/50).
+NAO promover/integrar. Proximo: continuar ciclos especialistas grupos 0/2/4, mais demonstracoes variadas dessas salas ajudaria.
+Video video_sala_isolada_v43.mp4; codigo/pesos/logs neural/sala_isolada_v43/.

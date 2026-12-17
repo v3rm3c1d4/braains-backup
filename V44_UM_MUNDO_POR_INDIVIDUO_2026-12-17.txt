@@ -1,0 +1,15 @@
+V44 UM MUNDO POR INDIVIDUO - 2026-12-17 (ordem Joao 15:12, consenso backup150)
+Snapshot v43 antes: repo_backup/IA_EVOLUCOES/v43_snapshot_antes_um_mundo_por_individuo_2026-12-17_20261217T181333Z (119 checkpoints, SHA256.txt ba9849a3e0c928a9ad48fc4b3b230974f62601632aad76af651142386dd19ca5)
+Regime: cada individuo mundo Box2D proprio, quarto real isolado, sem comunicacao fisica; so 50 humanas Teach 2-51, init nova.
+Benchmark 60 eps mesmos jobs: 2=518,4 eps/min MAX; 4=407,1; 6=351,5; 8=286,8; 12=206,8; 16=174,5. Ok identico (3) em todos.
+Equivalencia worker v43 x v44: 0 diferencas/25 jobs. Fisica dt1/60 intacta.
+Ciclo continuo: geracoes 30 individuos (6/sala), 25 eps/individuo no seu quarto, combo dev125 vs 43/125, inedito250 se >43.
+Estado na entrega: geracao0 treinando (checkpoints parciais em neural/v44_um_mundo_por_individuo/checkpoints/), nada promovido.
+Video retrato grade de quartos (traces reais referencia combo_v43): video_v44_um_mundo_por_individuo.mp4
+Visual final 30 individuos: rodar traces.js + video.py apos geracao0 (grade 3x10 retrato).
+GitHub: publicacao pendente de aprovacao (expirada anterior); snapshot local pronto p/ lote.
+
+[PERSISTENCIA CORRIGIDA 2026-12-17 16:38-16:51 -03]
+Causa raiz: processo lancado dentro da sessao do cron/agente (setsid/nohup nao bastou); ao fim da sessao a arvore inteira era morta. Prova: 7x INICIO_V44 sem nenhum CICLO_MORREU/erro/OOM no log - o loop de retomada do rodar.sh morria junto. Cada individuo restante levava 45-304s, mais que a vida da sessao, travando em 25/30 g0 com 0 eps avaliados.
+Correcao: servico systemd de sistema braains-v44.service (PID1=systemd, sem bus de usuario; unit canonica em neural/v44_um_mundo_por_individuo/supervisor/ + instalar.sh idempotente p/ reboot, pois /etc e efemero). Restart=always, RestartSec=5, flock do rodar.sh mantido (sem duplicar), checkpoints append-only retomados sem reset. Regras intactas: 1 mundo/individuo/quarto real isolado, 2 mundos (max medido 518,4 eps/min), so 50 humanas Teach 2-51, init nova, sem antigo/DAgger, fisica dt1/60, selo+centro<=22px falso0, nada promovido/integrado.
+Prova: servico ativo desde 19:38:31Z, 25/30 -> 30/30 g0, avaliacao 19:47:33Z, geracao 0 concluida 19:49:12Z: combo dev 3/125 [0,0,0,3,0] vs referencia combo_v43 43/125, 875 eps avaliados v44, 522,8 eps/min na avaliacao. Teste de falha: kill -9 no MainPID 3183 as 19:51:04Z -> systemd reiniciou sozinho em 5s (MainPID 4415, NRestarts=1), retomando geracao 1 dos checkpoints. Geracao 1 treinando.

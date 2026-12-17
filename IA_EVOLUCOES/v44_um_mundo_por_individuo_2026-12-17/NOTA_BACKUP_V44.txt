@@ -1,0 +1,18 @@
+V44 UM MUNDO POR INDIVIDUO - backup 2026-12-17 19:36 -03 (ordem Joao: sempre backup GitHub se possivel)
+Regime: 1 mundo por individuo, cada um no seu quarto real isolado; 2 mundos maximo medido 518,4 eps/min
+(bench_v44.json); so 50 demos humanas Teach IDs 2-51; init nova; sem antigo/DAgger/hibrido como fonte;
+fisica dt1/60 intacta; sucesso selo+centro<=22px, falso 0.
+Resultados combo dev125: v42 8/125; v43 43/125 [0,21,1,21,0]; v44 g0 3/125 [0,0,0,3,0],
+g1 6/125 [0,5,0,1,0], g2 1/125 [0,1,0,0,0]; g3 treinando (servico braains-v44.service, nao parar/duplicar).
+Eps avaliados v44: 2.375 (geracoes.jsonl g2). Salas 0/2/caixa grande ~0. Nada promovido/integrado.
+Incluido aqui: metricas/logs/relatorios v43+v44/prints (.png.b64, decodificar base64)/codigo+supervisor/
+INVENTARIO_CHECKPOINTS_SHA256.txt (hash+tamanho de todos).
+LACUNAS declaradas: checkpoints individuais g0-g3 (~35MB) E combo_g0-g2 (~3,7MB) NAO incluidos neste
+lote - tentativa com combos (6,53MiB/61 arq) rejeitada HTTP 413 request body too large; so hashes/inventario; dataset_treino/holdout.csv (derivados Teach) nao incluidos, so hash;
+JSONL integral Teach NAO esta neste repo (segue no Space braains-teach-v1, IDs 2-51) - lacuna conhecida;
+snapshot v43 integral (33MB, 119 checkpoints) so manifesto+nota em
+IA_EVOLUCOES/v43_snapshot_antes_um_mundo_por_individuo_2026-12-17_20261217T181333Z/ (SHA256.txt
+ba9849a3e0c928a9ad48fc4b3b230974f62601632aad76af651142386dd19ca5), binarios seguem locais.
+Ordens Joao 2026-12-17: relatorio+prints sempre pro ChatGPT (backup150 lotou contexto; Joao autorizou
+novo chat com resumo automatico); obedecer estrategia do Chat; nunca parar; backup GitHub sempre;
+pesquisar IAs no GitHub; Muse+Chat comandam o projeto; Joao autoridade final.

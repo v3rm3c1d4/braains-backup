@@ -1,0 +1,10 @@
+{
+ "quando": "2026-12-17T22:06:56.974Z",
+ "mundos": 2,
+ "regime": "um mundo por individuo, cada um no seu quarto real isolado",
+ "referenciaAnterior": "combo_v43 43/125 [0,21,1,21,0]",
+ "fase": "treinando individuos (init nova, so 50 humanas)",
+ "geracao": 3,
+ "individuos": 30,
+ "epsAvaliadosV44": 2250
+}

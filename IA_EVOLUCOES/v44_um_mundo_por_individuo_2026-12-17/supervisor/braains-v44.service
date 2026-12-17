@@ -1,0 +1,17 @@
+[Unit]
+Description=Braains v44 treino continuo (um mundo por individuo/quarto)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/projects/braains-io/neural/v44_um_mundo_por_individuo
+Environment=MUNDOS=2
+ExecStart=/bin/bash /home/hatch/workspace/projects/braains-io/neural/v44_um_mundo_por_individuo/rodar.sh
+Restart=always
+RestartSec=5
+KillMode=control-group
+StandardOutput=append:/home/hatch/workspace/projects/braains-io/neural/v44_um_mundo_por_individuo/ciclo_v44.log
+StandardError=append:/home/hatch/workspace/projects/braains-io/neural/v44_um_mundo_por_individuo/ciclo_v44.log
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,117 @@
+{
+ "audit": {
+  "arquivo": "/home/hatch/workspace/projects/braains-io/repo_backup/IA_EVOLUCOES/v39_imitacao_teach_2026-12-17/teach_training_stride6.json",
+  "sha256": "6cd728940e17f4ee78f20e503507991e88c9cfe69fe648469f04f030421c0977",
+  "episodios": 50,
+  "framesStride6": 6159,
+  "grupos": {
+   "porta1_8_21": 10,
+   "porta2_23_14": 10,
+   "porta3_29_42": 10,
+   "porta4_12_47": 10,
+   "grande_8_21": 10
+  },
+  "finalErrMaior22": [
+   {
+    "id": 26,
+    "err": 32.47
+   },
+   {
+    "id": 32,
+    "err": 40.888
+   }
+  ],
+  "startsUnicosPorGrupo": {
+   "porta1_8_21": 1,
+   "porta2_23_14": 1,
+   "porta3_29_42": 2,
+   "porta4_12_47": 1,
+   "grande_8_21": 1
+  }
+ },
+ "epocas": 20,
+ "arquitetura": [
+  26,
+  96,
+  96,
+  4
+ ],
+ "espelhoCanonico": true,
+ "trimOcioso": true,
+ "filtros": "trim cabeca/tail ocioso, peso contato<130px x2, err<60 x1.5, ocioso 0.25",
+ "validacao": {
+  "treinoIds": [
+   2,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   3,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   4,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   5,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ],
+  "holdIds": [
+   13,
+   14,
+   22,
+   23,
+   31,
+   32,
+   40,
+   41,
+   50,
+   51
+  ],
+  "holdLoss": 0.03715,
+  "initSha": "8e239bfa34d2720b62de28852a22cb21618a5c8eec4ddbbfc9f1142144571f1f"
+ },
+ "final": {
+  "episodiosTreino": 40,
+  "holdout": 10,
+  "trainLoss": 0.02688,
+  "initSha": "8e239bfa34d2720b62de28852a22cb21618a5c8eec4ddbbfc9f1142144571f1f",
+  "pesosSha": "c8c16ec369c4419dd5edac1c6ae24e82e3a63778d56b693aeffe6a51d1e55acf"
+ },
+ "hist": [
+  {
+   "epoca": 1,
+   "loss": 0.05826
+  },
+  {
+   "epoca": 20,
+   "loss": 0.02698
+  }
+ ]
+}

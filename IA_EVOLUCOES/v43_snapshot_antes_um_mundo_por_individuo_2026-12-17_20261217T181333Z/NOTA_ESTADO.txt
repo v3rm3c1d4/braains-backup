@@ -1,0 +1,6 @@
+Snapshot ANTES da alteracao "um mundo por individuo, cada um em um quarto" (ordem Joao 2026-12-17 15:12 -03).
+Melhor verificavel: combo_v43 43/125 [0,21,1,21,0] vs v42 8/125, falso sucesso 0, gate 20/25 por grupo NAO atingido, nada promovido/integrado.
+Linhagem: zero so 50 demonstracoes humanas Teach IDs 2-51; sem controlador/peso/professor/DAgger/hibrido antigo.
+Regime anterior: sala isolada por episodio, pool 2 mundos (bench max 295,9 eps/min; 3=268,7 4=210,7 6=171,9 8=154,4 12=110,6).
+Processo de treino: nenhum ativo no momento do snapshot (ultimo checkpoint st0_3 15:09 -03).
+Avaliacoes registradas: 172 linhas / 8775 episodios. Treinos: 112. Checkpoints copiados integralmente.

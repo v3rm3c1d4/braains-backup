@@ -1,0 +1,14 @@
+V42 ZERO HUMANO (Joao: descartar treino antigo, comecar do 0 so com as 50 humanas; backup10: 20 epocas, 40/10, gate 20/25)
+Antigo descartado funcional: nenhum controlador/servo/peso/base anterior chamado. So infraestrutura fisica/mapa/avaliador Box2D original + dados Teach.
+AUDITORIA: 50 episodios (10/grupo: portas 8,21 / 23,14 / 29,42 / 12,47 + grande 128x56), 6159 frames stride6, sha256 dados 6cd72894...
+JSONL integral amostra id21: header planck scale30 step1/60, controles move_curve1.5 angcap8, frames 60Hz com contato, footer success.
+Divergencias: ids 26 (err32.5) e 32 (err40.9) selados mas centro>22 = nao cumprem centro<=22; quota 50 conta selo. Starts identicos por grupo (1 start unico/grupo, porta3 2 por arredondamento) = sem diversidade de comeco. Porta4 Teach (12,47) nao e (14,14).
+STATE GitHub raw conferido ate v40 (539 linhas).
+MODELO NOVO: MLP 26-96-96-4, pesos aleatorios seed42017001, features canonicas por eixo da porta, espelho canonico, trim ocioso, filtros peso contato/centro. 40 treino/10 holdout, 20 epocas Adam. Loss treino 0.02688, holdout 0.03715. Pesos sha c8c16ec3...
+CAPACIDADE medida (fisica intacta): 2 mundos 279.6 eps/min (maximo), 3=238.1, 4=210.7, 6=170.9, 8=136.3. Usado 2 mundos.
+AVALIACAO sucesso selo+centro<=22 (porta4: centro<=22, sem interior topologico definido):
+ Teach jitter inedito 25/grupo: 0,2,4,2,0 = 8/125. GATE 20/25 NAO ATINGIDO em nenhum grupo.
+ Teach exato 10/grupo: 2/50. Spawn longe 25/grupo: 0/125 (sem dados humanos de navegacao).
+ Falso sucesso 0 (criterio estrito). MinCentro mediano jitter 90px.
+CONCLUSAO: REJEITADO, nao promover/integrar. 20 epocas insuficiente / BC puro nao fecha. Proximo so com nova autorizacao: mais epocas, Teach do spawn, ou DAgger humano.
+Video video_zero_humano_v42.mp4 (5 grupos, falhas visiveis). Codigo/pesos neural/zero_humano_v42/.
