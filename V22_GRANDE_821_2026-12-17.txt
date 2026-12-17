@@ -1,0 +1,21 @@
+V22 GRANDE149 + PORTA8,21 — 2026-12-17 (Box2D rotacao, falha=0)
+Pivo regra Joao mantida: SO canto encostado parede (<=8px), SO travado.
+Correcao gate: pivo so com agente perto do movel (<220px); nav longe
+(agente na porta, caixa parada natural) nao e travado — era falso pivo
+que pulava extracao do grande e travava agente no vao.
+Porta8,21: standOff34 (so esta porta; 29,42 com 34 regrediu dev).
+Grande149 rota: extracao diagonal vertical -> NE corredor tiles6,7
+(x384-512, unica passagem norte; row22 parede x320-384) -> norte ->
+girar horizontal staging -> porta. Bloqueadores: id15/17 corredor oeste,
+parede row22, vertical 128 nao entra vao64 sem girar horizontal.
+A/B PAREADO 25/caso seeds INEDITAS 540M, 4 workers, v22 vs v21:
+caso        v22        v21
+porta8,21   21/25      8/25
+porta23,14  25/25      25/25
+porta29,42  16/25      16/25
+porta14,14  22/25      22/25
+grande149   0/25       0/25
+TOTAL       84/125 (67.2%) 71/125 (56.8%)
+Falso sucesso 0/250, falha com pontos 0.
+Meta95/100 cada NAO atingida: confirmacao100/gen12 bloqueadas.
+Proximo: grande extracao confiavel + girar horizontal; 29,42/14,14.

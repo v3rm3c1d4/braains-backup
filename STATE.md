@@ -109,3 +109,10 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Pivo SO canto encostado parede (<=8px), SO travado apos empurrao normal falhar; taco lento canto livre oposto gira em torno do pivo.
 - A/B 25/caso ineditas 520M v21 vs v20: 8,21 11 vs9, 23,14 25=25, 29,42 21 vs25, 14,14 24=24, grande 0=0; total 81/125 vs 83/125. Falso sucesso 0.
 - Meta95 NAO atingida: confirmacao/gen12 bloqueadas. Grupo so preparacao. Relatorio V21_PIVOT_V2_GATE_PAREDE_2026-12-17.txt, IA_EVOLUCOES/v21_pivot_v2_2026-12-17/.
+
+## Atualizacao 2026-12-17 v22 grande/8,21 (sem permissao, ordem Joao)
+- Pivo so canto parede+travado+agente perto (<220px); falso pivo nav longe removido.
+- Porta8,21 standOff34 isolado. Grande rota corredor tiles6,7+girar horizontal (ainda 0).
+- A/B 25/caso ineditas540M: v22 84/125 vs v21 71/125; 8,21 21 vs8, 23,14 25=25, 29,42 16=16, 14,14 22=22, grande 0=0. Falso0.
+- Meta95 nao atingida, gen12 bloqueada. Relatorio V22_GRANDE_821_2026-12-17.txt, IA_EVOLUCOES/v22_2026-12-17/.
+- ChatGPT atual backup8(3): https://chatgpt.com/c/6b235901-5970-83e9-b711-4d9f055edc37
