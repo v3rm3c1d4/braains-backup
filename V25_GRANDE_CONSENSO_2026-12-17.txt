@@ -1,0 +1,17 @@
+V25 GRANDE149 CONSENSO CHATGPT — 2026-12-17 (Box2D, falha=0, sem permissao)
+GATE medido: collider real id149 128x56; porta 8,21 centro(544,1376),
+abertura leste 64px (y1344-1408), altura56 cabe margem8px; vertical128
+nao passa centro<=22 sem girar horizontal. Contato face oeste COM exige
+stand x~276,y~1646: corredor oeste bloqueado id17(285,1592)+parede row22,
+entrada norte impossivel, sul gap15px<agente40. Gate contato COM direto
+NAO passou; translação leste tentada via sul->diagonal NE->stand oeste
+pos-deslocamento->COM leste->norte diagonal->final leste/diagonal NE.
+A/B PAREADO 25 grande seeds INEDITAS 720000000+i, 4 workers:
+v25 0/25 vs v24 0/25. Meta >=20/25 NAO atingida. Falso sucesso 0/50,
+falha com pontos 0. Progresso real: centroDist mediana 242 vs 349 anterior,
+posFinal mediana (471,1573) vs (343,1662), batContact mediana 19 vs 2.
+Transporte leste/norte provado, selo centro<=22 NAO provado. Gen12/
+confirmacao100 bloqueadas, visual Joao antes100. Grupo so preparacao.
+Prints/replay: prints_grande149_v25/ (7 frames + replay_trace.json seed720000000).
+Motor v25_motor_box2d.js. Proximo consenso: final leste a partir diagonal
+x~416-460,y~1400-1460 (stand oeste bloqueado id153/154) ou limpar id153.

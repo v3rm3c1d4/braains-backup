@@ -128,3 +128,11 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - A/B 25/caso ineditas660M: v24 92/125 = v23 92/125; 8,21 19=19, 23,14 25=25, 29,42 23=23, 14,14 25=25, grande 0=0. Falso0.
 - Grande extracao 25/25 pos~(343,1662) ang~-89 vs v23 encostado sul ang0; TRANSPORTE pos-extracao nao resolvido (abertura leste 64px exige vertical x~480). Meta95 nao atingida, gen12 bloqueada.
 - Relatorio V24_GRANDE_EXTRACAO_PRINTS_2026-12-17.txt, IA_EVOLUCOES/v24_2026-12-17/.
+
+## Atualizacao 2026-12-17 v25 grande consenso (sem permissao, ordem Joao)
+- Gate: collider128x56, abertura64 (margem8), contato COM oeste stand276,1646 bloqueado id17+row22; gate direto NAO passou.
+- Rota sul->diagonal NE->stand oeste->COM leste->norte diagonal->final leste/diagonal NE.
+- A/B 25 grande ineditas720M: v25 0/25 = v24 0/25, meta>=20 NAO atingida, falso0/50.
+- Progresso: centroDist mediana242 vs349, posFinal(471,1573) vs(343,1662), bat19 vs2.
+- Prints/replay prints_grande149_v25/. Relatorio V25_GRANDE_CONSENSO_2026-12-17.txt, IA_EVOLUCOES/v25_2026-12-17/.
+- Gen12/confirmacao100 bloqueadas, visual Joao antes100.
