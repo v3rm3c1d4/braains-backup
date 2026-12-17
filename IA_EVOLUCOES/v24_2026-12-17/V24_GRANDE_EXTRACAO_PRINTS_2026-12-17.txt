@@ -1,0 +1,25 @@
+V24 GRANDE149 EXTRACAO SEM VARREDURA + PRINTS — 2026-12-17 (Box2D, falha=0)
+Diagnostico: v23 grandeServo nem encostava (angulo0, pos352/320,1700).
+Primitivas Sim reais (prints_grande149/, estados fisicos renderizados):
+ 1 inicial 149(352,1703) ang0 encostado parede sul, id15/17 oeste.
+ 2 stroke NW direto: encunha oeste+s sul ang-23 (326,1678), nao sai.
+ 3-4 corredor norte y1648 face W fixa, gira lento p/ S, taco oeste do movel.
+ 5-6 empurra LESTE parcial: 149(418,1693) ang6 (parcial x391 p/ stroke).
+ Stroke NW face W fixa apos deslize parcial: vertical -67 descolado.
+V24 maquina estados: entrar -> corredor norte -> taco oeste -> leste
+parcial x391 -> staging SE -> stroke NW -> servo generico.
+A/B PAREADO 25/caso seeds INEDITAS 660M, 4 workers, v24 vs v23:
+caso        v24        v23
+porta8,21   19/25      19/25 (sweep dev640M standOff34 melhor 8/10)
+porta23,14  25/25      25/25
+porta29,42  23/25      23/25
+porta14,14  25/25      25/25
+grande149   0/25       0/25
+TOTAL       92/125 (73.6%) 92/125 (73.6%)
+Falso sucesso 0/250, falha com pontos 0. Meta95/100 NAO atingida.
+EVOLUCAO REAL grande: extracao 25/25 vertical descolado pos~(343,1662)
+ang~-89 minY1647 vs v23 0/25 encostado sul ang0. Transporte pos-extracao
+NAO resolvido: servo generico nao alcanca stand sul (parede), achatar/
+empurrar norte/leste testados sem fechar; abertura leste 64px exige
+vertical x~480. Proximo consenso ChatGPT c/ prints: transporte vertical.
+Gen12/confirmacao100 bloqueadas, visual Joao antes100. Grupo so preparacao.

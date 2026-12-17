@@ -122,3 +122,9 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Sweep dev610M: standOff38 porta29,42 22 vs17, 14,14 25=25. V23 standOff38 so 29,42.
 - A/B 25/caso ineditas620M: v23 89/125 vs v22 85/125; 8,21 17=17, 23,14 25=25, 29,42 23 vs19, 14,14 24=24, grande 0=0. Falso0.
 - Meta95 nao atingida, gen12/confirmacao100 bloqueadas, visual Joao antes100. Relatorio V23_PORTAS_GRANDE_2026-12-17.txt, IA_EVOLUCOES/v23_2026-12-17/.
+
+## Atualizacao 2026-12-17 v24 grande extracao+prints (sem permissao, ordem Joao)
+- Extracao SEM varredura provada: corredor norte face W fixa -> taco oeste -> deslize LESTE parcial x391 -> staging SE -> stroke NW face W: grande vertical -67 descolado. Prints reais prints_grande149/ (6 estados + contato) p/ ChatGPT consenso.
+- A/B 25/caso ineditas660M: v24 92/125 = v23 92/125; 8,21 19=19, 23,14 25=25, 29,42 23=23, 14,14 25=25, grande 0=0. Falso0.
+- Grande extracao 25/25 pos~(343,1662) ang~-89 vs v23 encostado sul ang0; TRANSPORTE pos-extracao nao resolvido (abertura leste 64px exige vertical x~480). Meta95 nao atingida, gen12 bloqueada.
+- Relatorio V24_GRANDE_EXTRACAO_PRINTS_2026-12-17.txt, IA_EVOLUCOES/v24_2026-12-17/.
