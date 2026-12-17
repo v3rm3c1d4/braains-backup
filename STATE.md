@@ -227,3 +227,9 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - ChatGPT backup 8 (4): https://chatgpt.com/c/6b237bd5-2f08-83e9-99e1-5055bab2940b (consenso a cada mensagem do Joao, STATE raw e a fonte de continuidade, nunca TXT direto).
 - Regras Joao: nunca 1 mundo (maximo util medido 2 mundos; regra dele e maximo de capacidade varios mundos/workers acelerado SEM alterar fisica/timestep); so originais classicos/JSON 2018; qualquer caixa qualquer lugar, todos bots ajudando, sem cargos fixos/ID-slot; caixa grande e competencia de todos; visual aprovado ANTES de treinar/promover; respostas diretas curtas em portugues, Joao so tem celular, visual de treino em retrato, sucesso so com caixa no centro do vao da porta (<=22px) + selo topologico.
 - Videos v29-v38 publicados em base64 em IA_EVOLUCOES/binarios_b64/ com MANIFESTO_VIDEOS_SHA256.txt (snapshot so aceita UTF-8). Binarios grandes antigos (.bin.gz 31M/33M em IA_EVOLUCOES/arquivos) NAO foram re-publicados neste lote; manifesto/hashes antigos seguem no repo.
+
+## Atualizacao 2026-12-17 BRAAINS_TEACH_V1 demonstracoes Joao 50/50
+- Space braains-teach-v1 entregue e corrigido (taco controle teto giro 8 rad/s sem mudar fisica, joysticks independentes mover nao gira/mirar conserva, mensagens expiram, gravar->parar->aprovar e enviar).
+- Joao enviou 50/50 demonstracoes boas: 10 por porta real (4 portas) + 10 caixa grande 128x56; total Space 51 episodios, 50 fecharam centro <=22px + selo, IDs boas 2-51.
+- Backup IA_EVOLUCOES/teach_v1_2026-12-17/ (README, MANIFESTO.json, SHA256.txt). LIMITACAO: exportepisodes devolve URLs relativas de blobs, nao conteudo JSONL ao agente; JSONL integral segue no Space, baixavel pela UI dele. Nao alegar JSONL integral neste repo.
+- Proximo: treino imitacao so com consenso ChatGPT backup 9 (https://chatgpt.com/c/6b23b526-abb4-83e8-9bc2-26f81d24ecca) + aprovacao Joao. Gen12/promocao/integracao bloqueados. V38 intacta/parada.

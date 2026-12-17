@@ -1,0 +1,22 @@
+{
+  "artifact": "braains-teach-v1",
+  "date": "2026-12-17",
+  "total_episodes": 51,
+  "closed_center": 50,
+  "quota": {
+    "doors": [
+      10,
+      10,
+      10,
+      10
+    ],
+    "big": 10,
+    "done": 50,
+    "missing": 0
+  },
+  "good_ids": "2-51",
+  "export_action": "exportepisodes",
+  "export_urls_count": 51,
+  "jsonl_content_in_repo": false,
+  "limitation": "export action returns relative blob URLs, not JSONL content to agent; integral JSONL persists in Space and is downloadable from Space UI"
+}
