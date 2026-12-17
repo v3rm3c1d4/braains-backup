@@ -1,0 +1,9712 @@
+{
+ "runAt": "2026-12-16T08:25:07.545Z",
+ "etapa": "12-analise-falhas-etapa11",
+ "workers": 2,
+ "throughputEpsSec": 3.21,
+ "wallSec": 31.18,
+ "falhas": {
+  "n": 38,
+  "agentSpawnInObs": 20,
+  "boxSpawnInObs": 27,
+  "posReached": 3,
+  "nuncaPush": 36,
+  "boxDispMediana": 56,
+  "agentTravelMediana": 598,
+  "contactSecMediana": 0,
+  "replansMediana": 18,
+  "stuckMediana": 0
+ },
+ "sucessosAmostra": {
+  "n": 62,
+  "agentSpawnInObs": 10,
+  "boxSpawnInObs": 12,
+  "posReached": 41,
+  "nuncaPush": 0,
+  "boxDispMediana": 750,
+  "agentTravelMediana": 1483,
+  "contactSecMediana": 15,
+  "replansMediana": 0,
+  "stuckMediana": 0
+ },
+ "episodios": [
+  {
+   "seed": 6500000,
+   "i": 0,
+   "success": true,
+   "time": 24.4,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 845
+   },
+   "boxStart": {
+    "x": 1538,
+    "y": 1897
+   },
+   "agentStart": {
+    "x": 1685,
+    "y": 1812
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.57,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 33,
+    "inner:align": 24,
+    "inner:push": 1350,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 0.6,
+   "contactSec": 22.7,
+   "agentTravel": 1644,
+   "boxTravel": 1241,
+   "boxDisplacement": 804,
+   "agentDisplacement": 874,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 820,
+    "y": 1685
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 752,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 352,
+     "agentBox": 52,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500001,
+   "i": 1,
+   "success": true,
+   "time": 10.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 496
+   },
+   "boxStart": {
+    "x": 1194,
+    "y": 2349
+   },
+   "agentStart": {
+    "x": 1057,
+    "y": 2450
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 2.65,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 158,
+    "inner:align": 1,
+    "inner:push": 455
+   },
+   "firstPushSec": 2.6,
+   "contactSec": 9.3,
+   "agentTravel": 987,
+   "boxTravel": 712,
+   "boxDisplacement": 457,
+   "agentDisplacement": 245,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 949,
+    "y": 2670
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 47,
+     "agentBox": 60,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500002,
+   "i": 2,
+   "success": true,
+   "time": 16.3,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 857
+   },
+   "boxStart": {
+    "x": 1472,
+    "y": 2071
+   },
+   "agentStart": {
+    "x": 1306,
+    "y": 2033
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 2.75,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 164,
+    "inner:align": 6,
+    "inner:push": 807
+   },
+   "firstPushSec": 2.8,
+   "contactSec": 15,
+   "agentTravel": 1651,
+   "boxTravel": 1134,
+   "boxDisplacement": 815,
+   "agentDisplacement": 598,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 821,
+    "y": 1683
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 431,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500003,
+   "i": 3,
+   "success": true,
+   "time": 29.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 466
+   },
+   "boxStart": {
+    "x": 593,
+    "y": 2341
+   },
+   "agentStart": {
+    "x": 680,
+    "y": 2488
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 3,
+   "repositions": 3,
+   "states": {
+    "position": 481,
+    "inner:align": 72,
+    "inner:push": 1137,
+    "inner:backoff": 84
+   },
+   "firstPushSec": 8.3,
+   "contactSec": 19.9,
+   "agentTravel": 1764,
+   "boxTravel": 639,
+   "boxDisplacement": 430,
+   "agentDisplacement": 227,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 437,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 253,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500004,
+   "i": 4,
+   "success": true,
+   "time": 14.3,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 488
+   },
+   "boxStart": {
+    "x": 759,
+    "y": 2120
+   },
+   "agentStart": {
+    "x": 666,
+    "y": 1977
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 44,
+    "inner:push": 335
+   },
+   "firstPushSec": 8.8,
+   "contactSec": 6.9,
+   "agentTravel": 1352,
+   "boxTravel": 507,
+   "boxDisplacement": 468,
+   "agentDisplacement": 339,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1651
+   },
+   "agentFinal": {
+    "x": 822,
+    "y": 1676
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 417,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500005,
+   "i": 5,
+   "success": true,
+   "time": 14.8,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 747
+   },
+   "boxStart": {
+    "x": 1435,
+    "y": 2238
+   },
+   "agentStart": {
+    "x": 1266,
+    "y": 2254
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 3.17,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 189,
+    "inner:align": 2,
+    "inner:push": 697
+   },
+   "firstPushSec": 3.2,
+   "contactSec": 11.4,
+   "agentTravel": 1660,
+   "boxTravel": 933,
+   "boxDisplacement": 708,
+   "agentDisplacement": 522,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 886,
+    "y": 2685
+   },
+   "agentFinal": {
+    "x": 910,
+    "y": 2637
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 353,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500006,
+   "i": 6,
+   "success": true,
+   "time": 19.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 881
+   },
+   "boxStart": {
+    "x": 1470,
+    "y": 2119
+   },
+   "agentStart": {
+    "x": 1626,
+    "y": 2187
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.12,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 1,
+   "states": {
+    "position": 66,
+    "inner:align": 3,
+    "inner:push": 1097,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 1.1,
+   "contactSec": 18.4,
+   "agentTravel": 1511,
+   "boxTravel": 1112,
+   "boxDisplacement": 839,
+   "agentDisplacement": 950,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 821,
+    "y": 1682
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 686,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500007,
+   "i": 7,
+   "success": true,
+   "time": 37.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 1119
+   },
+   "boxStart": {
+    "x": 1610,
+    "y": 1886
+   },
+   "agentStart": {
+    "x": 1627,
+    "y": 2055
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 481,
+    "inner:align": 86,
+    "inner:push": 1611,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 9.4,
+   "contactSec": 31.5,
+   "agentTravel": 2862,
+   "boxTravel": 1664,
+   "boxDisplacement": 1078,
+   "agentDisplacement": 913,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 897,
+    "y": 2694
+   },
+   "agentFinal": {
+    "x": 933,
+    "y": 2648
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 8,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 1118,
+     "agentBox": 59,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 566,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 30,
+     "boxDist": 338,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500008,
+   "i": 8,
+   "success": true,
+   "time": 6.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 457
+   },
+   "boxStart": {
+    "x": 894,
+    "y": 2061
+   },
+   "agentStart": {
+    "x": 1062,
+    "y": 2037
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.67,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 39,
+    "inner:align": 2,
+    "inner:push": 372
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 6,
+   "agentTravel": 680,
+   "boxTravel": 506,
+   "boxDisplacement": 423,
+   "agentDisplacement": 421,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 769,
+    "y": 1657
+   },
+   "agentFinal": {
+    "x": 806,
+    "y": 1703
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": []
+  },
+  {
+   "seed": 6500009,
+   "i": 9,
+   "success": true,
+   "time": 20.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 775
+   },
+   "boxStart": {
+    "x": 696,
+    "y": 1964
+   },
+   "agentStart": {
+    "x": 643,
+    "y": 2125
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.2,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 71,
+    "inner:align": 37,
+    "inner:push": 1076,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 18.6,
+   "agentTravel": 1326,
+   "boxTravel": 854,
+   "boxDisplacement": 734,
+   "agentDisplacement": 548,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 255,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 108,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500010,
+   "i": 10,
+   "success": true,
+   "time": 26.9,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 934
+   },
+   "boxStart": {
+    "x": 1535,
+    "y": 2117
+   },
+   "agentStart": {
+    "x": 1374,
+    "y": 2172
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.55,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 3,
+   "states": {
+    "position": 92,
+    "inner:align": 57,
+    "inner:push": 1411,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1.6,
+   "contactSec": 24.4,
+   "agentTravel": 1925,
+   "boxTravel": 1228,
+   "boxDisplacement": 896,
+   "agentDisplacement": 738,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 761,
+    "y": 1665
+   },
+   "agentFinal": {
+    "x": 796,
+    "y": 1712
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 749,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 405,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500011,
+   "i": 11,
+   "success": true,
+   "time": 32.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 598
+   },
+   "boxStart": {
+    "x": 1330,
+    "y": 2345
+   },
+   "agentStart": {
+    "x": 1162,
+    "y": 2372
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 3,
+   "states": {
+    "position": 481,
+    "inner:align": 174,
+    "inner:push": 1222,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 10,
+   "contactSec": 24.8,
+   "agentTravel": 2330,
+   "boxTravel": 1056,
+   "boxDisplacement": 557,
+   "agentDisplacement": 368,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 950,
+    "y": 2673
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 731,
+     "agentBox": 76,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 661,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 204,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500012,
+   "i": 12,
+   "success": true,
+   "time": 20,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 874
+   },
+   "boxStart": {
+    "x": 1432,
+    "y": 2160
+   },
+   "agentStart": {
+    "x": 1468,
+    "y": 2326
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.7,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 1,
+   "states": {
+    "position": 41,
+    "inner:align": 2,
+    "inner:push": 1129,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 18.8,
+   "agentTravel": 1483,
+   "boxTravel": 1125,
+   "boxDisplacement": 832,
+   "agentDisplacement": 913,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 822,
+    "y": 1681
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 699,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 42,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500013,
+   "i": 13,
+   "success": true,
+   "time": 18.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 772
+   },
+   "boxStart": {
+    "x": 1067,
+    "y": 1975
+   },
+   "agentStart": {
+    "x": 956,
+    "y": 2104
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 31,
+    "inner:push": 606
+   },
+   "firstPushSec": 8.5,
+   "contactSec": 11,
+   "agentTravel": 1750,
+   "boxTravel": 910,
+   "boxDisplacement": 744,
+   "agentDisplacement": 566,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 950,
+    "y": 2671
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 775,
+     "agentBox": 52,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500014,
+   "i": 14,
+   "success": true,
+   "time": 8.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 513
+   },
+   "boxStart": {
+    "x": 622,
+    "y": 2132
+   },
+   "agentStart": {
+    "x": 538,
+    "y": 2280
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.83,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 49,
+    "inner:align": 2,
+    "inner:push": 442
+   },
+   "firstPushSec": 0.8,
+   "contactSec": 7.1,
+   "agentTravel": 837,
+   "boxTravel": 618,
+   "boxDisplacement": 496,
+   "agentDisplacement": 634,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 768,
+    "y": 1658
+   },
+   "agentFinal": {
+    "x": 804,
+    "y": 1704
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": []
+  },
+  {
+   "seed": 6500015,
+   "i": 15,
+   "success": true,
+   "time": 19.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 695
+   },
+   "boxStart": {
+    "x": 701,
+    "y": 2044
+   },
+   "agentStart": {
+    "x": 668,
+    "y": 1878
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.23,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 73,
+    "inner:align": 37,
+    "inner:push": 1019,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1.3,
+   "contactSec": 17.3,
+   "agentTravel": 1252,
+   "boxTravel": 766,
+   "boxDisplacement": 654,
+   "agentDisplacement": 776,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 860,
+    "y": 2678
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2630
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 255,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500016,
+   "i": 16,
+   "success": true,
+   "time": 27.4,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 978
+   },
+   "boxStart": {
+    "x": 1660,
+    "y": 1951
+   },
+   "agentStart": {
+    "x": 1542,
+    "y": 2074
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 1,
+   "states": {
+    "position": 481,
+    "inner:align": 65,
+    "inner:push": 1070,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 8.8,
+   "contactSec": 19,
+   "agentTravel": 2181,
+   "boxTravel": 1199,
+   "boxDisplacement": 939,
+   "agentDisplacement": 826,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 902,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 488,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500017,
+   "i": 17,
+   "success": true,
+   "time": 25.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 481
+   },
+   "boxStart": {
+    "x": 1165,
+    "y": 2345
+   },
+   "agentStart": {
+    "x": 1121,
+    "y": 2180
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 481,
+    "inner:align": 446,
+    "inner:push": 606
+   },
+   "firstPushSec": 14.8,
+   "contactSec": 21.5,
+   "agentTravel": 2482,
+   "boxTravel": 1617,
+   "boxDisplacement": 442,
+   "agentDisplacement": 512,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 900,
+    "y": 2699
+   },
+   "agentFinal": {
+    "x": 946,
+    "y": 2662
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 12,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 401,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 331,
+     "agentBox": 52,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500018,
+   "i": 18,
+   "success": true,
+   "time": 8.8,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 565
+   },
+   "boxStart": {
+    "x": 1242,
+    "y": 1882
+   },
+   "agentStart": {
+    "x": 1412,
+    "y": 1899
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.62,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 36,
+    "inner:align": 2,
+    "inner:push": 487
+   },
+   "firstPushSec": 0.6,
+   "contactSec": 7.9,
+   "agentTravel": 856,
+   "boxTravel": 676,
+   "boxDisplacement": 524,
+   "agentDisplacement": 637,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 769,
+    "y": 1657
+   },
+   "agentFinal": {
+    "x": 806,
+    "y": 1703
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": []
+  },
+  {
+   "seed": 6500019,
+   "i": 19,
+   "success": true,
+   "time": 14.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 753
+   },
+   "boxStart": {
+    "x": 1392,
+    "y": 2183
+   },
+   "agentStart": {
+    "x": 1532,
+    "y": 2279
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.67,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 99,
+    "inner:align": 2,
+    "inner:push": 751
+   },
+   "firstPushSec": 1.7,
+   "contactSec": 13.3,
+   "agentTravel": 1363,
+   "boxTravel": 1006,
+   "boxDisplacement": 727,
+   "agentDisplacement": 762,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 312,
+     "agentBox": 54,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500020,
+   "i": 20,
+   "success": true,
+   "time": 14.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 834
+   },
+   "boxStart": {
+    "x": 1509,
+    "y": 1944
+   },
+   "agentStart": {
+    "x": 1361,
+    "y": 1862
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 2.73,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 163,
+    "inner:align": 2,
+    "inner:push": 729
+   },
+   "firstPushSec": 2.8,
+   "contactSec": 13.7,
+   "agentTravel": 1445,
+   "boxTravel": 1088,
+   "boxDisplacement": 795,
+   "agentDisplacement": 580,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 345,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500021,
+   "i": 21,
+   "success": true,
+   "time": 24.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 879
+   },
+   "boxStart": {
+    "x": 1595,
+    "y": 2231
+   },
+   "agentStart": {
+    "x": 1531,
+    "y": 2389
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 181,
+    "inner:push": 833
+   },
+   "firstPushSec": 11,
+   "contactSec": 17.8,
+   "agentTravel": 2441,
+   "boxTravel": 1353,
+   "boxDisplacement": 838,
+   "agentDisplacement": 646,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 950,
+    "y": 2672
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 979,
+     "agentBox": 55,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 365,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500022,
+   "i": 22,
+   "success": true,
+   "time": 22.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 670
+   },
+   "boxStart": {
+    "x": 1186,
+    "y": 2128
+   },
+   "agentStart": {
+    "x": 1203,
+    "y": 1959
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 481,
+    "inner:align": 143,
+    "inner:push": 736
+   },
+   "firstPushSec": 10,
+   "contactSec": 17.2,
+   "agentTravel": 2247,
+   "boxTravel": 1194,
+   "boxDisplacement": 676,
+   "agentDisplacement": 612,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 702,
+    "y": 1656
+   },
+   "agentFinal": {
+    "x": 655,
+    "y": 1688
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 770,
+     "agentBox": 73,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 134,
+     "agentBox": 60,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500023,
+   "i": 23,
+   "success": true,
+   "time": 25.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 833
+   },
+   "boxStart": {
+    "x": 1233,
+    "y": 1973
+   },
+   "agentStart": {
+    "x": 1087,
+    "y": 2060
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 206,
+    "inner:push": 867
+   },
+   "firstPushSec": 11.4,
+   "contactSec": 20.5,
+   "agentTravel": 2574,
+   "boxTravel": 1602,
+   "boxDisplacement": 800,
+   "agentDisplacement": 625,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 949,
+    "y": 2670
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 957,
+     "agentBox": 53,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 609,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500024,
+   "i": 24,
+   "success": true,
+   "time": 14.1,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 832
+   },
+   "boxStart": {
+    "x": 1205,
+    "y": 2319
+   },
+   "agentStart": {
+    "x": 1057,
+    "y": 2401
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.85,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 50,
+    "inner:align": 28,
+    "inner:push": 770
+   },
+   "firstPushSec": 0.9,
+   "contactSec": 13.1,
+   "agentTravel": 1424,
+   "boxTravel": 1133,
+   "boxDisplacement": 832,
+   "agentDisplacement": 818,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 702,
+    "y": 1656
+   },
+   "agentFinal": {
+    "x": 655,
+    "y": 1689
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 247,
+     "agentBox": 59,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500025,
+   "i": 25,
+   "success": true,
+   "time": 13.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 838
+   },
+   "boxStart": {
+    "x": 1591,
+    "y": 2304
+   },
+   "agentStart": {
+    "x": 1459,
+    "y": 2197
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.17,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 69,
+    "inner:align": 1,
+    "inner:push": 757
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 12.4,
+   "agentTravel": 1363,
+   "boxTravel": 1047,
+   "boxDisplacement": 821,
+   "agentDisplacement": 742,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 275,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500026,
+   "i": 26,
+   "success": true,
+   "time": 30.3,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 789
+   },
+   "boxStart": {
+    "x": 1368,
+    "y": 2104
+   },
+   "agentStart": {
+    "x": 1365,
+    "y": 1934
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 268,
+    "inner:push": 1070
+   },
+   "firstPushSec": 12.5,
+   "contactSec": 25.4,
+   "agentTravel": 2821,
+   "boxTravel": 1852,
+   "boxDisplacement": 748,
+   "agentDisplacement": 607,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 7,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 973,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 648,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 30,
+     "boxDist": 59,
+     "agentBox": 55,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500027,
+   "i": 27,
+   "success": true,
+   "time": 13.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 827
+   },
+   "boxStart": {
+    "x": 1527,
+    "y": 2226
+   },
+   "agentStart": {
+    "x": 1617,
+    "y": 2082
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.78,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 46,
+    "inner:align": 2,
+    "inner:push": 774
+   },
+   "firstPushSec": 0.8,
+   "contactSec": 12.7,
+   "agentTravel": 1334,
+   "boxTravel": 1056,
+   "boxDisplacement": 806,
+   "agentDisplacement": 938,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 861,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 857,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 268,
+     "agentBox": 58,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500028,
+   "i": 28,
+   "success": true,
+   "time": 10.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 651
+   },
+   "boxStart": {
+    "x": 1088,
+    "y": 2180
+   },
+   "agentStart": {
+    "x": 1135,
+    "y": 2343
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.18,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 70,
+    "inner:align": 2,
+    "inner:push": 574
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 9.5,
+   "agentTravel": 1071,
+   "boxTravel": 817,
+   "boxDisplacement": 615,
+   "agentDisplacement": 729,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 820,
+    "y": 1685
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 80,
+     "agentBox": 54,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500029,
+   "i": 29,
+   "success": true,
+   "time": 20.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 734
+   },
+   "boxStart": {
+    "x": 982,
+    "y": 1996
+   },
+   "agentStart": {
+    "x": 1092,
+    "y": 2125
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.2,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 71,
+    "inner:align": 37,
+    "inner:push": 1084,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 18.4,
+   "agentTravel": 1331,
+   "boxTravel": 843,
+   "boxDisplacement": 695,
+   "agentDisplacement": 559,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 253,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 121,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500030,
+   "i": 30,
+   "success": true,
+   "time": 7.8,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 466
+   },
+   "boxStart": {
+    "x": 1136,
+    "y": 1870
+   },
+   "agentStart": {
+    "x": 1217,
+    "y": 2019
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.75,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 44,
+    "inner:align": 2,
+    "inner:push": 423
+   },
+   "firstPushSec": 0.8,
+   "contactSec": 6.9,
+   "agentTravel": 791,
+   "boxTravel": 557,
+   "boxDisplacement": 424,
+   "agentDisplacement": 517,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 771,
+    "y": 1655
+   },
+   "agentFinal": {
+    "x": 813,
+    "y": 1697
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": []
+  },
+  {
+   "seed": 6500031,
+   "i": 31,
+   "success": true,
+   "time": 26.2,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 872
+   },
+   "boxStart": {
+    "x": 1373,
+    "y": 2012
+   },
+   "agentStart": {
+    "x": 1323,
+    "y": 2174
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 246,
+    "inner:push": 843
+   },
+   "firstPushSec": 12.1,
+   "contactSec": 19.1,
+   "agentTravel": 2461,
+   "boxTravel": 1427,
+   "boxDisplacement": 835,
+   "agentDisplacement": 624,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 950,
+    "y": 2674
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 902,
+     "agentBox": 62,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 433,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500032,
+   "i": 32,
+   "success": true,
+   "time": 33.7,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 965
+   },
+   "boxStart": {
+    "x": 1521,
+    "y": 2194
+   },
+   "agentStart": {
+    "x": 1386,
+    "y": 2091
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 481,
+    "inner:align": 43,
+    "inner:push": 1440,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 8.4,
+   "contactSec": 25.3,
+   "agentTravel": 2376,
+   "boxTravel": 1299,
+   "boxDisplacement": 924,
+   "agentDisplacement": 696,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 770,
+    "y": 1656
+   },
+   "agentFinal": {
+    "x": 809,
+    "y": 1701
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 932,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 749,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 30,
+     "boxDist": 332,
+     "agentBox": 58,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500033,
+   "i": 33,
+   "success": true,
+   "time": 28.5,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 786
+   },
+   "boxStart": {
+    "x": 1265,
+    "y": 2044
+   },
+   "agentStart": {
+    "x": 1290,
+    "y": 1876
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 359,
+    "inner:push": 872
+   },
+   "firstPushSec": 14,
+   "contactSec": 18.5,
+   "agentTravel": 2792,
+   "boxTravel": 1644,
+   "boxDisplacement": 750,
+   "agentDisplacement": 865,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 901,
+    "y": 2700
+   },
+   "agentFinal": {
+    "x": 950,
+    "y": 2671
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 854,
+     "agentBox": 78,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 786,
+     "agentBox": 56,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500034,
+   "i": 34,
+   "success": true,
+   "time": 14.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 855
+   },
+   "boxStart": {
+    "x": 1192,
+    "y": 2355
+   },
+   "agentStart": {
+    "x": 1038,
+    "y": 2425
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.95,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 116,
+    "inner:align": 2,
+    "inner:push": 759
+   },
+   "firstPushSec": 2,
+   "contactSec": 13.6,
+   "agentTravel": 1451,
+   "boxTravel": 1105,
+   "boxDisplacement": 815,
+   "agentDisplacement": 757,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 768,
+    "y": 1658
+   },
+   "agentFinal": {
+    "x": 804,
+    "y": 1705
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 491,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500035,
+   "i": 35,
+   "success": true,
+   "time": 14,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 915
+   },
+   "boxStart": {
+    "x": 1340,
+    "y": 1938
+   },
+   "agentStart": {
+    "x": 1424,
+    "y": 2086
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.05,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 62,
+    "inner:align": 2,
+    "inner:push": 775
+   },
+   "firstPushSec": 1.1,
+   "contactSec": 12.7,
+   "agentTravel": 1411,
+   "boxTravel": 1177,
+   "boxDisplacement": 878,
+   "agentDisplacement": 746,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 899,
+    "y": 2698
+   },
+   "agentFinal": {
+    "x": 941,
+    "y": 2655
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 423,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500036,
+   "i": 36,
+   "success": true,
+   "time": 11.3,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 781
+   },
+   "boxStart": {
+    "x": 1062,
+    "y": 2342
+   },
+   "agentStart": {
+    "x": 1232,
+    "y": 2356
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.67,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 39,
+    "inner:align": 2,
+    "inner:push": 640
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 10.4,
+   "agentTravel": 1138,
+   "boxTravel": 952,
+   "boxDisplacement": 748,
+   "agentDisplacement": 788,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 821,
+    "y": 1684
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 137,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500037,
+   "i": 37,
+   "success": true,
+   "time": 9.3,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 623
+   },
+   "boxStart": {
+    "x": 791,
+    "y": 2102
+   },
+   "agentStart": {
+    "x": 638,
+    "y": 2176
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.18,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 70,
+    "inner:align": 24,
+    "inner:push": 467
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 8.2,
+   "agentTravel": 1014,
+   "boxTravel": 744,
+   "boxDisplacement": 603,
+   "agentDisplacement": 576,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 897,
+    "y": 2695
+   },
+   "agentFinal": {
+    "x": 945,
+    "y": 2664
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": []
+  },
+  {
+   "seed": 6500038,
+   "i": 38,
+   "success": true,
+   "time": 23.1,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 927
+   },
+   "boxStart": {
+    "x": 1551,
+    "y": 2074
+   },
+   "agentStart": {
+    "x": 1686,
+    "y": 1971
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 23,
+    "inner:push": 879
+   },
+   "firstPushSec": 8.4,
+   "contactSec": 15,
+   "agentTravel": 2050,
+   "boxTravel": 1173,
+   "boxDisplacement": 886,
+   "agentDisplacement": 923,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 803,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 852,
+     "agentBox": 60,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 294,
+     "agentBox": 53,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500039,
+   "i": 39,
+   "success": true,
+   "time": 28.4,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 590
+   },
+   "boxStart": {
+    "x": 785,
+    "y": 2135
+   },
+   "agentStart": {
+    "x": 782,
+    "y": 2305
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 481,
+    "inner:align": 211,
+    "inner:push": 957,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 10.9,
+   "contactSec": 23.3,
+   "agentTravel": 2051,
+   "boxTravel": 905,
+   "boxDisplacement": 548,
+   "agentDisplacement": 333,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 860,
+    "y": 2678
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2630
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 707,
+     "agentBox": 59,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 255,
+     "agentBox": 86,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500040,
+   "i": 40,
+   "success": true,
+   "time": 32.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 924
+   },
+   "boxStart": {
+    "x": 1627,
+    "y": 1874
+   },
+   "agentStart": {
+    "x": 1472,
+    "y": 1942
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 2,
+   "states": {
+    "position": 481,
+    "inner:align": 217,
+    "inner:push": 1238,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 10.9,
+   "contactSec": 28.1,
+   "agentTravel": 2636,
+   "boxTravel": 1472,
+   "boxDisplacement": 883,
+   "agentDisplacement": 703,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1651
+   },
+   "agentFinal": {
+    "x": 821,
+    "y": 1674
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 1052,
+     "agentBox": 59,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 813,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 30,
+     "boxDist": 207,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500041,
+   "i": 41,
+   "success": true,
+   "time": 9.5,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 602
+   },
+   "boxStart": {
+    "x": 1057,
+    "y": 2150
+   },
+   "agentStart": {
+    "x": 1069,
+    "y": 2320
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.28,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 76,
+    "inner:align": 2,
+    "inner:push": 494
+   },
+   "firstPushSec": 1.3,
+   "contactSec": 8.3,
+   "agentTravel": 939,
+   "boxTravel": 682,
+   "boxDisplacement": 567,
+   "agentDisplacement": 355,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 897,
+    "y": 2694
+   },
+   "agentFinal": {
+    "x": 933,
+    "y": 2648
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": []
+  },
+  {
+   "seed": 6500042,
+   "i": 42,
+   "success": true,
+   "time": 21.4,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 923
+   },
+   "boxStart": {
+    "x": 1622,
+    "y": 1890
+   },
+   "agentStart": {
+    "x": 1484,
+    "y": 1790
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.73,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 1,
+   "states": {
+    "position": 103,
+    "inner:align": 24,
+    "inner:push": 1128,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 1.8,
+   "contactSec": 19.1,
+   "agentTravel": 1624,
+   "boxTravel": 1159,
+   "boxDisplacement": 885,
+   "agentDisplacement": 687,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 795,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 166,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500043,
+   "i": 43,
+   "success": true,
+   "time": 21.1,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 882
+   },
+   "boxStart": {
+    "x": 1345,
+    "y": 1980
+   },
+   "agentStart": {
+    "x": 1201,
+    "y": 1890
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 7.65,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 458,
+    "inner:align": 2,
+    "inner:push": 807
+   },
+   "firstPushSec": 7.7,
+   "contactSec": 13.3,
+   "agentTravel": 2296,
+   "boxTravel": 1175,
+   "boxDisplacement": 842,
+   "agentDisplacement": 803,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 896,
+    "y": 2693
+   },
+   "agentFinal": {
+    "x": 931,
+    "y": 2647
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 822,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 138,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500044,
+   "i": 44,
+   "success": true,
+   "time": 20.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 565
+   },
+   "boxStart": {
+    "x": 1083,
+    "y": 2078
+   },
+   "agentStart": {
+    "x": 968,
+    "y": 1953
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 189,
+    "inner:push": 570
+   },
+   "firstPushSec": 11.2,
+   "contactSec": 13.4,
+   "agentTravel": 1981,
+   "boxTravel": 947,
+   "boxDisplacement": 527,
+   "agentDisplacement": 310,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 773,
+    "y": 1652
+   },
+   "agentFinal": {
+    "x": 822,
+    "y": 1680
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 659,
+     "agentBox": 60,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 68,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500045,
+   "i": 45,
+   "success": true,
+   "time": 19.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 607
+   },
+   "boxStart": {
+    "x": 619,
+    "y": 2165
+   },
+   "agentStart": {
+    "x": 570,
+    "y": 2328
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.18,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 70,
+    "inner:align": 37,
+    "inner:push": 1023,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 17.6,
+   "agentTravel": 1210,
+   "boxTravel": 734,
+   "boxDisplacement": 568,
+   "agentDisplacement": 416,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 255,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500046,
+   "i": 46,
+   "success": true,
+   "time": 10.4,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 577
+   },
+   "boxStart": {
+    "x": 1161,
+    "y": 2023
+   },
+   "agentStart": {
+    "x": 991,
+    "y": 2029
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.3,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 77,
+    "inner:align": 2,
+    "inner:push": 543
+   },
+   "firstPushSec": 1.3,
+   "contactSec": 9.3,
+   "agentTravel": 1007,
+   "boxTravel": 702,
+   "boxDisplacement": 536,
+   "agentDisplacement": 376,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 771,
+    "y": 1655
+   },
+   "agentFinal": {
+    "x": 813,
+    "y": 1698
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 58,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500047,
+   "i": 47,
+   "success": true,
+   "time": 13.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 843
+   },
+   "boxStart": {
+    "x": 1552,
+    "y": 2232
+   },
+   "agentStart": {
+    "x": 1517,
+    "y": 2065
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.68,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 40,
+    "inner:align": 2,
+    "inner:push": 786
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 12.9,
+   "agentTravel": 1338,
+   "boxTravel": 1078,
+   "boxDisplacement": 823,
+   "agentDisplacement": 869,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 860,
+    "y": 2678
+   },
+   "agentFinal": {
+    "x": 856,
+    "y": 2630
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 279,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500048,
+   "i": 48,
+   "success": true,
+   "time": 16.5,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 938
+   },
+   "boxStart": {
+    "x": 1336,
+    "y": 2353
+   },
+   "agentStart": {
+    "x": 1168,
+    "y": 2374
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 2.1,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 125,
+    "inner:align": 2,
+    "inner:push": 865
+   },
+   "firstPushSec": 2.1,
+   "contactSec": 15.4,
+   "agentTravel": 1623,
+   "boxTravel": 1248,
+   "boxDisplacement": 898,
+   "agentDisplacement": 762,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 803,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 675,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500049,
+   "i": 49,
+   "success": true,
+   "time": 17.7,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 527
+   },
+   "boxStart": {
+    "x": 721,
+    "y": 2213
+   },
+   "agentStart": {
+    "x": 635,
+    "y": 2066
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.02,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 60,
+    "inner:align": 36,
+    "inner:push": 909,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 1,
+   "contactSec": 15.4,
+   "agentTravel": 1036,
+   "boxTravel": 583,
+   "boxDisplacement": 486,
+   "agentDisplacement": 606,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 253,
+     "agentBox": 50,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500050,
+   "i": 50,
+   "success": true,
+   "time": 23.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 591
+   },
+   "boxStart": {
+    "x": 1145,
+    "y": 2058
+   },
+   "agentStart": {
+    "x": 1057,
+    "y": 1913
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 481,
+    "inner:align": 479,
+    "inner:push": 453
+   },
+   "firstPushSec": 15.3,
+   "contactSec": 19.2,
+   "agentTravel": 2099,
+   "boxTravel": 1104,
+   "boxDisplacement": 551,
+   "agentDisplacement": 333,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 772,
+    "y": 1653
+   },
+   "agentFinal": {
+    "x": 820,
+    "y": 1678
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 694,
+     "agentBox": 63,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 333,
+     "agentBox": 63,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500051,
+   "i": 51,
+   "success": true,
+   "time": 22.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 900
+   },
+   "boxStart": {
+    "x": 550,
+    "y": 1876
+   },
+   "agentStart": {
+    "x": 407,
+    "y": 1968
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.8,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 47,
+    "inner:align": 37,
+    "inner:push": 1227,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 0.8,
+   "contactSec": 20.7,
+   "agentTravel": 1517,
+   "boxTravel": 1090,
+   "boxDisplacement": 860,
+   "agentDisplacement": 801,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 315,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 252,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500052,
+   "i": 52,
+   "success": true,
+   "time": 15.2,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 827
+   },
+   "boxStart": {
+    "x": 1455,
+    "y": 2042
+   },
+   "agentStart": {
+    "x": 1540,
+    "y": 1895
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.73,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 103,
+    "inner:align": 3,
+    "inner:push": 808
+   },
+   "firstPushSec": 1.8,
+   "contactSec": 13.8,
+   "agentTravel": 1442,
+   "boxTravel": 1054,
+   "boxDisplacement": 786,
+   "agentDisplacement": 761,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 356,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500053,
+   "i": 53,
+   "success": true,
+   "time": 21.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 783
+   },
+   "boxStart": {
+    "x": 1129,
+    "y": 1983
+   },
+   "agentStart": {
+    "x": 966,
+    "y": 2032
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 481,
+    "inner:align": 206,
+    "inner:push": 622
+   },
+   "firstPushSec": 10.8,
+   "contactSec": 15.3,
+   "agentTravel": 2157,
+   "boxTravel": 1093,
+   "boxDisplacement": 751,
+   "agentDisplacement": 629,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 900,
+    "y": 2699
+   },
+   "agentFinal": {
+    "x": 945,
+    "y": 2660
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 650,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 194,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500054,
+   "i": 54,
+   "success": true,
+   "time": 21,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 944
+   },
+   "boxStart": {
+    "x": 1647,
+    "y": 1882
+   },
+   "agentStart": {
+    "x": 1816,
+    "y": 1901
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.88,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 2,
+   "states": {
+    "position": 52,
+    "inner:align": 48,
+    "inner:push": 1133,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 0.9,
+   "contactSec": 19.4,
+   "agentTravel": 1583,
+   "boxTravel": 1179,
+   "boxDisplacement": 907,
+   "agentDisplacement": 1032,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 768,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 802,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 769,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "push"
+    },
+    {
+     "t": 20,
+     "boxDist": 128,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500055,
+   "i": 55,
+   "success": true,
+   "time": 14.2,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 867
+   },
+   "boxStart": {
+    "x": 1529,
+    "y": 2164
+   },
+   "agentStart": {
+    "x": 1507,
+    "y": 1996
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.67,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 39,
+    "inner:align": 2,
+    "inner:push": 809
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 13.2,
+   "agentTravel": 1351,
+   "boxTravel": 1104,
+   "boxDisplacement": 830,
+   "agentDisplacement": 882,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 881,
+    "y": 2682
+   },
+   "agentFinal": {
+    "x": 899,
+    "y": 2634
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 329,
+     "agentBox": 60,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500056,
+   "i": 56,
+   "success": true,
+   "time": 18.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 657
+   },
+   "boxStart": {
+    "x": 844,
+    "y": 2280
+   },
+   "agentStart": {
+    "x": 845,
+    "y": 2110
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 169,
+    "inner:push": 478
+   },
+   "firstPushSec": 10.8,
+   "contactSec": 14.1,
+   "agentTravel": 1876,
+   "boxTravel": 909,
+   "boxDisplacement": 616,
+   "agentDisplacement": 400,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 745,
+    "y": 1673
+   },
+   "agentFinal": {
+    "x": 754,
+    "y": 1721
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 730,
+     "agentBox": 61,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500057,
+   "i": 57,
+   "success": true,
+   "time": 13.3,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 905
+   },
+   "boxStart": {
+    "x": 1173,
+    "y": 1870
+   },
+   "agentStart": {
+    "x": 1204,
+    "y": 2037
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.2,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 71,
+    "inner:align": 7,
+    "inner:push": 719
+   },
+   "firstPushSec": 1.3,
+   "contactSec": 12.1,
+   "agentTravel": 1389,
+   "boxTravel": 1119,
+   "boxDisplacement": 873,
+   "agentDisplacement": 676,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 900,
+    "y": 2699
+   },
+   "agentFinal": {
+    "x": 946,
+    "y": 2661
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 344,
+     "agentBox": 49,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500058,
+   "i": 58,
+   "success": true,
+   "time": 10.6,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 692
+   },
+   "boxStart": {
+    "x": 547,
+    "y": 2298
+   },
+   "agentStart": {
+    "x": 563,
+    "y": 2128
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.38,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 82,
+    "inner:align": 2,
+    "inner:push": 549
+   },
+   "firstPushSec": 1.4,
+   "contactSec": 9.1,
+   "agentTravel": 1048,
+   "boxTravel": 775,
+   "boxDisplacement": 659,
+   "agentDisplacement": 437,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 703,
+    "y": 1657
+   },
+   "agentFinal": {
+    "x": 667,
+    "y": 1704
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 77,
+     "agentBox": 52,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500059,
+   "i": 59,
+   "success": true,
+   "time": 14.4,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 887
+   },
+   "boxStart": {
+    "x": 1572,
+    "y": 2185
+   },
+   "agentStart": {
+    "x": 1555,
+    "y": 2016
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.68,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 40,
+    "inner:align": 2,
+    "inner:push": 822
+   },
+   "firstPushSec": 0.7,
+   "contactSec": 13.5,
+   "agentTravel": 1404,
+   "boxTravel": 1141,
+   "boxDisplacement": 865,
+   "agentDisplacement": 930,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 861,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 857,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 329,
+     "agentBox": 57,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500060,
+   "i": 60,
+   "success": true,
+   "time": 9.8,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 555
+   },
+   "boxStart": {
+    "x": 527,
+    "y": 2146
+   },
+   "agentStart": {
+    "x": 639,
+    "y": 2273
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.95,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 0,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 116,
+    "inner:align": 3,
+    "inner:push": 468
+   },
+   "firstPushSec": 2,
+   "contactSec": 8.1,
+   "agentTravel": 982,
+   "boxTravel": 649,
+   "boxDisplacement": 518,
+   "agentDisplacement": 568,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "boxFinal": {
+    "x": 704,
+    "y": 1659
+   },
+   "agentFinal": {
+    "x": 670,
+    "y": 1706
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 0,
+   "timeline": []
+  },
+  {
+   "seed": 6500061,
+   "i": 61,
+   "success": true,
+   "time": 18.9,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 564
+   },
+   "boxStart": {
+    "x": 673,
+    "y": 2189
+   },
+   "agentStart": {
+    "x": 533,
+    "y": 2286
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 0.83,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 1,
+   "planFailures": 0,
+   "stuck": 2,
+   "repositions": 2,
+   "states": {
+    "position": 49,
+    "inner:align": 37,
+    "inner:push": 993,
+    "inner:backoff": 56
+   },
+   "firstPushSec": 0.8,
+   "contactSec": 16.8,
+   "agentTravel": 1084,
+   "boxTravel": 654,
+   "boxDisplacement": 524,
+   "agentDisplacement": 473,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "boxFinal": {
+    "x": 860,
+    "y": 2679
+   },
+   "agentFinal": {
+    "x": 855,
+    "y": 2631
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 255,
+     "agentBox": 77,
+     "mode": "push",
+     "inner": "push"
+    }
+   ]
+  },
+  {
+   "seed": 6500067,
+   "i": 67,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 670
+   },
+   "boxStart": {
+    "x": 1286,
+    "y": 2199
+   },
+   "agentStart": {
+    "x": 1117,
+    "y": 2221
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0.6,
+   "agentTravel": 698,
+   "boxTravel": 117,
+   "boxDisplacement": 112,
+   "agentDisplacement": 297,
+   "minDistance": 606,
+   "finalDistance": 610,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2194
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2117
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 610,
+     "agentBox": 228,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 610,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500078,
+   "i": 78,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 807
+   },
+   "boxStart": {
+    "x": 1149,
+    "y": 2325
+   },
+   "agentStart": {
+    "x": 1274,
+    "y": 2210
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 1.8,
+   "agentTravel": 1054,
+   "boxTravel": 76,
+   "boxDisplacement": 56,
+   "agentDisplacement": 135,
+   "minDistance": 778,
+   "finalDistance": 778,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2275
+   },
+   "agentFinal": {
+    "x": 1269,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 778,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 778,
+     "agentBox": 118,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500096,
+   "i": 96,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 465
+   },
+   "boxStart": {
+    "x": 1102,
+    "y": 1918
+   },
+   "agentStart": {
+    "x": 1115,
+    "y": 1749
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 6.05,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 363,
+    "inner:align": 6837
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 289,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 200,
+   "minDistance": 465,
+   "finalDistance": 465,
+   "boxFinal": {
+    "x": 1102,
+    "y": 1918
+   },
+   "agentFinal": {
+    "x": 1179,
+    "y": 1559
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 465,
+     "agentBox": 365,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 465,
+     "agentBox": 367,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500100,
+   "i": 100,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 809
+   },
+   "boxStart": {
+    "x": 1241,
+    "y": 2264
+   },
+   "agentStart": {
+    "x": 1382,
+    "y": 2169
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 563,
+   "boxTravel": 68,
+   "boxDisplacement": 68,
+   "agentDisplacement": 207,
+   "minDistance": 769,
+   "finalDistance": 769,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2264
+   },
+   "agentFinal": {
+    "x": 1274,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 769,
+     "agentBox": 129,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500118,
+   "i": 118,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 721
+   },
+   "boxStart": {
+    "x": 1363,
+    "y": 1987
+   },
+   "agentStart": {
+    "x": 1427,
+    "y": 1829
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 6.05,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 363,
+    "inner:align": 6837
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 60,
+   "boxTravel": 21,
+   "boxDisplacement": 21,
+   "agentDisplacement": 49,
+   "minDistance": 711,
+   "finalDistance": 711,
+   "boxFinal": {
+    "x": 1363,
+    "y": 1966
+   },
+   "agentFinal": {
+    "x": 1440,
+    "y": 1782
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 711,
+     "agentBox": 199,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500126,
+   "i": 126,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 770
+   },
+   "boxStart": {
+    "x": 1267,
+    "y": 2190
+   },
+   "agentStart": {
+    "x": 1267,
+    "y": 2020
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 1416,
+   "boxTravel": 93,
+   "boxDisplacement": 93,
+   "agentDisplacement": 326,
+   "minDistance": 709,
+   "finalDistance": 709,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2190
+   },
+   "agentFinal": {
+    "x": 1243,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 709,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500133,
+   "i": 133,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 1016
+   },
+   "boxStart": {
+    "x": 1414,
+    "y": 1866
+   },
+   "agentStart": {
+    "x": 1556,
+    "y": 1772
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 472,
+   "boxTravel": 18,
+   "boxDisplacement": 18,
+   "agentDisplacement": 128,
+   "minDistance": 1006,
+   "finalDistance": 1006,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1866
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1764
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 1006,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 1006,
+     "agentBox": 107,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500138,
+   "i": 138,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 713
+   },
+   "boxStart": {
+    "x": 1282,
+    "y": 2091
+   },
+   "agentStart": {
+    "x": 1407,
+    "y": 1976
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 598,
+   "boxTravel": 108,
+   "boxDisplacement": 108,
+   "agentDisplacement": 193,
+   "minDistance": 634,
+   "finalDistance": 634,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2091
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2168
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 634,
+     "agentBox": 233,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 634,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500145,
+   "i": 145,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 611
+   },
+   "boxStart": {
+    "x": 1267,
+    "y": 2260
+   },
+   "agentStart": {
+    "x": 1396,
+    "y": 2149
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 684,
+   "boxTravel": 93,
+   "boxDisplacement": 93,
+   "agentDisplacement": 93,
+   "minDistance": 545,
+   "finalDistance": 545,
+   "boxFinal": {
+    "x": 1267,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2242
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 545,
+     "agentBox": 169,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 545,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500151,
+   "i": 151,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 497
+   },
+   "boxStart": {
+    "x": 1139,
+    "y": 2306
+   },
+   "agentStart": {
+    "x": 1309,
+    "y": 2300
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 503,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 339,
+   "minDistance": 497,
+   "finalDistance": 497,
+   "boxFinal": {
+    "x": 1139,
+    "y": 2306
+   },
+   "agentFinal": {
+    "x": 1216,
+    "y": 1974
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 497,
+     "agentBox": 346,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 497,
+     "agentBox": 341,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500159,
+   "i": 159,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 990
+   },
+   "boxStart": {
+    "x": 1402,
+    "y": 1889
+   },
+   "agentStart": {
+    "x": 1292,
+    "y": 2019
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0.6,
+   "agentTravel": 572,
+   "boxTravel": 9,
+   "boxDisplacement": 7,
+   "agentDisplacement": 273,
+   "minDistance": 987,
+   "finalDistance": 990,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1886
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1782
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 6,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 990,
+     "agentBox": 108,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500168,
+   "i": 168,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 858
+   },
+   "boxStart": {
+    "x": 1274,
+    "y": 2300
+   },
+   "agentStart": {
+    "x": 1291,
+    "y": 2131
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 637,
+   "boxTravel": 53,
+   "boxDisplacement": 53,
+   "agentDisplacement": 147,
+   "minDistance": 858,
+   "finalDistance": 900,
+   "boxFinal": {
+    "x": 1274,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2235
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 900,
+     "agentBox": 169,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 900,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500187,
+   "i": 187,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 838
+   },
+   "boxStart": {
+    "x": 1348,
+    "y": 2036
+   },
+   "agentStart": {
+    "x": 1425,
+    "y": 1884
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 601,
+   "boxTravel": 55,
+   "boxDisplacement": 55,
+   "agentDisplacement": 143,
+   "minDistance": 838,
+   "finalDistance": 871,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2036
+   },
+   "agentFinal": {
+    "x": 1313,
+    "y": 1974
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 871,
+     "agentBox": 110,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500196,
+   "i": 196,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 588
+   },
+   "boxStart": {
+    "x": 1235,
+    "y": 1943
+   },
+   "agentStart": {
+    "x": 1285,
+    "y": 1780
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 6.05,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 363,
+    "inner:align": 6837
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 60,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 50,
+   "minDistance": 588,
+   "finalDistance": 588,
+   "boxFinal": {
+    "x": 1235,
+    "y": 1943
+   },
+   "agentFinal": {
+    "x": 1312,
+    "y": 1738
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 588,
+     "agentBox": 219,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500206,
+   "i": 206,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 494
+   },
+   "boxStart": {
+    "x": 1166,
+    "y": 1875
+   },
+   "agentStart": {
+    "x": 1311,
+    "y": 1786
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 6.05,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 363,
+    "inner:align": 6837
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 83,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 49,
+   "minDistance": 494,
+   "finalDistance": 494,
+   "boxFinal": {
+    "x": 1166,
+    "y": 1875
+   },
+   "agentFinal": {
+    "x": 1300,
+    "y": 1738
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 494,
+     "agentBox": 191,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500216,
+   "i": 216,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 781
+   },
+   "boxStart": {
+    "x": 1320,
+    "y": 2151
+   },
+   "agentStart": {
+    "x": 1151,
+    "y": 2134
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 337,
+   "boxTravel": 83,
+   "boxDisplacement": 83,
+   "agentDisplacement": 99,
+   "minDistance": 781,
+   "finalDistance": 845,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2151
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2228
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 845,
+     "agentBox": 234,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 845,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500225,
+   "i": 225,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 703
+   },
+   "boxStart": {
+    "x": 1296,
+    "y": 2166
+   },
+   "agentStart": {
+    "x": 1197,
+    "y": 2028
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 377,
+   "boxTravel": 107,
+   "boxDisplacement": 107,
+   "agentDisplacement": 63,
+   "minDistance": 703,
+   "finalDistance": 774,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2166
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2088
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 774,
+     "agentBox": 240,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 774,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500227,
+   "i": 227,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 1006
+   },
+   "boxStart": {
+    "x": 1420,
+    "y": 1881
+   },
+   "agentStart": {
+    "x": 1414,
+    "y": 2051
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 1226,
+   "boxTravel": 24,
+   "boxDisplacement": 24,
+   "agentDisplacement": 275,
+   "minDistance": 993,
+   "finalDistance": 993,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1881
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1814
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 993,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500238,
+   "i": 238,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 715
+   },
+   "boxStart": {
+    "x": 1410,
+    "y": 1871
+   },
+   "agentStart": {
+    "x": 1464,
+    "y": 1710
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 404,
+   "boxTravel": 14,
+   "boxDisplacement": 14,
+   "agentDisplacement": 80,
+   "minDistance": 702,
+   "finalDistance": 702,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1871
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1782
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 702,
+     "agentBox": 95,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500245,
+   "i": 245,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 577
+   },
+   "boxStart": {
+    "x": 1263,
+    "y": 2303
+   },
+   "agentStart": {
+    "x": 1386,
+    "y": 2186
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 925,
+   "boxTravel": 50,
+   "boxDisplacement": 50,
+   "agentDisplacement": 62,
+   "minDistance": 542,
+   "finalDistance": 542,
+   "boxFinal": {
+    "x": 1263,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2247
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 542,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500247,
+   "i": 247,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 1043
+   },
+   "boxStart": {
+    "x": 1458,
+    "y": 1862
+   },
+   "agentStart": {
+    "x": 1468,
+    "y": 2032
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 946,
+   "boxTravel": 62,
+   "boxDisplacement": 62,
+   "agentDisplacement": 279,
+   "minDistance": 1009,
+   "finalDistance": 1009,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1862
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1756
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 6,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 1009,
+     "agentBox": 138,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 1009,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500261,
+   "i": 261,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 683
+   },
+   "boxStart": {
+    "x": 1254,
+    "y": 2159
+   },
+   "agentStart": {
+    "x": 1399,
+    "y": 2071
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 215,
+   "boxTravel": 80,
+   "boxDisplacement": 80,
+   "agentDisplacement": 11,
+   "minDistance": 641,
+   "finalDistance": 641,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2159
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2082
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 641,
+     "agentBox": 238,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500273,
+   "i": 273,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 471
+   },
+   "boxStart": {
+    "x": 1129,
+    "y": 2330
+   },
+   "agentStart": {
+    "x": 1040,
+    "y": 2475
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0.5,
+   "agentTravel": 632,
+   "boxTravel": 31,
+   "boxDisplacement": 31,
+   "agentDisplacement": 211,
+   "minDistance": 471,
+   "finalDistance": 498,
+   "boxFinal": {
+    "x": 1129,
+    "y": 2299
+   },
+   "agentFinal": {
+    "x": 1206,
+    "y": 2345
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 498,
+     "agentBox": 88,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 498,
+     "agentBox": 90,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500306,
+   "i": 306,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 745
+   },
+   "boxStart": {
+    "x": 1429,
+    "y": 1904
+   },
+   "agentStart": {
+    "x": 1572,
+    "y": 1995
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 1380,
+   "boxTravel": 33,
+   "boxDisplacement": 33,
+   "agentDisplacement": 160,
+   "minDistance": 714,
+   "finalDistance": 714,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1904
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1836
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 714,
+     "agentBox": 169,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 714,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500317,
+   "i": 317,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 967
+   },
+   "boxStart": {
+    "x": 1379,
+    "y": 1902
+   },
+   "agentStart": {
+    "x": 1400,
+    "y": 2070
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.3,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 77,
+    "inner:align": 7123
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 157,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 151,
+   "minDistance": 967,
+   "finalDistance": 967,
+   "boxFinal": {
+    "x": 1379,
+    "y": 1902
+   },
+   "agentFinal": {
+    "x": 1457,
+    "y": 1930
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 967,
+     "agentBox": 82,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500328,
+   "i": 328,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 970
+   },
+   "boxStart": {
+    "x": 1420,
+    "y": 2319
+   },
+   "agentStart": {
+    "x": 1430,
+    "y": 2150
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 4.5,
+   "agentTravel": 867,
+   "boxTravel": 132,
+   "boxDisplacement": 108,
+   "agentDisplacement": 118,
+   "minDistance": 934,
+   "finalDistance": 934,
+   "boxFinal": {
+    "x": 1321,
+    "y": 2360
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2262
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 1,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 934,
+     "agentBox": 92,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 934,
+     "agentBox": 123,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500366,
+   "i": 366,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 590
+   },
+   "boxStart": {
+    "x": 1242,
+    "y": 1937
+   },
+   "agentStart": {
+    "x": 1154,
+    "y": 1791
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 7.57,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 454,
+    "inner:align": 6746
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 461,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 222,
+   "minDistance": 590,
+   "finalDistance": 590,
+   "boxFinal": {
+    "x": 1242,
+    "y": 1937
+   },
+   "agentFinal": {
+    "x": 1319,
+    "y": 1642
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 590,
+     "agentBox": 297,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 590,
+     "agentBox": 304,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500374,
+   "i": 374,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 756
+   },
+   "boxStart": {
+    "x": 1234,
+    "y": 2201
+   },
+   "agentStart": {
+    "x": 1393,
+    "y": 2139
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 1241,
+   "boxTravel": 61,
+   "boxDisplacement": 61,
+   "agentDisplacement": 244,
+   "minDistance": 718,
+   "finalDistance": 718,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2201
+   },
+   "agentFinal": {
+    "x": 1262,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 718,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500379,
+   "i": 379,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 654
+   },
+   "boxStart": {
+    "x": 1315,
+    "y": 2246
+   },
+   "agentStart": {
+    "x": 1418,
+    "y": 2381
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 682,
+   "boxTravel": 88,
+   "boxDisplacement": 88,
+   "agentDisplacement": 318,
+   "minDistance": 654,
+   "finalDistance": 718,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2246
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2169
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 718,
+     "agentBox": 224,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 718,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500401,
+   "i": 401,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 1011
+   },
+   "boxStart": {
+    "x": 1401,
+    "y": 1864
+   },
+   "agentStart": {
+    "x": 1324,
+    "y": 2015
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": true,
+   "timeToPosition": 3.78,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "stuck": 1,
+   "repositions": 1,
+   "states": {
+    "position": 226,
+    "inner:align": 6773,
+    "inner:push": 173,
+    "inner:backoff": 28
+   },
+   "firstPushSec": 3.8,
+   "contactSec": 0,
+   "agentTravel": 634,
+   "boxTravel": 5,
+   "boxDisplacement": 5,
+   "agentDisplacement": 278,
+   "minDistance": 1008,
+   "finalDistance": 1008,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1864
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1758
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 8,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 1008,
+     "agentBox": 111,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500430,
+   "i": 430,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 766
+   },
+   "boxStart": {
+    "x": 1262,
+    "y": 2189
+   },
+   "agentStart": {
+    "x": 1164,
+    "y": 2328
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 1346,
+   "boxTravel": 88,
+   "boxDisplacement": 88,
+   "agentDisplacement": 78,
+   "minDistance": 708,
+   "finalDistance": 708,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2189
+   },
+   "agentFinal": {
+    "x": 1240,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 5,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 708,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500431,
+   "i": 431,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 689
+   },
+   "boxStart": {
+    "x": 1265,
+    "y": 2159
+   },
+   "agentStart": {
+    "x": 1435,
+    "y": 2163
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 1,
+   "escapes": 1,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 305,
+   "boxTravel": 91,
+   "boxDisplacement": 91,
+   "agentDisplacement": 90,
+   "minDistance": 641,
+   "finalDistance": 641,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2159
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2082
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 3,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 641,
+     "agentBox": 234,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 641,
+     "agentBox": 235,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500456,
+   "i": 456,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 794
+   },
+   "boxStart": {
+    "x": 1239,
+    "y": 2246
+   },
+   "agentStart": {
+    "x": 1305,
+    "y": 2403
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 377,
+   "boxTravel": 66,
+   "boxDisplacement": 66,
+   "agentDisplacement": 62,
+   "minDistance": 754,
+   "finalDistance": 754,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2246
+   },
+   "agentFinal": {
+    "x": 1282,
+    "y": 2345
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": false,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 754,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 754,
+     "agentBox": 147,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500459,
+   "i": 459,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 882
+   },
+   "boxStart": {
+    "x": 1195,
+    "y": 1903
+   },
+   "agentStart": {
+    "x": 1247,
+    "y": 1741
+   },
+   "destTile": [
+    13,
+    42
+   ],
+   "positionReached": false,
+   "timeToPosition": 7.57,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 454,
+    "inner:align": 6746
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 64,
+   "boxTravel": 0,
+   "boxDisplacement": 0,
+   "agentDisplacement": 15,
+   "minDistance": 882,
+   "finalDistance": 882,
+   "boxFinal": {
+    "x": 1195,
+    "y": 1903
+   },
+   "agentFinal": {
+    "x": 1262,
+    "y": 1738
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 882,
+     "agentBox": 177,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500476,
+   "i": 476,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 897
+   },
+   "boxStart": {
+    "x": 1319,
+    "y": 2313
+   },
+   "agentStart": {
+    "x": 1479,
+    "y": 2257
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 8.02,
+   "stagnations": 2,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 481,
+    "inner:align": 6719
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 412,
+   "boxTravel": 40,
+   "boxDisplacement": 40,
+   "agentDisplacement": 84,
+   "minDistance": 897,
+   "finalDistance": 928,
+   "boxFinal": {
+    "x": 1319,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2253
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": true,
+   "collisions": 4,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 928,
+     "agentBox": 127,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 928,
+     "agentBox": 126,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500484,
+   "i": 484,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": false,
+    "boxInObs": false,
+    "agentBoxDist": 170,
+    "initDist": 708
+   },
+   "boxStart": {
+    "x": 618,
+    "y": 2330
+   },
+   "agentStart": {
+    "x": 776,
+    "y": 2392
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": true,
+   "timeToPosition": 1.17,
+   "stagnations": 0,
+   "escapes": 0,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 18,
+   "stuck": 0,
+   "repositions": 1,
+   "states": {
+    "position": 69,
+    "inner:align": 6700,
+    "inner:push": 431
+   },
+   "firstPushSec": 1.2,
+   "contactSec": 10.3,
+   "agentTravel": 1558,
+   "boxTravel": 848,
+   "boxDisplacement": 831,
+   "agentDisplacement": 866,
+   "minDistance": 117,
+   "finalDistance": 187,
+   "boxFinal": {
+    "x": 604,
+    "y": 1500
+   },
+   "agentFinal": {
+    "x": 492,
+    "y": 1575
+   },
+   "boxFinalInObs": false,
+   "agentFinalInObs": false,
+   "collisions": 12,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 138,
+     "agentBox": 48,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 187,
+     "agentBox": 135,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500488,
+   "i": 488,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 722
+   },
+   "boxStart": {
+    "x": 1301,
+    "y": 2081
+   },
+   "agentStart": {
+    "x": 1281,
+    "y": 2250
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 6.05,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 363,
+    "inner:align": 6837
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 331,
+   "boxTravel": 103,
+   "boxDisplacement": 103,
+   "agentDisplacement": 277,
+   "minDistance": 722,
+   "finalDistance": 804,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2081
+   },
+   "agentFinal": {
+    "x": 1305,
+    "y": 1974
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 804,
+     "agentBox": 146,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  },
+  {
+   "seed": 6500496,
+   "i": 496,
+   "success": false,
+   "time": 120,
+   "spawn": {
+    "agentInObs": true,
+    "boxInObs": true,
+    "agentBoxDist": 170,
+    "initDist": 750
+   },
+   "boxStart": {
+    "x": 1302,
+    "y": 2124
+   },
+   "agentStart": {
+    "x": 1296,
+    "y": 2294
+   },
+   "destTile": [
+    11,
+    25
+   ],
+   "positionReached": false,
+   "timeToPosition": 7.57,
+   "stagnations": 3,
+   "escapes": 2,
+   "playerPlanFailures": 0,
+   "replans": 18,
+   "planFailures": 0,
+   "stuck": 0,
+   "repositions": 0,
+   "states": {
+    "position": 454,
+    "inner:align": 6746
+   },
+   "firstPushSec": null,
+   "contactSec": 0,
+   "agentTravel": 749,
+   "boxTravel": 101,
+   "boxDisplacement": 101,
+   "agentDisplacement": 322,
+   "minDistance": 750,
+   "finalDistance": 829,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2124
+   },
+   "agentFinal": {
+    "x": 1324,
+    "y": 1974
+   },
+   "boxFinalInObs": true,
+   "agentFinalInObs": true,
+   "collisions": 2,
+   "timeline": [
+    {
+     "t": 10,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 20,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 30,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 40,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 50,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 60,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 70,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 80,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 90,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 100,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 110,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    },
+    {
+     "t": 120,
+     "boxDist": 829,
+     "agentBox": 170,
+     "mode": "push",
+     "inner": "align"
+    }
+   ]
+  }
+ ]
+}

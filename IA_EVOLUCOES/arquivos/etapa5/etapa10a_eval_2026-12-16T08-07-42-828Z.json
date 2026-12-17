@@ -1,0 +1,3876 @@
+{
+ "runAt": "2026-12-16T08:07:42.828Z",
+ "etapa": "10A-posicionamento-inicial-nivel4-dev",
+ "seeds": "5400000..5400099 fixadas antes da execucao",
+ "hashes": {
+  "etapa10a": "6ea99130a7ad430f3c504517a9b353651ac5ee0973b6d904e89bb3e46c0fdbc3",
+  "etapa7planPlayer": "a4b72b7aae806160d02847015607054a6834da527bdac2246e5ceff894a7acee",
+  "planejadorEtapa6": "9a543f837ae604a6dffc8dd7ad916ed743a614a870144b1fb9e85e7234797b0e",
+  "agenteV2": "55e04a037a6e68b46f78c3301cdb083d824fca576c830a482ba8d1b97d5051e2"
+ },
+ "etapa10a": {
+  "n": 100,
+  "successes": 89,
+  "successRate": 0.89,
+  "ic95": [
+   0.8137,
+   0.9375
+  ],
+  "tempoMedia": 31.98,
+  "tempoMediana": 20,
+  "p90": 120,
+  "failSeeds": [
+   5400009,
+   5400015,
+   5400033,
+   5400034,
+   5400035,
+   5400047,
+   5400075,
+   5400076,
+   5400077,
+   5400085,
+   5400092
+  ]
+ },
+ "etapa6": {
+  "n": 100,
+  "successes": 84,
+  "successRate": 0.84,
+  "ic95": [
+   0.7558,
+   0.899
+  ],
+  "tempoMedia": 34.17,
+  "tempoMediana": 17.5,
+  "p90": 120,
+  "failSeeds": [
+   5400003,
+   5400009,
+   5400013,
+   5400015,
+   5400020,
+   5400027,
+   5400029,
+   5400035,
+   5400038,
+   5400042,
+   5400047,
+   5400058,
+   5400075,
+   5400077,
+   5400085,
+   5400092
+  ]
+ },
+ "transicoes": {
+  "recuperacao": 8,
+  "regressao": 3,
+  "preservacao": 81,
+  "persistente": 8
+ },
+ "episodiosEtapa10a": [
+  {
+   "seed": 5400000,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 39.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 868,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400001,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 35.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 947,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400002,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 32.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 543,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400003,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 885,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.97,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400004,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 7.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 522,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400005,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 39.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 520,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400006,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 489,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.85,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400007,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 11.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 522,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 3.22,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400008,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 532,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.72,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400009,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 170,
+   "boxDisplacement": 0,
+   "minDistance": 1092,
+   "finalDistance": 1092,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400010,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 706,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.07,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400011,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 19.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 530,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 1.23,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400012,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 664,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.75,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400013,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 31,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 814,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400014,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 919,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400015,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 157,
+   "boxDisplacement": 37,
+   "minDistance": 975,
+   "finalDistance": 975,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400016,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 28.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 608,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400017,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 18.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 1101,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.22,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400018,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 9.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 547,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.63,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400019,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 28.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 661,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400020,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 49,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 868,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400021,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 10.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 791,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.88,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400022,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 54,
+   "boxDisplacement": 601,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.25,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400023,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 436,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.15,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400024,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 681,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.48,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400025,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 22.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 834,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.73,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400026,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 47.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 696,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400027,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 9.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 529,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.05,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400028,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 512,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.53,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400029,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 32.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 850,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400030,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 28.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 594,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400031,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 19.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 625,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.83,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400032,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 27.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 526,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400033,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 235,
+   "boxDisplacement": 80,
+   "minDistance": 690,
+   "finalDistance": 746,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400034,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 235,
+   "boxDisplacement": 112,
+   "minDistance": 777,
+   "finalDistance": 860,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400035,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 169,
+   "boxDisplacement": 72,
+   "minDistance": 779,
+   "finalDistance": 824,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400036,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 45,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 893,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400037,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 17.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 461,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400038,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 597,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.97,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400039,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 496,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.02,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400040,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 624,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400041,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 911,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.78,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400042,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 500,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.85,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400043,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 873,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.07,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400044,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 35.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 665,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400045,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 807,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.1,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400046,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 26.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 907,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.75,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400047,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 170,
+   "boxDisplacement": 99,
+   "minDistance": 747,
+   "finalDistance": 809,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400048,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 418,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.52,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400049,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 20,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 624,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.88,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400050,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 21.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 899,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.77,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400051,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 35.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 708,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400052,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 590,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400053,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 33.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 759,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400054,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 7.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 580,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.87,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400055,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 18.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 711,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.83,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400056,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 39.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 914,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400057,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 14.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 799,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.58,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400058,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 490,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.7,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400059,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 18.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 495,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.08,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400060,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 440,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.77,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400061,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 40.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 451,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400062,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 684,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.87,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400063,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 33.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 807,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400064,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 41.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 983,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400065,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 33.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 836,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400066,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 432,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.78,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400067,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 9.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 702,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.67,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400068,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 479,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.3,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400069,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 11.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 666,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.05,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400070,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 27.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 970,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 1.37,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400071,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 17.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 520,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.1,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400072,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 21,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 863,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 1.03,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400073,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 36.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 49,
+   "boxDisplacement": 729,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400074,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 53.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 773,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400075,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 163,
+   "boxDisplacement": 35,
+   "minDistance": 989,
+   "finalDistance": 993,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400076,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 90,
+   "boxDisplacement": 26,
+   "minDistance": 537,
+   "finalDistance": 555,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400077,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 266,
+   "boxDisplacement": 0,
+   "minDistance": 917,
+   "finalDistance": 917,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400078,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 44.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 795,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400079,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 14.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 788,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.82,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400080,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 735,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.27,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400081,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 10.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 751,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400082,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 42.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 776,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400083,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 26.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 687,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.98,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400084,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 14.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 703,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 4.07,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400085,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 238,
+   "boxDisplacement": 0,
+   "minDistance": 781,
+   "finalDistance": 781,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400086,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 9.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 589,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 2.17,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400087,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 7.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 50,
+   "boxDisplacement": 553,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.92,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400088,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 26.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 504,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400089,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 38.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 560,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400090,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 8.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 576,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.35,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400091,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 32.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 736,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400092,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 150,
+   "boxDisplacement": 58,
+   "minDistance": 751,
+   "finalDistance": 751,
+   "replans": 16,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": "nao-alcancou-posicao"
+  },
+  {
+   "seed": 5400093,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 813,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 1.07,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400094,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 27.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 912,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 1.4,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400095,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 17.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 676,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.68,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400096,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 963,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": 0.68,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400097,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 26.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 571,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 20,
+   "positionReached": false,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400098,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 773,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.8,
+   "positionReached": true,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400099,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 7.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 511,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": 0.72,
+   "positionReached": true,
+   "motivoFalha": null
+  }
+ ],
+ "episodiosEtapa6": [
+  {
+   "seed": 5400000,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 16.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 870,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400001,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 18.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 932,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400002,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 542,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400003,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 170,
+   "boxDisplacement": 0,
+   "minDistance": 913,
+   "finalDistance": 913,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400004,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 536,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400005,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 10.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 519,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400006,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 525,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400007,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 520,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400008,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 557,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400009,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 170,
+   "boxDisplacement": 0,
+   "minDistance": 1092,
+   "finalDistance": 1092,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400010,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 17.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 739,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400011,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 566,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400012,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 664,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400013,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 191,
+   "boxDisplacement": 0,
+   "minDistance": 848,
+   "finalDistance": 848,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400014,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 920,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400015,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 157,
+   "boxDisplacement": 37,
+   "minDistance": 975,
+   "finalDistance": 975,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400016,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 603,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400017,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 28.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 1086,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400018,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 17,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 547,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400019,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 669,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400020,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 130,
+   "boxDisplacement": 24,
+   "minDistance": 907,
+   "finalDistance": 925,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400021,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 26.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 782,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400022,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 589,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400023,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 441,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400024,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 15.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 52,
+   "boxDisplacement": 675,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400025,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 25.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 869,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400026,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 18.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 740,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400027,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 170,
+   "boxDisplacement": 0,
+   "minDistance": 562,
+   "finalDistance": 562,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400028,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 497,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400029,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 185,
+   "boxDisplacement": 0,
+   "minDistance": 888,
+   "finalDistance": 888,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400030,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 594,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400031,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 658,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400032,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 14.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 550,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400033,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 14.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 662,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400034,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 23.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 736,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400035,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 169,
+   "boxDisplacement": 72,
+   "minDistance": 779,
+   "finalDistance": 824,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400036,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 27,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 894,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400037,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 483,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400038,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 135,
+   "boxDisplacement": 761,
+   "minDistance": 128,
+   "finalDistance": 187,
+   "replans": 17,
+   "planFailures": 17,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400039,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 27.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 492,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400040,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 625,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400041,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 40.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 910,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 2,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400042,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 105,
+   "boxDisplacement": 61,
+   "minDistance": 542,
+   "finalDistance": 602,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400043,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 28.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 858,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400044,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 14.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 665,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400045,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 789,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400046,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 24.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 908,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400047,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 235,
+   "boxDisplacement": 99,
+   "minDistance": 747,
+   "finalDistance": 809,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400048,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 428,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400049,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 624,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400050,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 25.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 905,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400051,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 14.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 708,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400052,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 584,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400053,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 759,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400054,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 11.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 589,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400055,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 23.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 711,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400056,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 27.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 914,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400057,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 813,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400058,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 92,
+   "boxDisplacement": 60,
+   "minDistance": 532,
+   "finalDistance": 591,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400059,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 18.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 495,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400060,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 9.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 429,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400061,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 19.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 450,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400062,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 684,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400063,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 29.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 806,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400064,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 984,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400065,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 814,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400066,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 466,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400067,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 21.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 701,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400068,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 476,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400069,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 27,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 656,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400070,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 25,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 970,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400071,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 11.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 60,
+   "boxDisplacement": 545,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400072,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.9,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 863,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400073,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 743,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400074,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 19.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 819,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400075,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 165,
+   "boxDisplacement": 31,
+   "minDistance": 989,
+   "finalDistance": 997,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400076,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 57,
+   "boxDisplacement": 497,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400077,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 266,
+   "boxDisplacement": 0,
+   "minDistance": 917,
+   "finalDistance": 917,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400078,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 25.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 796,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400079,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 28.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 771,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400080,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 12,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 734,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400081,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 29.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 742,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 2,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400082,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 22.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 776,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400083,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 48,
+   "boxDisplacement": 709,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400084,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 19.1,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 741,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400085,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 238,
+   "boxDisplacement": 0,
+   "minDistance": 781,
+   "finalDistance": 781,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400086,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 10.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 58,
+   "boxDisplacement": 593,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400087,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 572,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400088,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 9.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 517,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400089,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 16.5,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 593,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400090,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 13.3,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 584,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400091,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 28.8,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 720,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400092,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": false,
+   "time": 120,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 150,
+   "boxDisplacement": 58,
+   "minDistance": 751,
+   "finalDistance": 751,
+   "replans": 19,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": "execucao/timeout"
+  },
+  {
+   "seed": 5400093,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 15.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 785,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400094,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 24.7,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 913,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400095,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 51,
+   "boxDisplacement": 679,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400096,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 20.6,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 59,
+   "boxDisplacement": 964,
+   "minDistance": 42,
+   "finalDistance": 42,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400097,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 10.2,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 49,
+   "boxDisplacement": 554,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400098,
+   "destTile": [
+    11,
+    25
+   ],
+   "success": true,
+   "time": 26.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 55,
+   "boxDisplacement": 805,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 1,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  },
+  {
+   "seed": 5400099,
+   "destTile": [
+    13,
+    42
+   ],
+   "success": true,
+   "time": 12.4,
+   "initAgentBoxDist": 170,
+   "finalAgentBoxDist": 56,
+   "boxDisplacement": 505,
+   "minDistance": 41,
+   "finalDistance": 41,
+   "replans": 0,
+   "planFailures": 0,
+   "timeToPosition": null,
+   "positionReached": null,
+   "motivoFalha": null
+  }
+ ]
+}
