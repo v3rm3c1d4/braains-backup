@@ -1,0 +1,4340 @@
+{
+ "runAt": "2026-12-16T08:26:44.648Z",
+ "etapa": "12-dev-pareado",
+ "base": 6500000,
+ "n": 100,
+ "variants": [
+  "base11",
+  "e12"
+ ],
+ "workers": 2,
+ "wallSec": 17.76,
+ "throughputEpsSec": 11.26,
+ "equivFastEnvB": true,
+ "resumo": {
+  "base11": {
+   "successes": 97,
+   "n": 100,
+   "rate": 0.97,
+   "tempoMedia": 21.93,
+   "intervencoesTotal": 0,
+   "epsComIntervencao": 0
+  },
+  "e12": {
+   "successes": 100,
+   "n": 100,
+   "rate": 1,
+   "tempoMedia": 20.01,
+   "intervencoesTotal": 52,
+   "epsComIntervencao": 31,
+   "transicoesVsBase11": {
+    "recuperacao": 3,
+    "regressao": 0,
+    "preservacao": 97,
+    "persistente": 0
+   }
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "base11": {
+    "seed": 6500000,
+    "success": true,
+    "time": 24.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.676367501694,
+     1652.1094509997067
+    ],
+    "agentFinal": [
+     820.2608348830802,
+     1685.098007601304
+    ],
+    "steps": 1463
+   },
+   "e12": {
+    "seed": 6500000,
+    "success": true,
+    "time": 24.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.7805286180967,
+     1653.3222457160837
+    ],
+    "agentFinal": [
+     816.4092239752074,
+     1692.4346932736835
+    ],
+    "steps": 1491
+   }
+  },
+  {
+   "i": 1,
+   "base11": {
+    "seed": 6500001,
+    "success": true,
+    "time": 10.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.7434928773631,
+     2700.2016361464975
+    ],
+    "agentFinal": [
+     949.2380124169413,
+     2669.6370035242962
+    ],
+    "steps": 614
+   },
+   "e12": {
+    "seed": 6500001,
+    "success": true,
+    "time": 10.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.7434928773631,
+     2700.2016361464975
+    ],
+    "agentFinal": [
+     949.2380124169413,
+     2669.6370035242962
+    ],
+    "steps": 614
+   }
+  },
+  {
+   "i": 2,
+   "base11": {
+    "seed": 6500002,
+    "success": true,
+    "time": 16.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.6670638448603,
+     1651.8642706972537
+    ],
+    "agentFinal": [
+     820.7820435228302,
+     1683.4774827309632
+    ],
+    "steps": 977
+   },
+   "e12": {
+    "seed": 6500002,
+    "success": true,
+    "time": 16.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.6670638448603,
+     1651.8642706972537
+    ],
+    "agentFinal": [
+     820.7820435228302,
+     1683.4774827309632
+    ],
+    "steps": 977
+   }
+  },
+  {
+   "i": 3,
+   "base11": {
+    "seed": 6500003,
+    "success": true,
+    "time": 29.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.1697165603255,
+     2678.691481748311
+    ],
+    "agentFinal": [
+     855.8387293008352,
+     2630.691481748311
+    ],
+    "steps": 1774
+   },
+   "e12": {
+    "seed": 6500003,
+    "success": true,
+    "time": 30.5,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 2,
+    "supNavs": 2,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.1696921681279,
+     2678.689940782949
+    ],
+    "agentFinal": [
+     855.8388319514119,
+     2630.689940782949
+    ],
+    "steps": 1832
+   }
+  },
+  {
+   "i": 4,
+   "base11": {
+    "seed": 6500004,
+    "success": true,
+    "time": 14.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.6951798712682,
+     1651.4591476550443
+    ],
+    "agentFinal": [
+     822.4016796949235,
+     1676.2874135487143
+    ],
+    "steps": 860
+   },
+   "e12": {
+    "seed": 6500004,
+    "success": true,
+    "time": 14.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.6951798712682,
+     1651.4591476550443
+    ],
+    "agentFinal": [
+     822.4016796949235,
+     1676.2874135487143
+    ],
+    "steps": 860
+   }
+  },
+  {
+   "i": 5,
+   "base11": {
+    "seed": 6500005,
+    "success": true,
+    "time": 14.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     886.1414749784491,
+     2684.7336276304322
+    ],
+    "agentFinal": [
+     910.0472823114684,
+     2636.7336276304322
+    ],
+    "steps": 888
+   },
+   "e12": {
+    "seed": 6500005,
+    "success": true,
+    "time": 14.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     886.1414749784491,
+     2684.7336276304322
+    ],
+    "agentFinal": [
+     910.0472823114684,
+     2636.7336276304322
+    ],
+    "steps": 888
+   }
+  },
+  {
+   "i": 6,
+   "base11": {
+    "seed": 6500006,
+    "success": true,
+    "time": 19.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.8317167149277,
+     1651.872595336705
+    ],
+    "agentFinal": [
+     821.3521819420424,
+     1682.3598424262757
+    ],
+    "steps": 1194
+   },
+   "e12": {
+    "seed": 6500006,
+    "success": true,
+    "time": 19.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.8317167149277,
+     1651.872595336705
+    ],
+    "agentFinal": [
+     821.3521819420424,
+     1682.3598424262757
+    ],
+    "steps": 1194
+   }
+  },
+  {
+   "i": 7,
+   "base11": {
+    "seed": 6500007,
+    "success": true,
+    "time": 37.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.659016735636,
+     2694.048514449965
+    ],
+    "agentFinal": [
+     932.8151432723541,
+     2647.7871453907446
+    ],
+    "steps": 2234
+   },
+   "e12": {
+    "seed": 6500007,
+    "success": true,
+    "time": 37.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.659016735636,
+     2694.048514449965
+    ],
+    "agentFinal": [
+     932.8151432723541,
+     2647.7871453907446
+    ],
+    "steps": 2234
+   }
+  },
+  {
+   "i": 8,
+   "base11": {
+    "seed": 6500008,
+    "success": true,
+    "time": 6.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     768.9468044678521,
+     1657.3598722927889
+    ],
+    "agentFinal": [
+     805.8350740882627,
+     1703.2763078522098
+    ],
+    "steps": 413
+   },
+   "e12": {
+    "seed": 6500008,
+    "success": true,
+    "time": 6.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     768.9468044678521,
+     1657.3598722927889
+    ],
+    "agentFinal": [
+     805.8350740882627,
+     1703.2763078522098
+    ],
+    "steps": 413
+   }
+  },
+  {
+   "i": 9,
+   "base11": {
+    "seed": 6500009,
+    "success": true,
+    "time": 20.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.7832436088884
+    ],
+    "agentFinal": [
+     855.4818419743468,
+     2630.7832436088884
+    ],
+    "steps": 1240
+   },
+   "e12": {
+    "seed": 6500009,
+    "success": true,
+    "time": 21.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     898.0978620653667,
+     2695.7066413658963
+    ],
+    "agentFinal": [
+     946.0840596144784,
+     2666.963736575307
+    ],
+    "steps": 1296
+   }
+  },
+  {
+   "i": 10,
+   "base11": {
+    "seed": 6500010,
+    "success": true,
+    "time": 26.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     760.7039273501994,
+     1665.4316577061106
+    ],
+    "agentFinal": [
+     796.184796705398,
+     1711.979881170649
+    ],
+    "steps": 1616
+   },
+   "e12": {
+    "seed": 6500010,
+    "success": true,
+    "time": 25.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.4763941197021,
+     1651.5378388932086
+    ],
+    "agentFinal": [
+     821.7505063135745,
+     1675.8291630887225
+    ],
+    "steps": 1541
+   }
+  },
+  {
+   "i": 11,
+   "base11": {
+    "seed": 6500011,
+    "success": true,
+    "time": 32.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.8827281430827,
+     2700.2826792300493
+    ],
+    "agentFinal": [
+     950.3862295017383,
+     2673.1393431656725
+    ],
+    "steps": 1933
+   },
+   "e12": {
+    "seed": 6500011,
+    "success": true,
+    "time": 27.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     890.8622600031255,
+     2688.4046840908118
+    ],
+    "agentFinal": [
+     919.7421871895119,
+     2640.424050263361
+    ],
+    "steps": 1636
+   }
+  },
+  {
+   "i": 12,
+   "base11": {
+    "seed": 6500012,
+    "success": true,
+    "time": 20,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.9545795864022,
+     1651.8891406846722
+    ],
+    "agentFinal": [
+     821.8536449623923,
+     1681.2493910633716
+    ],
+    "steps": 1200
+   },
+   "e12": {
+    "seed": 6500012,
+    "success": true,
+    "time": 20,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.9545795864022,
+     1651.8891406846722
+    ],
+    "agentFinal": [
+     821.8536449623923,
+     1681.2493910633716
+    ],
+    "steps": 1200
+   }
+  },
+  {
+   "i": 13,
+   "base11": {
+    "seed": 6500013,
+    "success": true,
+    "time": 18.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.9396328024342,
+     2700.1969364000092
+    ],
+    "agentFinal": [
+     949.7427858405711,
+     2670.537834707677
+    ],
+    "steps": 1118
+   },
+   "e12": {
+    "seed": 6500013,
+    "success": true,
+    "time": 18.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.9396328024342,
+     2700.1969364000092
+    ],
+    "agentFinal": [
+     949.7427858405711,
+     2670.537834707677
+    ],
+    "steps": 1118
+   }
+  },
+  {
+   "i": 14,
+   "base11": {
+    "seed": 6500014,
+    "success": true,
+    "time": 8.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     768.3528730248873,
+     1657.8413288495474
+    ],
+    "agentFinal": [
+     804.3522956489986,
+     1704.1718836060422
+    ],
+    "steps": 493
+   },
+   "e12": {
+    "seed": 6500014,
+    "success": true,
+    "time": 8.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     768.3528730248873,
+     1657.8413288495474
+    ],
+    "agentFinal": [
+     804.3522956489986,
+     1704.1718836060422
+    ],
+    "steps": 493
+   }
+  },
+  {
+   "i": 15,
+   "base11": {
+    "seed": 6500015,
+    "success": true,
+    "time": 19.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.412757301096
+    ],
+    "agentFinal": [
+     855.5101728902621,
+     2630.412757301096
+    ],
+    "steps": 1185
+   },
+   "e12": {
+    "seed": 6500015,
+    "success": true,
+    "time": 19.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.412757301096
+    ],
+    "agentFinal": [
+     855.5101728902621,
+     2630.412757301096
+    ],
+    "steps": 1185
+   }
+  },
+  {
+   "i": 16,
+   "base11": {
+    "seed": 6500016,
+    "success": true,
+    "time": 27.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.6934581911617,
+     1659.4874265341334
+    ],
+    "agentFinal": [
+     801.9786877428533,
+     1706.4741558333715
+    ],
+    "steps": 1644
+   },
+   "e12": {
+    "seed": 6500016,
+    "success": true,
+    "time": 27.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.6934581911617,
+     1659.4874265341334
+    ],
+    "agentFinal": [
+     801.9786877428533,
+     1706.4741558333715
+    ],
+    "steps": 1644
+   }
+  },
+  {
+   "i": 17,
+   "base11": {
+    "seed": 6500017,
+    "success": true,
+    "time": 25.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.2448905447822,
+     2699.1163161333075
+    ],
+    "agentFinal": [
+     946.0663806102954,
+     2662.0391749619466
+    ],
+    "steps": 1533
+   },
+   "e12": {
+    "seed": 6500017,
+    "success": true,
+    "time": 34.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 4,
+    "supNavs": 4,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.6337525099301,
+     2693.6996135780128
+    ],
+    "agentFinal": [
+     932.4914539612535,
+     2647.3078619512135
+    ],
+    "steps": 2071
+   }
+  },
+  {
+   "i": 18,
+   "base11": {
+    "seed": 6500018,
+    "success": true,
+    "time": 8.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     768.8246515118635,
+     1657.3670417233327
+    ],
+    "agentFinal": [
+     805.5401110801257,
+     1703.3681740353288
+    ],
+    "steps": 525
+   },
+   "e12": {
+    "seed": 6500018,
+    "success": true,
+    "time": 8.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     768.8246515118635,
+     1657.3670417233327
+    ],
+    "agentFinal": [
+     805.5401110801257,
+     1703.3681740353288
+    ],
+    "steps": 525
+   }
+  },
+  {
+   "i": 19,
+   "base11": {
+    "seed": 6500019,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.2583210660681,
+     2679.3766925061145
+    ],
+    "agentFinal": [
+     855.9614660581575,
+     2631.3766925061145
+    ],
+    "steps": 852
+   },
+   "e12": {
+    "seed": 6500019,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.2583210660681,
+     2679.3766925061145
+    ],
+    "agentFinal": [
+     855.9614660581575,
+     2631.3766925061145
+    ],
+    "steps": 852
+   }
+  },
+  {
+   "i": 20,
+   "base11": {
+    "seed": 6500020,
+    "success": true,
+    "time": 14.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.7467041068762,
+     1659.1179446296214
+    ],
+    "agentFinal": [
+     802.3399073195782,
+     1705.9999379406047
+    ],
+    "steps": 894
+   },
+   "e12": {
+    "seed": 6500020,
+    "success": true,
+    "time": 14.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.7467041068762,
+     1659.1179446296214
+    ],
+    "agentFinal": [
+     802.3399073195782,
+     1705.9999379406047
+    ],
+    "steps": 894
+   }
+  },
+  {
+   "i": 21,
+   "base11": {
+    "seed": 6500021,
+    "success": true,
+    "time": 24.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.9476244075184,
+     2700.203125549903
+    ],
+    "agentFinal": [
+     950.218628962387,
+     2672.098144642787
+    ],
+    "steps": 1495
+   },
+   "e12": {
+    "seed": 6500021,
+    "success": true,
+    "time": 24.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.6054056227215,
+     2700.007576193866
+    ],
+    "agentFinal": [
+     948.7931218514276,
+     2668.593436472505
+    ],
+    "steps": 1493
+   }
+  },
+  {
+   "i": 22,
+   "base11": {
+    "seed": 6500022,
+    "success": true,
+    "time": 22.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     702.0572922643156,
+     1656.126657164234
+    ],
+    "agentFinal": [
+     654.5238883109939,
+     1688.4215529716264
+    ],
+    "steps": 1360
+   },
+   "e12": {
+    "seed": 6500022,
+    "success": true,
+    "time": 22.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     702.0572922643156,
+     1656.126657164234
+    ],
+    "agentFinal": [
+     654.5238883109939,
+     1688.4215529716264
+    ],
+    "steps": 1360
+   }
+  },
+  {
+   "i": 23,
+   "base11": {
+    "seed": 6500023,
+    "success": true,
+    "time": 25.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.7587090714671,
+     2700.2010495744157
+    ],
+    "agentFinal": [
+     949.2844660110208,
+     2669.729311705065
+    ],
+    "steps": 1554
+   },
+   "e12": {
+    "seed": 6500023,
+    "success": true,
+    "time": 25.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.9071819318582,
+     2700.223025186927
+    ],
+    "agentFinal": [
+     949.6942547378356,
+     2670.515704127858
+    ],
+    "steps": 1551
+   }
+  },
+  {
+   "i": 24,
+   "base11": {
+    "seed": 6500024,
+    "success": true,
+    "time": 14.1,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     702.4071632646653,
+     1655.8615937329384
+    ],
+    "agentFinal": [
+     654.9743139723352,
+     1688.5906917845318
+    ],
+    "steps": 848
+   },
+   "e12": {
+    "seed": 6500024,
+    "success": true,
+    "time": 14.1,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     702.4071632646653,
+     1655.8615937329384
+    ],
+    "agentFinal": [
+     654.9743139723352,
+     1688.5906917845318
+    ],
+    "steps": 848
+   }
+  },
+  {
+   "i": 25,
+   "base11": {
+    "seed": 6500025,
+    "success": true,
+    "time": 13.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.4440341116185,
+     2678.836764739665
+    ],
+    "agentFinal": [
+     856.4335480801274,
+     2630.836764739665
+    ],
+    "steps": 827
+   },
+   "e12": {
+    "seed": 6500025,
+    "success": true,
+    "time": 13.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.4440341116185,
+     2678.836764739665
+    ],
+    "agentFinal": [
+     856.4335480801274,
+     2630.836764739665
+    ],
+    "steps": 827
+   }
+  },
+  {
+   "i": 26,
+   "base11": {
+    "seed": 6500026,
+    "success": true,
+    "time": 30.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.5713180404837,
+     1658.8249627458006
+    ],
+    "agentFinal": [
+     802.2252320854982,
+     1705.6856474598178
+    ],
+    "steps": 1819
+   },
+   "e12": {
+    "seed": 6500026,
+    "success": true,
+    "time": 36.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 2,
+    "supNavs": 2,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     768.043253179815,
+     1658.447117916513
+    ],
+    "agentFinal": [
+     803.3148085675646,
+     1705.078394905568
+    ],
+    "steps": 2167
+   }
+  },
+  {
+   "i": 27,
+   "base11": {
+    "seed": 6500027,
+    "success": true,
+    "time": 13.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.509793667766,
+     2678.6781994359817
+    ],
+    "agentFinal": [
+     856.5998708885257,
+     2630.6781994359817
+    ],
+    "steps": 822
+   },
+   "e12": {
+    "seed": 6500027,
+    "success": true,
+    "time": 13.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.509793667766,
+     2678.6781994359817
+    ],
+    "agentFinal": [
+     856.5998708885257,
+     2630.6781994359817
+    ],
+    "steps": 822
+   }
+  },
+  {
+   "i": 28,
+   "base11": {
+    "seed": 6500028,
+    "success": true,
+    "time": 10.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.6299628934082,
+     1652.1187431801538
+    ],
+    "agentFinal": [
+     820.1309108017971,
+     1685.3166057745584
+    ],
+    "steps": 646
+   },
+   "e12": {
+    "seed": 6500028,
+    "success": true,
+    "time": 10.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.6299628934082,
+     1652.1187431801538
+    ],
+    "agentFinal": [
+     820.1309108017971,
+     1685.3166057745584
+    ],
+    "steps": 646
+   }
+  },
+  {
+   "i": 29,
+   "base11": {
+    "seed": 6500029,
+    "success": true,
+    "time": 20.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2679.2137228164693
+    ],
+    "agentFinal": [
+     855.4255905302232,
+     2631.2137228164693
+    ],
+    "steps": 1248
+   },
+   "e12": {
+    "seed": 6500029,
+    "success": true,
+    "time": 17.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     897.0178585656606,
+     2694.8980155030576
+    ],
+    "agentFinal": [
+     944.652625089934,
+     2663.093289029673
+    ],
+    "steps": 1065
+   }
+  },
+  {
+   "i": 30,
+   "base11": {
+    "seed": 6500030,
+    "success": true,
+    "time": 7.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     771.163797978877,
+     1654.526737510164
+    ],
+    "agentFinal": [
+     813.0969569002026,
+     1696.874806455952
+    ],
+    "steps": 469
+   },
+   "e12": {
+    "seed": 6500030,
+    "success": true,
+    "time": 7.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.163797978877,
+     1654.526737510164
+    ],
+    "agentFinal": [
+     813.0969569002026,
+     1696.874806455952
+    ],
+    "steps": 469
+   }
+  },
+  {
+   "i": 31,
+   "base11": {
+    "seed": 6500031,
+    "success": true,
+    "time": 26.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.7668473758657,
+     2700.4001450374035
+    ],
+    "agentFinal": [
+     950.4533488065881,
+     2674.3462019805606
+    ],
+    "steps": 1570
+   },
+   "e12": {
+    "seed": 6500031,
+    "success": true,
+    "time": 37.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 3,
+    "supNavs": 3,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.8010897956852,
+     2693.8804054277894
+    ],
+    "agentFinal": [
+     932.9496713956352,
+     2647.615668421499
+    ],
+    "steps": 2242
+   }
+  },
+  {
+   "i": 32,
+   "base11": {
+    "seed": 6500032,
+    "success": true,
+    "time": 33.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     770.1780822841157,
+     1656.0941676714833
+    ],
+    "agentFinal": [
+     809.4782780713525,
+     1700.5958516816113
+    ],
+    "steps": 2020
+   },
+   "e12": {
+    "seed": 6500032,
+    "success": true,
+    "time": 33.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     770.1780822841157,
+     1656.0941676714833
+    ],
+    "agentFinal": [
+     809.4782780713525,
+     1700.5958516816113
+    ],
+    "steps": 2020
+   }
+  },
+  {
+   "i": 33,
+   "base11": {
+    "seed": 6500033,
+    "success": true,
+    "time": 28.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.8012316958623,
+     2700.251217083764
+    ],
+    "agentFinal": [
+     949.5841643373257,
+     2670.5346252516856
+    ],
+    "steps": 1712
+   },
+   "e12": {
+    "seed": 6500033,
+    "success": true,
+    "time": 25.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.0509916706108,
+     2693.264965877813
+    ],
+    "agentFinal": [
+     931.154605624806,
+     2646.569012604718
+    ],
+    "steps": 1524
+   }
+  },
+  {
+   "i": 34,
+   "base11": {
+    "seed": 6500034,
+    "success": true,
+    "time": 14.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     768.084565885063,
+     1658.152053262903
+    ],
+    "agentFinal": [
+     803.6048224889295,
+     1704.684342398679
+    ],
+    "steps": 877
+   },
+   "e12": {
+    "seed": 6500034,
+    "success": true,
+    "time": 14.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     768.084565885063,
+     1658.152053262903
+    ],
+    "agentFinal": [
+     803.6048224889295,
+     1704.684342398679
+    ],
+    "steps": 877
+   }
+  },
+  {
+   "i": 35,
+   "base11": {
+    "seed": 6500035,
+    "success": true,
+    "time": 14,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     899.101388537498,
+     2697.510068825041
+    ],
+    "agentFinal": [
+     941.213870206966,
+     2655.338341297004
+    ],
+    "steps": 839
+   },
+   "e12": {
+    "seed": 6500035,
+    "success": true,
+    "time": 14,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     899.101388537498,
+     2697.510068825041
+    ],
+    "agentFinal": [
+     941.213870206966,
+     2655.338341297004
+    ],
+    "steps": 839
+   }
+  },
+  {
+   "i": 36,
+   "base11": {
+    "seed": 6500036,
+    "success": true,
+    "time": 11.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.7755435930018,
+     1651.9340511445203
+    ],
+    "agentFinal": [
+     820.9001430010376,
+     1683.522098609007
+    ],
+    "steps": 681
+   },
+   "e12": {
+    "seed": 6500036,
+    "success": true,
+    "time": 11.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.7755435930018,
+     1651.9340511445203
+    ],
+    "agentFinal": [
+     820.9001430010376,
+     1683.522098609007
+    ],
+    "steps": 681
+   }
+  },
+  {
+   "i": 37,
+   "base11": {
+    "seed": 6500037,
+    "success": true,
+    "time": 9.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     897.2167806020492,
+     2695.048296291089
+    ],
+    "agentFinal": [
+     945.011181866327,
+     2664.1879329245294
+    ],
+    "steps": 561
+   },
+   "e12": {
+    "seed": 6500037,
+    "success": true,
+    "time": 9.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     897.2167806020492,
+     2695.048296291089
+    ],
+    "agentFinal": [
+     945.011181866327,
+     2664.1879329245294
+    ],
+    "steps": 561
+   }
+  },
+  {
+   "i": 38,
+   "base11": {
+    "seed": 6500038,
+    "success": true,
+    "time": 23.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.7393577306029,
+     1658.7992156535795
+    ],
+    "agentFinal": [
+     802.5393181370673,
+     1705.6077386809338
+    ],
+    "steps": 1383
+   },
+   "e12": {
+    "seed": 6500038,
+    "success": true,
+    "time": 23.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.7393577306029,
+     1658.7992156535795
+    ],
+    "agentFinal": [
+     802.5393181370673,
+     1705.6077386809338
+    ],
+    "steps": 1383
+   }
+  },
+  {
+   "i": 39,
+   "base11": {
+    "seed": 6500039,
+    "success": true,
+    "time": 28.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.4774832859293
+    ],
+    "agentFinal": [
+     855.5145725235022,
+     2630.4774832859293
+    ],
+    "steps": 1705
+   },
+   "e12": {
+    "seed": 6500039,
+    "success": true,
+    "time": 28.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.4774832859293
+    ],
+    "agentFinal": [
+     855.5145725235022,
+     2630.4774832859293
+    ],
+    "steps": 1705
+   }
+  },
+  {
+   "i": 40,
+   "base11": {
+    "seed": 6500040,
+    "success": true,
+    "time": 32.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.9560231481469,
+     1651.0029730029726
+    ],
+    "agentFinal": [
+     821.4988389502766,
+     1674.3143495396257
+    ],
+    "steps": 1964
+   },
+   "e12": {
+    "seed": 6500040,
+    "success": true,
+    "time": 32.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.9560231481469,
+     1651.0029730029726
+    ],
+    "agentFinal": [
+     821.4988389502766,
+     1674.3143495396257
+    ],
+    "steps": 1964
+   }
+  },
+  {
+   "i": 41,
+   "base11": {
+    "seed": 6500041,
+    "success": true,
+    "time": 9.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.91623552073,
+     2693.950576201645
+    ],
+    "agentFinal": [
+     933.2883522058619,
+     2647.7872157688803
+    ],
+    "steps": 572
+   },
+   "e12": {
+    "seed": 6500041,
+    "success": true,
+    "time": 9.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.91623552073,
+     2693.950576201645
+    ],
+    "agentFinal": [
+     933.2883522058619,
+     2647.7872157688803
+    ],
+    "steps": 572
+   }
+  },
+  {
+   "i": 42,
+   "base11": {
+    "seed": 6500042,
+    "success": true,
+    "time": 21.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.6424150043704,
+     1659.0298271113882
+    ],
+    "agentFinal": [
+     802.2185167942996,
+     1705.9177832011426
+    ],
+    "steps": 1283
+   },
+   "e12": {
+    "seed": 6500042,
+    "success": true,
+    "time": 21.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.6424150043704,
+     1659.0298271113882
+    ],
+    "agentFinal": [
+     802.2185167942996,
+     1705.9177832011426
+    ],
+    "steps": 1283
+   }
+  },
+  {
+   "i": 43,
+   "base11": {
+    "seed": 6500043,
+    "success": true,
+    "time": 21.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.0639425811131,
+     2693.2140782033584
+    ],
+    "agentFinal": [
+     931.1432329270582,
+     2646.5089011606838
+    ],
+    "steps": 1267
+   },
+   "e12": {
+    "seed": 6500043,
+    "success": true,
+    "time": 21.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.0639425811131,
+     2693.2140782033584
+    ],
+    "agentFinal": [
+     931.1432329270582,
+     2646.5089011606838
+    ],
+    "steps": 1267
+   }
+  },
+  {
+   "i": 44,
+   "base11": {
+    "seed": 6500044,
+    "success": true,
+    "time": 20.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.8635231708043,
+     1651.641249987598
+    ],
+    "agentFinal": [
+     822.0941755379673,
+     1679.9076430212458
+    ],
+    "steps": 1240
+   },
+   "e12": {
+    "seed": 6500044,
+    "success": true,
+    "time": 20.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.6681320628876,
+     1652.310297767872
+    ],
+    "agentFinal": [
+     819.8524982644809,
+     1686.28914728765
+    ],
+    "steps": 1246
+   }
+  },
+  {
+   "i": 45,
+   "base11": {
+    "seed": 6500045,
+    "success": true,
+    "time": 19.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.7891293830676
+    ],
+    "agentFinal": [
+     855.4812965123862,
+     2630.7891293830676
+    ],
+    "steps": 1186
+   },
+   "e12": {
+    "seed": 6500045,
+    "success": true,
+    "time": 19.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.7891293830676
+    ],
+    "agentFinal": [
+     855.4812965123862,
+     2630.7891293830676
+    ],
+    "steps": 1186
+   }
+  },
+  {
+   "i": 46,
+   "base11": {
+    "seed": 6500046,
+    "success": true,
+    "time": 10.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     770.6437495414002,
+     1655.4735272506332
+    ],
+    "agentFinal": [
+     812.8903263797438,
+     1697.5104445898914
+    ],
+    "steps": 622
+   },
+   "e12": {
+    "seed": 6500046,
+    "success": true,
+    "time": 10.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     770.6437495414002,
+     1655.4735272506332
+    ],
+    "agentFinal": [
+     812.8903263797438,
+     1697.5104445898914
+    ],
+    "steps": 622
+   }
+  },
+  {
+   "i": 47,
+   "base11": {
+    "seed": 6500047,
+    "success": true,
+    "time": 13.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.4482893059997,
+     2678.296555775204
+    ],
+    "agentFinal": [
+     856.4927978216163,
+     2630.296555775204
+    ],
+    "steps": 828
+   },
+   "e12": {
+    "seed": 6500047,
+    "success": true,
+    "time": 13.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.4482893059997,
+     2678.296555775204
+    ],
+    "agentFinal": [
+     856.4927978216163,
+     2630.296555775204
+    ],
+    "steps": 828
+   }
+  },
+  {
+   "i": 48,
+   "base11": {
+    "seed": 6500048,
+    "success": true,
+    "time": 16.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.7764132317152,
+     1658.8002963059378
+    ],
+    "agentFinal": [
+     802.5672861629765,
+     1705.6121023019464
+    ],
+    "steps": 992
+   },
+   "e12": {
+    "seed": 6500048,
+    "success": true,
+    "time": 16.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.7764132317152,
+     1658.8002963059378
+    ],
+    "agentFinal": [
+     802.5672861629765,
+     1705.6121023019464
+    ],
+    "steps": 992
+   }
+  },
+  {
+   "i": 49,
+   "base11": {
+    "seed": 6500049,
+    "success": true,
+    "time": 17.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2679.0775221292256
+    ],
+    "agentFinal": [
+     855.443996089875,
+     2631.0775221292256
+    ],
+    "steps": 1061
+   },
+   "e12": {
+    "seed": 6500049,
+    "success": true,
+    "time": 17.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2679.0775221292256
+    ],
+    "agentFinal": [
+     855.443996089875,
+     2631.0775221292256
+    ],
+    "steps": 1061
+   }
+  },
+  {
+   "i": 50,
+   "base11": {
+    "seed": 6500050,
+    "success": true,
+    "time": 23.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.272815698663,
+     1652.6232671567475
+    ],
+    "agentFinal": [
+     820.2828085380875,
+     1678.4602484005231
+    ],
+    "steps": 1413
+   },
+   "e12": {
+    "seed": 6500050,
+    "success": true,
+    "time": 31.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 3,
+    "supNavs": 3,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.9616435229882,
+     1652.4143782550627
+    ],
+    "agentFinal": [
+     819.9616435229882,
+     1678.2273551884582
+    ],
+    "steps": 1894
+   }
+  },
+  {
+   "i": 51,
+   "base11": {
+    "seed": 6500051,
+    "success": true,
+    "time": 22.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.9665867364547
+    ],
+    "agentFinal": [
+     855.4642405529664,
+     2630.9665867364547
+    ],
+    "steps": 1367
+   },
+   "e12": {
+    "seed": 6500051,
+    "success": true,
+    "time": 22.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.9665867364547
+    ],
+    "agentFinal": [
+     855.4642405529664,
+     2630.9665867364547
+    ],
+    "steps": 1367
+   }
+  },
+  {
+   "i": 52,
+   "base11": {
+    "seed": 6500052,
+    "success": true,
+    "time": 15.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.6251600910323,
+     1658.9725009354095
+    ],
+    "agentFinal": [
+     802.2185734742762,
+     1705.8544208578553
+    ],
+    "steps": 914
+   },
+   "e12": {
+    "seed": 6500052,
+    "success": true,
+    "time": 15.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.6251600910323,
+     1658.9725009354095
+    ],
+    "agentFinal": [
+     802.2185734742762,
+     1705.8544208578553
+    ],
+    "steps": 914
+   }
+  },
+  {
+   "i": 53,
+   "base11": {
+    "seed": 6500053,
+    "success": true,
+    "time": 21.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.1572583553689,
+     2698.706056089498
+    ],
+    "agentFinal": [
+     945.2155669820226,
+     2660.265074009357
+    ],
+    "steps": 1309
+   },
+   "e12": {
+    "seed": 6500053,
+    "success": true,
+    "time": 21.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.1572583553689,
+     2698.706056089498
+    ],
+    "agentFinal": [
+     945.2155669820226,
+     2660.265074009357
+    ],
+    "steps": 1309
+   }
+  },
+  {
+   "i": 54,
+   "base11": {
+    "seed": 6500054,
+    "success": true,
+    "time": 21,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.6515619532626,
+     1659.023719504656
+    ],
+    "agentFinal": [
+     802.2392352783779,
+     1705.9076428301082
+    ],
+    "steps": 1261
+   },
+   "e12": {
+    "seed": 6500054,
+    "success": true,
+    "time": 21,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.6515619532626,
+     1659.023719504656
+    ],
+    "agentFinal": [
+     802.2392352783779,
+     1705.9076428301082
+    ],
+    "steps": 1261
+   }
+  },
+  {
+   "i": 55,
+   "base11": {
+    "seed": 6500055,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     880.5915656642138,
+     2682.2772200751406
+    ],
+    "agentFinal": [
+     898.8692218215174,
+     2634.2772200751406
+    ],
+    "steps": 850
+   },
+   "e12": {
+    "seed": 6500055,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     880.5915656642138,
+     2682.2772200751406
+    ],
+    "agentFinal": [
+     898.8692218215174,
+     2634.2772200751406
+    ],
+    "steps": 850
+   }
+  },
+  {
+   "i": 56,
+   "base11": {
+    "seed": 6500056,
+    "success": true,
+    "time": 18.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     744.5772694142937,
+     1672.842710393076
+    ],
+    "agentFinal": [
+     753.8985996624327,
+     1720.842710393076
+    ],
+    "steps": 1128
+   },
+   "e12": {
+    "seed": 6500056,
+    "success": true,
+    "time": 18.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     744.5772694142937,
+     1672.842710393076
+    ],
+    "agentFinal": [
+     753.8985996624327,
+     1720.842710393076
+    ],
+    "steps": 1128
+   }
+  },
+  {
+   "i": 57,
+   "base11": {
+    "seed": 6500057,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.0839936283838,
+     2699.09306330971
+    ],
+    "agentFinal": [
+     945.5802208910875,
+     2661.4037892619895
+    ],
+    "steps": 797
+   },
+   "e12": {
+    "seed": 6500057,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.0839936283838,
+     2699.09306330971
+    ],
+    "agentFinal": [
+     945.5802208910875,
+     2661.4037892619895
+    ],
+    "steps": 797
+   }
+  },
+  {
+   "i": 58,
+   "base11": {
+    "seed": 6500058,
+    "success": true,
+    "time": 10.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     703.3342832211702,
+     1657.4501680020583
+    ],
+    "agentFinal": [
+     666.744836604623,
+     1703.5117683414935
+    ],
+    "steps": 633
+   },
+   "e12": {
+    "seed": 6500058,
+    "success": true,
+    "time": 10.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     703.3342832211702,
+     1657.4501680020583
+    ],
+    "agentFinal": [
+     666.744836604623,
+     1703.5117683414935
+    ],
+    "steps": 633
+   }
+  },
+  {
+   "i": 59,
+   "base11": {
+    "seed": 6500059,
+    "success": true,
+    "time": 14.4,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.5095266941358,
+     2678.6656952687945
+    ],
+    "agentFinal": [
+     856.600410567406,
+     2630.6656952687945
+    ],
+    "steps": 864
+   },
+   "e12": {
+    "seed": 6500059,
+    "success": true,
+    "time": 14.4,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.5095266941358,
+     2678.6656952687945
+    ],
+    "agentFinal": [
+     856.600410567406,
+     2630.6656952687945
+    ],
+    "steps": 864
+   }
+  },
+  {
+   "i": 60,
+   "base11": {
+    "seed": 6500060,
+    "success": true,
+    "time": 9.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     704.3812677063823,
+     1659.4577087419686
+    ],
+    "agentFinal": [
+     670.0939854033707,
+     1706.4437583901245
+    ],
+    "steps": 587
+   },
+   "e12": {
+    "seed": 6500060,
+    "success": true,
+    "time": 9.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     704.3812677063823,
+     1659.4577087419686
+    ],
+    "agentFinal": [
+     670.0939854033707,
+     1706.4437583901245
+    ],
+    "steps": 587
+   }
+  },
+  {
+   "i": 61,
+   "base11": {
+    "seed": 6500061,
+    "success": true,
+    "time": 18.9,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.978923353278
+    ],
+    "agentFinal": [
+     855.4530802258332,
+     2630.978923353278
+    ],
+    "steps": 1135
+   },
+   "e12": {
+    "seed": 6500061,
+    "success": true,
+    "time": 18.9,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.978923353278
+    ],
+    "agentFinal": [
+     855.4530802258332,
+     2630.978923353278
+    ],
+    "steps": 1135
+   }
+  },
+  {
+   "i": 62,
+   "base11": {
+    "seed": 6500062,
+    "success": true,
+    "time": 35.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     769.6176877336312,
+     1656.812268209877
+    ],
+    "agentFinal": [
+     807.6992194555662,
+     1702.0854473654238
+    ],
+    "steps": 2126
+   },
+   "e12": {
+    "seed": 6500062,
+    "success": true,
+    "time": 35.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     769.5687559628939,
+     1656.7651841794109
+    ],
+    "agentFinal": [
+     807.6397287671956,
+     1702.0445217470092
+    ],
+    "steps": 2127
+   }
+  },
+  {
+   "i": 63,
+   "base11": {
+    "seed": 6500063,
+    "success": true,
+    "time": 8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.3269874821509,
+     2699.3642618443337
+    ],
+    "agentFinal": [
+     946.4997261919159,
+     2663.012521439687
+    ],
+    "steps": 478
+   },
+   "e12": {
+    "seed": 6500063,
+    "success": true,
+    "time": 8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.3269874821509,
+     2699.3642618443337
+    ],
+    "agentFinal": [
+     946.4997261919159,
+     2663.012521439687
+    ],
+    "steps": 478
+   }
+  },
+  {
+   "i": 64,
+   "base11": {
+    "seed": 6500064,
+    "success": true,
+    "time": 19.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.8260346587621,
+     1651.8545803952068
+    ],
+    "agentFinal": [
+     821.365635131989,
+     1682.287592989572
+    ],
+    "steps": 1191
+   },
+   "e12": {
+    "seed": 6500064,
+    "success": true,
+    "time": 19.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.8260346587621,
+     1651.8545803952068
+    ],
+    "agentFinal": [
+     821.365635131989,
+     1682.287592989572
+    ],
+    "steps": 1191
+   }
+  },
+  {
+   "i": 65,
+   "base11": {
+    "seed": 6500065,
+    "success": true,
+    "time": 35.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.579355134767,
+     2694.373532172686
+    ],
+    "agentFinal": [
+     932.8840213784141,
+     2648.1792331045262
+    ],
+    "steps": 2142
+   },
+   "e12": {
+    "seed": 6500065,
+    "success": true,
+    "time": 35.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.6712137798595,
+     2694.434488894165
+    ],
+    "agentFinal": [
+     933.1078522706993,
+     2648.301007954895
+    ],
+    "steps": 2144
+   }
+  },
+  {
+   "i": 66,
+   "base11": {
+    "seed": 6500066,
+    "success": true,
+    "time": 23.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     743.2970397575767,
+     1672.642881116645
+    ],
+    "agentFinal": [
+     751.4855066964881,
+     1720.642881116645
+    ],
+    "steps": 1430
+   },
+   "e12": {
+    "seed": 6500066,
+    "success": true,
+    "time": 23.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     743.2970397575767,
+     1672.642881116645
+    ],
+    "agentFinal": [
+     751.4855066964881,
+     1720.642881116645
+    ],
+    "steps": 1430
+   }
+  },
+  {
+   "i": 67,
+   "base11": {
+    "seed": 6500067,
+    "success": false,
+    "time": 120,
+    "minDistance": 606,
+    "finalDistance": 610,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     1173.67803956695,
+     2194.3402390260953
+    ],
+    "agentFinal": [
+     1395.4966068014799,
+     2117.2099263883592
+    ],
+    "steps": 7200
+   },
+   "e12": {
+    "seed": 6500067,
+    "success": true,
+    "time": 25.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.827405116899,
+     2700.250697852673
+    ],
+    "agentFinal": [
+     950.0380224148911,
+     2671.939109952789
+    ],
+    "steps": 1538
+   }
+  },
+  {
+   "i": 68,
+   "base11": {
+    "seed": 6500068,
+    "success": true,
+    "time": 10.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.8636984654679,
+     1651.9540404112513
+    ],
+    "agentFinal": [
+     821.2145935349895,
+     1682.9237770200846
+    ],
+    "steps": 647
+   },
+   "e12": {
+    "seed": 6500068,
+    "success": true,
+    "time": 10.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.8636984654679,
+     1651.9540404112513
+    ],
+    "agentFinal": [
+     821.2145935349895,
+     1682.9237770200846
+    ],
+    "steps": 647
+   }
+  },
+  {
+   "i": 69,
+   "base11": {
+    "seed": 6500069,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     893.9645972762872,
+     2691.4992682663183
+    ],
+    "agentFinal": [
+     926.4247041379746,
+     2644.0029238196707
+    ],
+    "steps": 797
+   },
+   "e12": {
+    "seed": 6500069,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     893.9645972762872,
+     2691.4992682663183
+    ],
+    "agentFinal": [
+     926.4247041379746,
+     2644.0029238196707
+    ],
+    "steps": 797
+   }
+  },
+  {
+   "i": 70,
+   "base11": {
+    "seed": 6500070,
+    "success": true,
+    "time": 9.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.6651102677233,
+     1652.0333563911904
+    ],
+    "agentFinal": [
+     820.4113877839388,
+     1684.6072326641029
+    ],
+    "steps": 562
+   },
+   "e12": {
+    "seed": 6500070,
+    "success": true,
+    "time": 9.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.6651102677233,
+     1652.0333563911904
+    ],
+    "agentFinal": [
+     820.4113877839388,
+     1684.6072326641029
+    ],
+    "steps": 562
+   }
+  },
+  {
+   "i": 71,
+   "base11": {
+    "seed": 6500071,
+    "success": true,
+    "time": 10.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.6051138376266,
+     2700.353745553235
+    ],
+    "agentFinal": [
+     950.2475886906262,
+     2674.805798827509
+    ],
+    "steps": 652
+   },
+   "e12": {
+    "seed": 6500071,
+    "success": true,
+    "time": 10.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.6051138376266,
+     2700.353745553235
+    ],
+    "agentFinal": [
+     950.2475886906262,
+     2674.805798827509
+    ],
+    "steps": 652
+   }
+  },
+  {
+   "i": 72,
+   "base11": {
+    "seed": 6500072,
+    "success": true,
+    "time": 21.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.402603915082,
+     1652.6152806915113
+    ],
+    "agentFinal": [
+     820.6291745955215,
+     1678.3592317641503
+    ],
+    "steps": 1267
+   },
+   "e12": {
+    "seed": 6500072,
+    "success": true,
+    "time": 30.1,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 2,
+    "supNavs": 2,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.4673980138558,
+     1652.0805875614346
+    ],
+    "agentFinal": [
+     821.5153789416719,
+     1677.3152631976018
+    ],
+    "steps": 1807
+   }
+  },
+  {
+   "i": 73,
+   "base11": {
+    "seed": 6500073,
+    "success": true,
+    "time": 20.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2679.107847800562
+    ],
+    "agentFinal": [
+     855.4450703702958,
+     2631.107847800562
+    ],
+    "steps": 1239
+   },
+   "e12": {
+    "seed": 6500073,
+    "success": true,
+    "time": 20.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2679.107847800562
+    ],
+    "agentFinal": [
+     855.4450703702958,
+     2631.107847800562
+    ],
+    "steps": 1239
+   }
+  },
+  {
+   "i": 74,
+   "base11": {
+    "seed": 6500074,
+    "success": true,
+    "time": 22.1,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     702.4663959856248,
+     1655.9179879121007
+    ],
+    "agentFinal": [
+     654.9298147051613,
+     1688.19840750273
+    ],
+    "steps": 1325
+   },
+   "e12": {
+    "seed": 6500074,
+    "success": true,
+    "time": 22.1,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     702.4663959856248,
+     1655.9179879121007
+    ],
+    "agentFinal": [
+     654.9298147051613,
+     1688.19840750273
+    ],
+    "steps": 1325
+   }
+  },
+  {
+   "i": 75,
+   "base11": {
+    "seed": 6500075,
+    "success": true,
+    "time": 21,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2679.293755833176
+    ],
+    "agentFinal": [
+     855.4230366084038,
+     2631.293755833176
+    ],
+    "steps": 1260
+   },
+   "e12": {
+    "seed": 6500075,
+    "success": true,
+    "time": 21.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     898.4411402250191,
+     2696.5541732329953
+    ],
+    "agentFinal": [
+     946.4411402250191,
+     2668.861393779609
+    ],
+    "steps": 1302
+   }
+  },
+  {
+   "i": 76,
+   "base11": {
+    "seed": 6500076,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.8071490982085,
+     1651.8125311427866
+    ],
+    "agentFinal": [
+     821.6180382909117,
+     1681.4430442475414
+    ],
+    "steps": 851
+   },
+   "e12": {
+    "seed": 6500076,
+    "success": true,
+    "time": 14.2,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.8071490982085,
+     1651.8125311427866
+    ],
+    "agentFinal": [
+     821.6180382909117,
+     1681.4430442475414
+    ],
+    "steps": 851
+   }
+  },
+  {
+   "i": 77,
+   "base11": {
+    "seed": 6500077,
+    "success": true,
+    "time": 23.9,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.937730236935
+    ],
+    "agentFinal": [
+     855.4646973870431,
+     2630.937730236935
+    ],
+    "steps": 1433
+   },
+   "e12": {
+    "seed": 6500077,
+    "success": true,
+    "time": 24.4,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 2,
+    "supNavs": 2,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.9366243771533
+    ],
+    "agentFinal": [
+     855.464812650443,
+     2630.9366243771533
+    ],
+    "steps": 1465
+   }
+  },
+  {
+   "i": 78,
+   "base11": {
+    "seed": 6500078,
+    "success": false,
+    "time": 120,
+    "minDistance": 778,
+    "finalDistance": 778,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     1173.67803956695,
+     2275.2620792267207
+    ],
+    "agentFinal": [
+     1268.6808925056307,
+     2345.3925778020753
+    ],
+    "steps": 7200
+   },
+   "e12": {
+    "seed": 6500078,
+    "success": true,
+    "time": 57.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 5,
+    "supNavs": 5,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.7353744085044,
+     1652.1501802088594
+    ],
+    "agentFinal": [
+     820.3500809415634,
+     1685.063094424947
+    ],
+    "steps": 3441
+   }
+  },
+  {
+   "i": 79,
+   "base11": {
+    "seed": 6500079,
+    "success": true,
+    "time": 8.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.6886787990331,
+     2700.3424227684764
+    ],
+    "agentFinal": [
+     949.4642949409978,
+     2670.599631504618
+    ],
+    "steps": 524
+   },
+   "e12": {
+    "seed": 6500079,
+    "success": true,
+    "time": 8.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.6886787990331,
+     2700.3424227684764
+    ],
+    "agentFinal": [
+     949.4642949409978,
+     2670.599631504618
+    ],
+    "steps": 524
+   }
+  },
+  {
+   "i": 80,
+   "base11": {
+    "seed": 6500080,
+    "success": true,
+    "time": 20.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     771.5053452234445,
+     1653.9026150211441
+    ],
+    "agentFinal": [
+     814.8476684081172,
+     1694.7327794509968
+    ],
+    "steps": 1231
+   },
+   "e12": {
+    "seed": 6500080,
+    "success": true,
+    "time": 20.5,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.5053452234445,
+     1653.9026150211441
+    ],
+    "agentFinal": [
+     814.8476684081172,
+     1694.7327794509968
+    ],
+    "steps": 1231
+   }
+  },
+  {
+   "i": 81,
+   "base11": {
+    "seed": 6500081,
+    "success": true,
+    "time": 16.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.4483246500982,
+     2678.550185961321
+    ],
+    "agentFinal": [
+     856.4558788120839,
+     2630.550185961321
+    ],
+    "steps": 985
+   },
+   "e12": {
+    "seed": 6500081,
+    "success": true,
+    "time": 16.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.4483246500982,
+     2678.550185961321
+    ],
+    "agentFinal": [
+     856.4558788120839,
+     2630.550185961321
+    ],
+    "steps": 985
+   }
+  },
+  {
+   "i": 82,
+   "base11": {
+    "seed": 6500082,
+    "success": true,
+    "time": 26.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     771.0156813232792,
+     1654.846348244916
+    ],
+    "agentFinal": [
+     812.6783179364475,
+     1697.4522498184758
+    ],
+    "steps": 1601
+   },
+   "e12": {
+    "seed": 6500082,
+    "success": true,
+    "time": 26.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.0156813232792,
+     1654.846348244916
+    ],
+    "agentFinal": [
+     812.6783179364475,
+     1697.4522498184758
+    ],
+    "steps": 1601
+   }
+  },
+  {
+   "i": 83,
+   "base11": {
+    "seed": 6500083,
+    "success": true,
+    "time": 19.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.8096238040475
+    ],
+    "agentFinal": [
+     855.4733552605273,
+     2630.8096238040475
+    ],
+    "steps": 1176
+   },
+   "e12": {
+    "seed": 6500083,
+    "success": true,
+    "time": 19.6,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.8096238040475
+    ],
+    "agentFinal": [
+     855.4733552605273,
+     2630.8096238040475
+    ],
+    "steps": 1176
+   }
+  },
+  {
+   "i": 84,
+   "base11": {
+    "seed": 6500084,
+    "success": true,
+    "time": 23,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     771.8592032503901,
+     1653.8484729665327
+    ],
+    "agentFinal": [
+     819.1853592885464,
+     1687.4126032559707
+    ],
+    "steps": 1378
+   },
+   "e12": {
+    "seed": 6500084,
+    "success": true,
+    "time": 23,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.8592032503901,
+     1653.8484729665327
+    ],
+    "agentFinal": [
+     819.1853592885464,
+     1687.4126032559707
+    ],
+    "steps": 1378
+   }
+  },
+  {
+   "i": 85,
+   "base11": {
+    "seed": 6500085,
+    "success": true,
+    "time": 20.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.3898658893883,
+     2693.888221096752
+    ],
+    "agentFinal": [
+     932.2276895380523,
+     2647.487989564175
+    ],
+    "steps": 1221
+   },
+   "e12": {
+    "seed": 6500085,
+    "success": true,
+    "time": 20.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.3898658893883,
+     2693.888221096752
+    ],
+    "agentFinal": [
+     932.2276895380523,
+     2647.487989564175
+    ],
+    "steps": 1221
+   }
+  },
+  {
+   "i": 86,
+   "base11": {
+    "seed": 6500086,
+    "success": true,
+    "time": 6.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     749.7871440719167,
+     1670.995679918121
+    ],
+    "agentFinal": [
+     764.9687048144627,
+     1718.995679918121
+    ],
+    "steps": 411
+   },
+   "e12": {
+    "seed": 6500086,
+    "success": true,
+    "time": 6.8,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     749.7871440719167,
+     1670.995679918121
+    ],
+    "agentFinal": [
+     764.9687048144627,
+     1718.995679918121
+    ],
+    "steps": 411
+   }
+  },
+  {
+   "i": 87,
+   "base11": {
+    "seed": 6500087,
+    "success": true,
+    "time": 16.4,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.495910879356,
+     2678.940403369091
+    ],
+    "agentFinal": [
+     856.5429611837502,
+     2630.940403369091
+    ],
+    "steps": 981
+   },
+   "e12": {
+    "seed": 6500087,
+    "success": true,
+    "time": 16.4,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.495910879356,
+     2678.940403369091
+    ],
+    "agentFinal": [
+     856.5429611837502,
+     2630.940403369091
+    ],
+    "steps": 981
+   }
+  },
+  {
+   "i": 88,
+   "base11": {
+    "seed": 6500088,
+    "success": true,
+    "time": 31.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.2252614784888,
+     1652.010303532771
+    ],
+    "agentFinal": [
+     821.6612354001985,
+     1677.6990336452238
+    ],
+    "steps": 1904
+   },
+   "e12": {
+    "seed": 6500088,
+    "success": true,
+    "time": 31.7,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.2252614784888,
+     1652.010303532771
+    ],
+    "agentFinal": [
+     821.6612354001985,
+     1677.6990336452238
+    ],
+    "steps": 1904
+   }
+  },
+  {
+   "i": 89,
+   "base11": {
+    "seed": 6500089,
+    "success": true,
+    "time": 22,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     896.6054533046721,
+     2694.3647339648755
+    ],
+    "agentFinal": [
+     932.9272346563986,
+     2648.1782567047226
+    ],
+    "steps": 1322
+   },
+   "e12": {
+    "seed": 6500089,
+    "success": true,
+    "time": 22,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     896.6054533046721,
+     2694.3647339648755
+    ],
+    "agentFinal": [
+     932.9272346563986,
+     2648.1782567047226
+    ],
+    "steps": 1322
+   }
+  },
+  {
+   "i": 90,
+   "base11": {
+    "seed": 6500090,
+    "success": true,
+    "time": 9.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     772.9523188665963,
+     1651.82310254834
+    ],
+    "agentFinal": [
+     822.0028991784005,
+     1680.687741644263
+    ],
+    "steps": 595
+   },
+   "e12": {
+    "seed": 6500090,
+    "success": true,
+    "time": 9.9,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.9523188665963,
+     1651.82310254834
+    ],
+    "agentFinal": [
+     822.0028991784005,
+     1680.687741644263
+    ],
+    "steps": 595
+   }
+  },
+  {
+   "i": 91,
+   "base11": {
+    "seed": 6500091,
+    "success": true,
+    "time": 29,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.522962375525,
+     2678.9459439981856
+    ],
+    "agentFinal": [
+     856.6032110055846,
+     2630.9459439981856
+    ],
+    "steps": 1738
+   },
+   "e12": {
+    "seed": 6500091,
+    "success": true,
+    "time": 52.5,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 7,
+    "supNavs": 7,
+    "supPushes": 1,
+    "supFails": 1,
+    "boxFinal": [
+     896.5892820263143,
+     2694.726034091824
+    ],
+    "agentFinal": [
+     943.9595694122547,
+     2661.7468808921244
+    ],
+    "steps": 3148
+   }
+  },
+  {
+   "i": 92,
+   "base11": {
+    "seed": 6500092,
+    "success": true,
+    "time": 15.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     767.6159026002372,
+     1658.8925233703462
+    ],
+    "agentFinal": [
+     802.2548506114858,
+     1705.7584813185645
+    ],
+    "steps": 941
+   },
+   "e12": {
+    "seed": 6500092,
+    "success": true,
+    "time": 15.7,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     767.6159026002372,
+     1658.8925233703462
+    ],
+    "agentFinal": [
+     802.2548506114858,
+     1705.7584813185645
+    ],
+    "steps": 941
+   }
+  },
+  {
+   "i": 93,
+   "base11": {
+    "seed": 6500093,
+    "success": true,
+    "time": 20.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.8407100303205,
+     2699.94590173818
+    ],
+    "agentFinal": [
+     948.8961066777482,
+     2668.1756586536953
+    ],
+    "steps": 1221
+   },
+   "e12": {
+    "seed": 6500093,
+    "success": true,
+    "time": 20.4,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.8407100303205,
+     2699.94590173818
+    ],
+    "agentFinal": [
+     948.8961066777482,
+     2668.1756586536953
+    ],
+    "steps": 1221
+   }
+  },
+  {
+   "i": 94,
+   "base11": {
+    "seed": 6500094,
+    "success": true,
+    "time": 22.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     771.6081786766214,
+     1653.8383553993335
+    ],
+    "agentFinal": [
+     819.5532918238367,
+     1685.6489699720598
+    ],
+    "steps": 1366
+   },
+   "e12": {
+    "seed": 6500094,
+    "success": true,
+    "time": 22.8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     771.6081786766214,
+     1653.8383553993335
+    ],
+    "agentFinal": [
+     819.5532918238367,
+     1685.6489699720598
+    ],
+    "steps": 1366
+   }
+  },
+  {
+   "i": 95,
+   "base11": {
+    "seed": 6500095,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     900.7086456869064,
+     2699.9808125455834
+    ],
+    "agentFinal": [
+     948.8297244541567,
+     2668.38669916777
+    ],
+    "steps": 798
+   },
+   "e12": {
+    "seed": 6500095,
+    "success": true,
+    "time": 13.3,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     900.7086456869064,
+     2699.9808125455834
+    ],
+    "agentFinal": [
+     948.8297244541567,
+     2668.38669916777
+    ],
+    "steps": 798
+   }
+  },
+  {
+   "i": 96,
+   "base11": {
+    "seed": 6500096,
+    "success": false,
+    "time": 120,
+    "minDistance": 465,
+    "finalDistance": 465,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     1102.0002134740353,
+     1918.1022666692734
+    ],
+    "agentFinal": [
+     1179.1749641217118,
+     1559.23889739663
+    ],
+    "steps": 7200
+   },
+   "e12": {
+    "seed": 6500096,
+    "success": true,
+    "time": 26.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     772.9012152159625,
+     1651.759846027625
+    ],
+    "agentFinal": [
+     822.2278090341975,
+     1679.6541330453324
+    ],
+    "steps": 1593
+   }
+  },
+  {
+   "i": 97,
+   "base11": {
+    "seed": 6500097,
+    "success": true,
+    "time": 20.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860,
+     2678.529835359571
+    ],
+    "agentFinal": [
+     855.4986791952693,
+     2630.529835359571
+    ],
+    "steps": 1239
+   },
+   "e12": {
+    "seed": 6500097,
+    "success": true,
+    "time": 20.6,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 1,
+    "supNavs": 1,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860,
+     2678.529835359571
+    ],
+    "agentFinal": [
+     855.4986791952693,
+     2630.529835359571
+    ],
+    "steps": 1239
+   }
+  },
+  {
+   "i": 98,
+   "base11": {
+    "seed": 6500098,
+    "success": true,
+    "time": 8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     703.0465961919903,
+     1657.2604863475049
+    ],
+    "agentFinal": [
+     666.0253442402774,
+     1703.1103326556308
+    ],
+    "steps": 480
+   },
+   "e12": {
+    "seed": 6500098,
+    "success": true,
+    "time": 8,
+    "minDistance": 42,
+    "finalDistance": 42,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     703.0465961919903,
+     1657.2604863475049
+    ],
+    "agentFinal": [
+     666.0253442402774,
+     1703.1103326556308
+    ],
+    "steps": 480
+   }
+  },
+  {
+   "i": 99,
+   "base11": {
+    "seed": 6500099,
+    "success": true,
+    "time": 18.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": null,
+    "supNavs": null,
+    "supPushes": null,
+    "supFails": null,
+    "boxFinal": [
+     860.5122197653232,
+     2678.749734195759
+    ],
+    "agentFinal": [
+     856.5883641497617,
+     2630.749734195759
+    ],
+    "steps": 1098
+   },
+   "e12": {
+    "seed": 6500099,
+    "success": true,
+    "time": 18.3,
+    "minDistance": 41,
+    "finalDistance": 41,
+    "interventions": 0,
+    "supNavs": 0,
+    "supPushes": 0,
+    "supFails": 0,
+    "boxFinal": [
+     860.5122197653232,
+     2678.749734195759
+    ],
+    "agentFinal": [
+     856.5883641497617,
+     2630.749734195759
+    ],
+    "steps": 1098
+   }
+  }
+ ]
+}

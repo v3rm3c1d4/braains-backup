@@ -1,0 +1,1121 @@
+{
+ "runAt": "2026-12-16T07:31:30.579Z",
+ "frente": "B-nivel4-mapa-real-baseline-v2-cenario2-rua-para-porta",
+ "map": {
+  "w": 35,
+  "h": 57,
+  "tile": 64,
+  "wallTiles": 315,
+  "debris": 53,
+  "jsonSha256": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e"
+ },
+ "agent": "v2 sem modificacoes, sem rota privilegiada (alvo direto)",
+ "timeLimitSec": 120,
+ "n": 50,
+ "successes": 4,
+ "successRate": 0.08,
+ "meanFinalDistance": 299,
+ "meanInitDistance": 988,
+ "episodes": [
+  {
+   "seed": 2400000,
+   "boxStart": {
+    "x": 882,
+    "y": 1979
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 969,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 213,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400001,
+   "boxStart": {
+    "x": 1411,
+    "y": 2204
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 476,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0
+  },
+  {
+   "seed": 2400002,
+   "boxStart": {
+    "x": 1250,
+    "y": 2347
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 931,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 214,
+   "stuck": 26,
+   "repositions": 25
+  },
+  {
+   "seed": 2400003,
+   "boxStart": {
+    "x": 1374,
+    "y": 1980
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 670,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 49,
+   "stuck": 29,
+   "repositions": 29
+  },
+  {
+   "seed": 2400004,
+   "boxStart": {
+    "x": 912,
+    "y": 2029
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 965,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 216,
+   "stuck": 27,
+   "repositions": 26
+  },
+  {
+   "seed": 2400005,
+   "boxStart": {
+    "x": 1282,
+    "y": 2097
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 644,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 32,
+   "stuck": 26,
+   "repositions": 25
+  },
+  {
+   "seed": 2400006,
+   "boxStart": {
+    "x": 1208,
+    "y": 2196
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 836,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 218,
+   "stuck": 27,
+   "repositions": 27
+  },
+  {
+   "seed": 2400007,
+   "boxStart": {
+    "x": 854,
+    "y": 2335
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 926,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 32,
+   "stuck": 28,
+   "repositions": 28
+  },
+  {
+   "seed": 2400008,
+   "boxStart": {
+    "x": 737,
+    "y": 2252
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1231,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 206,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400009,
+   "boxStart": {
+    "x": 835,
+    "y": 2184
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 987,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 29,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400010,
+   "boxStart": {
+    "x": 1080,
+    "y": 1918
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 765,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 215,
+   "stuck": 27,
+   "repositions": 27
+  },
+  {
+   "seed": 2400011,
+   "boxStart": {
+    "x": 679,
+    "y": 2069
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1174,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400012,
+   "boxStart": {
+    "x": 642,
+    "y": 1899
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1166,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 217,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400013,
+   "boxStart": {
+    "x": 772,
+    "y": 2147
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1059,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400014,
+   "boxStart": {
+    "x": 1410,
+    "y": 2278
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 792,
+   "success": true,
+   "time": 16,
+   "finalDistance": 42,
+   "collisions": 7,
+   "stuck": 0,
+   "repositions": 1
+  },
+  {
+   "seed": 2400015,
+   "boxStart": {
+    "x": 559,
+    "y": 2104
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1273,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400016,
+   "boxStart": {
+    "x": 1048,
+    "y": 2309
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1028,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 215,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400017,
+   "boxStart": {
+    "x": 1628,
+    "y": 1950
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 593,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 44,
+   "stuck": 28,
+   "repositions": 31
+  },
+  {
+   "seed": 2400018,
+   "boxStart": {
+    "x": 984,
+    "y": 2320
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1081,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 215,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400019,
+   "boxStart": {
+    "x": 644,
+    "y": 2086
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1201,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 27,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400020,
+   "boxStart": {
+    "x": 1011,
+    "y": 2344
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1079,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 211,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400021,
+   "boxStart": {
+    "x": 697,
+    "y": 2115
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1141,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 29,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400022,
+   "boxStart": {
+    "x": 1433,
+    "y": 2324
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 824,
+   "success": true,
+   "time": 31.7,
+   "finalDistance": 42,
+   "collisions": 11,
+   "stuck": 1,
+   "repositions": 2
+  },
+  {
+   "seed": 2400023,
+   "boxStart": {
+    "x": 989,
+    "y": 1977
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 948,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 27,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400024,
+   "boxStart": {
+    "x": 528,
+    "y": 1931
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1284,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 209,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400025,
+   "boxStart": {
+    "x": 563,
+    "y": 2036
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1294,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 27,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400026,
+   "boxStart": {
+    "x": 547,
+    "y": 2342
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1439,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 200,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400027,
+   "boxStart": {
+    "x": 1260,
+    "y": 2113
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 649,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 32,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400028,
+   "boxStart": {
+    "x": 1223,
+    "y": 2058
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 727,
+   "success": false,
+   "time": 120,
+   "finalDistance": 764,
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0
+  },
+  {
+   "seed": 2400029,
+   "boxStart": {
+    "x": 1071,
+    "y": 2122
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 799,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400030,
+   "boxStart": {
+    "x": 1605,
+    "y": 2347
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 794,
+   "success": true,
+   "time": 19.4,
+   "finalDistance": 42,
+   "collisions": 7,
+   "stuck": 1,
+   "repositions": 2
+  },
+  {
+   "seed": 2400031,
+   "boxStart": {
+    "x": 792,
+    "y": 2095
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1061,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400032,
+   "boxStart": {
+    "x": 586,
+    "y": 2030
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1262,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 209,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400033,
+   "boxStart": {
+    "x": 737,
+    "y": 1880
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1210,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 25,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400034,
+   "boxStart": {
+    "x": 731,
+    "y": 2133
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1174,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 210,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400035,
+   "boxStart": {
+    "x": 1193,
+    "y": 2291
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 615,
+   "success": false,
+   "time": 120,
+   "finalDistance": 642,
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0
+  },
+  {
+   "seed": 2400036,
+   "boxStart": {
+    "x": 787,
+    "y": 1907
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1030,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 210,
+   "stuck": 26,
+   "repositions": 25
+  },
+  {
+   "seed": 2400037,
+   "boxStart": {
+    "x": 1190,
+    "y": 1948
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 813,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 47,
+   "stuck": 29,
+   "repositions": 29
+  },
+  {
+   "seed": 2400038,
+   "boxStart": {
+    "x": 1529,
+    "y": 2249
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 719,
+   "success": true,
+   "time": 22.3,
+   "finalDistance": 42,
+   "collisions": 14,
+   "stuck": 1,
+   "repositions": 2
+  },
+  {
+   "seed": 2400039,
+   "boxStart": {
+    "x": 625,
+    "y": 2303
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1157,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 27,
+   "repositions": 27
+  },
+  {
+   "seed": 2400040,
+   "boxStart": {
+    "x": 879,
+    "y": 2234
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1105,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 211,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400041,
+   "boxStart": {
+    "x": 569,
+    "y": 1869
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1361,
+   "success": false,
+   "time": 120,
+   "finalDistance": 1361,
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0
+  },
+  {
+   "seed": 2400042,
+   "boxStart": {
+    "x": 829,
+    "y": 2018
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1034,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 211,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400043,
+   "boxStart": {
+    "x": 746,
+    "y": 2212
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1063,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 28,
+   "stuck": 27,
+   "repositions": 26
+  },
+  {
+   "seed": 2400044,
+   "boxStart": {
+    "x": 541,
+    "y": 2192
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1369,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 200,
+   "stuck": 25,
+   "repositions": 24
+  },
+  {
+   "seed": 2400045,
+   "boxStart": {
+    "x": 1570,
+    "y": 2029
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 534,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 47,
+   "stuck": 30,
+   "repositions": 30
+  },
+  {
+   "seed": 2400046,
+   "boxStart": {
+    "x": 948,
+    "y": 1978
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 910,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 215,
+   "stuck": 26,
+   "repositions": 26
+  },
+  {
+   "seed": 2400047,
+   "boxStart": {
+    "x": 858,
+    "y": 1861
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 1122,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 33,
+   "stuck": 26,
+   "repositions": 25
+  },
+  {
+   "seed": 2400048,
+   "boxStart": {
+    "x": 598,
+    "y": 2235
+   },
+   "dest": {
+    "x": 1760,
+    "y": 1568,
+    "tile": [
+     27,
+     24
+    ]
+   },
+   "initDistance": 1340,
+   "success": false,
+   "time": 120,
+   "finalDistance": 443,
+   "collisions": 207,
+   "stuck": 25,
+   "repositions": 25
+  },
+  {
+   "seed": 2400049,
+   "boxStart": {
+    "x": 1014,
+    "y": 2288
+   },
+   "dest": {
+    "x": 1760,
+    "y": 2528,
+    "tile": [
+     27,
+     39
+    ]
+   },
+   "initDistance": 783,
+   "success": false,
+   "time": 120,
+   "finalDistance": 124,
+   "collisions": 32,
+   "stuck": 28,
+   "repositions": 28
+  }
+ ]
+}

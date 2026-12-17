@@ -1,0 +1,56 @@
+{
+ "runId": "2026-12-16T07-31-35-266Z",
+ "front": "B",
+ "pop": 48,
+ "gens": 50,
+ "baselineVal": {
+  "per": {
+   "4": {
+    "n": 40,
+    "successRate": 0.625,
+    "deliveredRate": 0.821,
+    "avgTime": 58.4
+   },
+   "5": {
+    "n": 40,
+    "successRate": 0.725,
+    "deliveredRate": 0.76,
+    "avgTime": 57.7
+   }
+  },
+  "fitness": 297685.0016449121,
+  "successRate": 0.675
+ },
+ "finalVal": {
+  "per": {
+   "4": {
+    "n": 40,
+    "successRate": 0.575,
+    "deliveredRate": 0.764,
+    "avgTime": 59.8
+   },
+   "5": {
+    "n": 40,
+    "successRate": 0.625,
+    "deliveredRate": 0.67,
+    "avgTime": 57.9
+   }
+  },
+  "fitness": 254005.7685070347,
+  "successRate": 0.6
+ },
+ "bestParams": {
+  "alignTol": 0.659589319522731,
+  "approachDist": 74.03972462349992,
+  "pushSpeed": 0.6670163014119619,
+  "moveSpeed": 0.5594180551992729,
+  "correctionGain": 1.740435934655741,
+  "repositionDist": 26.625886774789542,
+  "stuckTime": 3.3906559970870576,
+  "orbitGain": 2.27228966841221,
+  "backoffTime": 0.1,
+  "sideBias": 0.8007611001268029,
+  "waypointMargin": 55.68466271776931,
+  "slowNear": 87.27587819102408
+ }
+}

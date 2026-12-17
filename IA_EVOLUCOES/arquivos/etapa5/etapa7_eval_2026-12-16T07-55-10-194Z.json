@@ -1,0 +1,654 @@
+{
+ "runAt": "2026-12-16T07:55:10.194Z",
+ "etapa": "7-execucao-jogador-resp27-dev",
+ "algoritmo": "A* grade16px estado=celula caixa, acao empurrar 4-dir, caixa56 inflacao28, jogador atras r20 inflacao20, custo dist+48/troca direcao, waypoints colineares, v2 executor params intactos, replaneja timeout14s/sem-progresso6s",
+ "nivel3": {
+  "seeds": "2100000..2100029",
+  "etapa7": {
+   "n": 30,
+   "successes": 25,
+   "successRate": 0.8333,
+   "ic95": [
+    0.6644,
+    0.9266
+   ],
+   "meanTime": 18.39,
+   "meanFinalDistance": 90,
+   "meanReplans": 0.8,
+   "planFailures": 12,
+   "failSeeds": [
+    2100004,
+    2100011,
+    2100012,
+    2100018,
+    2100020
+   ]
+  },
+  "etapa6": {
+   "n": 30,
+   "successes": 30,
+   "successRate": 1,
+   "ic95": [
+    0.8865,
+    1
+   ],
+   "meanTime": 15.39,
+   "meanFinalDistance": 42,
+   "meanReplans": 0.23,
+   "planFailures": 0,
+   "failSeeds": []
+  },
+  "episodiosPlanejador": [
+   {
+    "seed": 2100000,
+    "success": true,
+    "time": 22.15,
+    "finalDistance": 42,
+    "collisions": 9,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100001,
+    "success": true,
+    "time": 7.05,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100002,
+    "success": true,
+    "time": 19.78,
+    "finalDistance": 41,
+    "collisions": 4,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100003,
+    "success": true,
+    "time": 13.87,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100004,
+    "success": false,
+    "time": 35,
+    "finalDistance": 573,
+    "collisions": 6,
+    "stuck": 1,
+    "repositions": 2,
+    "replans": 3,
+    "planFailures": 2,
+    "navigations": 0,
+    "recoveries": 2
+   },
+   {
+    "seed": 2100005,
+    "success": true,
+    "time": 12.63,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100006,
+    "success": true,
+    "time": 30.23,
+    "finalDistance": 42,
+    "collisions": 10,
+    "stuck": 2,
+    "repositions": 3,
+    "replans": 2,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100007,
+    "success": true,
+    "time": 14.43,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100008,
+    "success": true,
+    "time": 10.3,
+    "finalDistance": 41,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100009,
+    "success": true,
+    "time": 17,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 1,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100010,
+    "success": true,
+    "time": 10.77,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100011,
+    "success": false,
+    "time": 35,
+    "finalDistance": 279,
+    "collisions": 5,
+    "stuck": 1,
+    "repositions": 2,
+    "replans": 3,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100012,
+    "success": false,
+    "time": 35,
+    "finalDistance": 249,
+    "collisions": 5,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 4,
+    "planFailures": 3,
+    "navigations": 0,
+    "recoveries": 2
+   },
+   {
+    "seed": 2100013,
+    "success": true,
+    "time": 12.37,
+    "finalDistance": 42,
+    "collisions": 1,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100014,
+    "success": true,
+    "time": 14.23,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 2,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100015,
+    "success": true,
+    "time": 16.92,
+    "finalDistance": 41,
+    "collisions": 2,
+    "stuck": 1,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100016,
+    "success": true,
+    "time": 10.73,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100017,
+    "success": true,
+    "time": 9.87,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100018,
+    "success": false,
+    "time": 35,
+    "finalDistance": 96,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 3,
+    "planFailures": 3,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100019,
+    "success": true,
+    "time": 19.17,
+    "finalDistance": 42,
+    "collisions": 4,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100020,
+    "success": false,
+    "time": 35,
+    "finalDistance": 457,
+    "collisions": 12,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 4,
+    "planFailures": 4,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100021,
+    "success": true,
+    "time": 15.23,
+    "finalDistance": 42,
+    "collisions": 1,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100022,
+    "success": true,
+    "time": 10.98,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100023,
+    "success": true,
+    "time": 11.65,
+    "finalDistance": 42,
+    "collisions": 1,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100024,
+    "success": true,
+    "time": 9.57,
+    "finalDistance": 41,
+    "collisions": 5,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100025,
+    "success": true,
+    "time": 15.45,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 1,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100026,
+    "success": true,
+    "time": 23.98,
+    "finalDistance": 42,
+    "collisions": 4,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100027,
+    "success": true,
+    "time": 19.47,
+    "finalDistance": 42,
+    "collisions": 8,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2100028,
+    "success": true,
+    "time": 12.02,
+    "finalDistance": 42,
+    "collisions": 1,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2100029,
+    "success": true,
+    "time": 16.73,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 1,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   }
+  ]
+ },
+ "nivel4": {
+  "seeds": "2400000..2400009",
+  "etapa7": {
+   "n": 10,
+   "successes": 10,
+   "successRate": 1,
+   "ic95": [
+    0.7225,
+    1
+   ],
+   "meanTime": 16.7,
+   "meanFinalDistance": 42,
+   "meanReplans": 0.2,
+   "planFailures": 0,
+   "failSeeds": []
+  },
+  "etapa6Cenario3": {
+   "n": 10,
+   "successes": 10,
+   "successRate": 1,
+   "ic95": [
+    0.7225,
+    1
+   ],
+   "meanTime": 16.83,
+   "meanFinalDistance": 41,
+   "meanReplans": 0.2,
+   "planFailures": 0,
+   "failSeeds": []
+  },
+  "baselineV2Cenario2Invalidado": {
+   "n": 50,
+   "successes": 4,
+   "successRate": 0.08,
+   "nota": "destino slot corredor, nao entrada da rua"
+  },
+  "episodiosPlanejador": [
+   {
+    "seed": 2400000,
+    "destTile": [
+     11,
+     25
+    ],
+    "initDistance": 744,
+    "success": true,
+    "time": 12.6,
+    "finalDistance": 42,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400001,
+    "destTile": [
+     13,
+     42
+    ],
+    "initDistance": 752,
+    "success": true,
+    "time": 14,
+    "finalDistance": 41,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400002,
+    "destTile": [
+     11,
+     25
+    ],
+    "initDistance": 881,
+    "success": true,
+    "time": 15.3,
+    "finalDistance": 41,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400003,
+    "destTile": [
+     13,
+     42
+    ],
+    "initDistance": 899,
+    "success": true,
+    "time": 18.3,
+    "finalDistance": 42,
+    "collisions": 4,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400004,
+    "destTile": [
+     11,
+     25
+    ],
+    "initDistance": 960,
+    "success": true,
+    "time": 25.7,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2400005,
+    "destTile": [
+     13,
+     42
+    ],
+    "initDistance": 882,
+    "success": true,
+    "time": 17,
+    "finalDistance": 41,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400006,
+    "destTile": [
+     11,
+     25
+    ],
+    "initDistance": 736,
+    "success": true,
+    "time": 14.2,
+    "finalDistance": 41,
+    "collisions": 4,
+    "stuck": 0,
+    "repositions": 1,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400007,
+    "destTile": [
+     13,
+     42
+    ],
+    "initDistance": 505,
+    "success": true,
+    "time": 23.3,
+    "finalDistance": 42,
+    "collisions": 10,
+    "stuck": 0,
+    "repositions": 2,
+    "replans": 1,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 1
+   },
+   {
+    "seed": 2400008,
+    "destTile": [
+     11,
+     25
+    ],
+    "initDistance": 841,
+    "success": true,
+    "time": 16.3,
+    "finalDistance": 42,
+    "collisions": 2,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   },
+   {
+    "seed": 2400009,
+    "destTile": [
+     13,
+     42
+    ],
+    "initDistance": 537,
+    "success": true,
+    "time": 10.3,
+    "finalDistance": 41,
+    "collisions": 0,
+    "stuck": 0,
+    "repositions": 0,
+    "replans": 0,
+    "planFailures": 0,
+    "navigations": 0,
+    "recoveries": 0
+   }
+  ]
+ },
+ "determinismo10eps": true
+}

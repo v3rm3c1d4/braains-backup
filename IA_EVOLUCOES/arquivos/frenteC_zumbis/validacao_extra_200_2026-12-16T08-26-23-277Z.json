@@ -1,0 +1,52 @@
+{
+ "seedsPerScenario": 200,
+ "seedBase": 500000,
+ "prevBest": {
+  "overall": {
+   "interceptRate": 0.685,
+   "meanTime": 37.14,
+   "meanStuck": 1.5,
+   "meanOsc": 0,
+   "reward": 583.3
+  },
+  "per": {
+   "1": {
+    "interceptRate": 0.495,
+    "meanTime": 45.46,
+    "meanStuck": 1,
+    "meanOsc": 0
+   },
+   "2": {
+    "interceptRate": 0.875,
+    "meanTime": 28.82,
+    "meanStuck": 2,
+    "meanOsc": 0
+   }
+  }
+ },
+ "newBest": {
+  "overall": {
+   "interceptRate": 0.752,
+   "meanTime": 35.8,
+   "meanStuck": 1.89,
+   "meanOsc": 0,
+   "reward": 737.3
+  },
+  "per": {
+   "1": {
+    "interceptRate": 0.595,
+    "meanTime": 43.45,
+    "meanStuck": 1.09,
+    "meanOsc": 0
+   },
+   "2": {
+    "interceptRate": 0.91,
+    "meanTime": 28.14,
+    "meanStuck": 2.69,
+    "meanOsc": 0
+   }
+  }
+ },
+ "seconds": 65.2,
+ "epsPerSec": 12.27
+}

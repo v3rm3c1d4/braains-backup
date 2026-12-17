@@ -1,0 +1,369 @@
+{
+ "runAt": "2026-12-16T07:02:24.025Z",
+ "frente": "A-classificacao-17-falhas-nivel3",
+ "counts": {
+  "tempo/correcoes-perto-do-destino": 5,
+  "planejamento/navegacao-sem-progresso": 1,
+  "geometria-caixa-encostada-parede-obstaculo": 10,
+  "oscilacao/travamento-repetido": 1
+ },
+ "failures": [
+  {
+   "seed": 1130013,
+   "cat": "tempo/correcoes-perto-do-destino",
+   "finalDistance": 47,
+   "minDistance": 47,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 705,
+    "y": 444
+   },
+   "dest": {
+    "x": 708.572027317714,
+    "y": 490.59300497174263
+   },
+   "gapY": 418,
+   "collisions": 9,
+   "stuck": 4,
+   "repositions": 5,
+   "wasted": 2148
+  },
+  {
+   "seed": 1130017,
+   "cat": "planejamento/navegacao-sem-progresso",
+   "finalDistance": 571,
+   "minDistance": 552,
+   "crossedGap": false,
+   "nearWall": false,
+   "boxFinal": {
+    "x": 206,
+    "y": 162
+   },
+   "dest": {
+    "x": 763.802095616702,
+    "y": 284.7584941238165
+   },
+   "gapY": 242,
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "wasted": 10
+  },
+  {
+   "seed": 1130022,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 196,
+   "minDistance": 196,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 489,
+    "y": 338
+   },
+   "dest": {
+    "x": 650.2970188832842,
+    "y": 226.830254602246
+   },
+   "gapY": 295,
+   "collisions": 1,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 297
+  },
+  {
+   "seed": 1130025,
+   "cat": "tempo/correcoes-perto-do-destino",
+   "finalDistance": 58,
+   "minDistance": 58,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 669,
+    "y": 426
+   },
+   "dest": {
+    "x": 661.2804224924184,
+    "y": 484.2074208892882
+   },
+   "gapY": 450,
+   "collisions": 8,
+   "stuck": 1,
+   "repositions": 7,
+   "wasted": 1885
+  },
+  {
+   "seed": 1130102,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 250,
+   "minDistance": 250,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 487,
+    "y": 345
+   },
+   "dest": {
+    "x": 667.8769038734026,
+    "y": 173.4982660319656
+   },
+   "gapY": 303,
+   "collisions": 1,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 870
+  },
+  {
+   "seed": 1130109,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 201,
+   "minDistance": 201,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 546,
+    "y": 451
+   },
+   "dest": {
+    "x": 747.1382723166607,
+    "y": 452.0584486005828
+   },
+   "gapY": 434,
+   "collisions": 6,
+   "stuck": 5,
+   "repositions": 5,
+   "wasted": 3144
+  },
+  {
+   "seed": 1130114,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 313,
+   "minDistance": 257,
+   "crossedGap": false,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 422,
+    "y": 283
+   },
+   "dest": {
+    "x": 692.1337418584153,
+    "y": 440.86946863215417
+   },
+   "gapY": 330,
+   "collisions": 6,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 1270
+  },
+  {
+   "seed": 1130138,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 184,
+   "minDistance": 184,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 569,
+    "y": 457
+   },
+   "dest": {
+    "x": 752.3388241045177,
+    "y": 476.6364636225626
+   },
+   "gapY": 463,
+   "collisions": 8,
+   "stuck": 3,
+   "repositions": 3,
+   "wasted": 2635
+  },
+  {
+   "seed": 1130139,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 267,
+   "minDistance": 214,
+   "crossedGap": false,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 425,
+    "y": 225
+   },
+   "dest": {
+    "x": 643.4965679049492,
+    "y": 378.4313261602074
+   },
+   "gapY": 272,
+   "collisions": 3,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 1445
+  },
+  {
+   "seed": 1130140,
+   "cat": "tempo/correcoes-perto-do-destino",
+   "finalDistance": 74,
+   "minDistance": 74,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 702,
+    "y": 446
+   },
+   "dest": {
+    "x": 701.7721839225851,
+    "y": 520.6029098015279
+   },
+   "gapY": 422,
+   "collisions": 13,
+   "stuck": 4,
+   "repositions": 9,
+   "wasted": 2877
+  },
+  {
+   "seed": 1130186,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 92,
+   "minDistance": 92,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 560,
+    "y": 433
+   },
+   "dest": {
+    "x": 642.1328268456273,
+    "y": 391.54727757908404
+   },
+   "gapY": 464,
+   "collisions": 2,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 1412
+  },
+  {
+   "seed": 1130192,
+   "cat": "tempo/correcoes-perto-do-destino",
+   "finalDistance": 59,
+   "minDistance": 59,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 644,
+    "y": 406
+   },
+   "dest": {
+    "x": 644.704794450663,
+    "y": 465.24982316885144
+   },
+   "gapY": 346,
+   "collisions": 7,
+   "stuck": 5,
+   "repositions": 6,
+   "wasted": 2531
+  },
+  {
+   "seed": 1130196,
+   "cat": "tempo/correcoes-perto-do-destino",
+   "finalDistance": 46,
+   "minDistance": 45,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 661,
+    "y": 477
+   },
+   "dest": {
+    "x": 665.1718794927001,
+    "y": 522.0684837270528
+   },
+   "gapY": 420,
+   "collisions": 9,
+   "stuck": 4,
+   "repositions": 5,
+   "wasted": 2156
+  },
+  {
+   "seed": 1130211,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 234,
+   "minDistance": 183,
+   "crossedGap": true,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 490,
+    "y": 221
+   },
+   "dest": {
+    "x": 644.1287517175078,
+    "y": 396.80866052396595
+   },
+   "gapY": 344,
+   "collisions": 6,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 1504
+  },
+  {
+   "seed": 1130246,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 411,
+   "minDistance": 410,
+   "crossedGap": false,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 249,
+    "y": 180
+   },
+   "dest": {
+    "x": 647.4839816661552,
+    "y": 280.35164047032595
+   },
+   "gapY": 180,
+   "collisions": 8,
+   "stuck": 7,
+   "repositions": 7,
+   "wasted": 3069
+  },
+  {
+   "seed": 1130288,
+   "cat": "oscilacao/travamento-repetido",
+   "finalDistance": 96,
+   "minDistance": 96,
+   "crossedGap": true,
+   "nearWall": false,
+   "boxFinal": {
+    "x": 736,
+    "y": 454
+   },
+   "dest": {
+    "x": 747.177741616033,
+    "y": 550
+   },
+   "gapY": 448,
+   "collisions": 9,
+   "stuck": 3,
+   "repositions": 3,
+   "wasted": 2691
+  },
+  {
+   "seed": 1130291,
+   "cat": "geometria-caixa-encostada-parede-obstaculo",
+   "finalDistance": 314,
+   "minDistance": 253,
+   "crossedGap": false,
+   "nearWall": true,
+   "boxFinal": {
+    "x": 420,
+    "y": 339
+   },
+   "dest": {
+    "x": 699.2983862850815,
+    "y": 481.10050052404404
+   },
+   "gapY": 386,
+   "collisions": 3,
+   "stuck": 1,
+   "repositions": 1,
+   "wasted": 1080
+  }
+ ]
+}

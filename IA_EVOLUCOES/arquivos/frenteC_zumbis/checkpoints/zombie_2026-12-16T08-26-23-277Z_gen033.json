@@ -1,0 +1,59 @@
+{
+ "runId": "2026-12-16T08-26-23-277Z",
+ "generation": 33,
+ "params": {
+  "repath": 0.8383393148614036,
+  "lookahead": 1.30048835750007,
+  "lead": 1.155869992200974,
+  "turnRate": 2.9172897106088858,
+  "commit": 3.3011659160078217,
+  "stuckWin": 2.594671349483245,
+  "stuckDist": 60,
+  "sidestep": 1.3882850846669519,
+  "separation": 13.311768517989872,
+  "flank": 60.606318891510206,
+  "directDist": 303.29821214118886
+ },
+ "fitness": 1415.6,
+ "trainOverall": {
+  "interceptRate": 0.8,
+  "meanTime": 32.9,
+  "meanStuck": 1.54,
+  "meanOsc": 0,
+  "reward": 832.6
+ },
+ "trainPer": {
+  "1": {
+   "interceptRate": 0.6,
+   "meanTime": 44.2,
+   "meanStuck": 1.84,
+   "meanOsc": 0
+  },
+  "2": {
+   "interceptRate": 1,
+   "meanTime": 21.6,
+   "meanStuck": 1.24,
+   "meanOsc": 0
+  }
+ },
+ "trainSeeds": {
+  "1": [
+   110165,
+   110166,
+   110167,
+   110168,
+   110169
+  ],
+  "2": [
+   120165,
+   120166,
+   120167,
+   120168,
+   120169
+  ]
+ },
+ "pop": 80,
+ "workers": 2,
+ "createdAt": "2026-12-16T08:50:35.861Z",
+ "sha256": "088afb398b7742e89e96d751a7d7ab03de8ba92ebef9b6f93427842b198dd5c4"
+}

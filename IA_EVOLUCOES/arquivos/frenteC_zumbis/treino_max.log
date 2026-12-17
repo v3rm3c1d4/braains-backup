@@ -1,0 +1,174 @@
+run 2026-12-16T08-26-23-277Z pop=80 workers=2 seeds/ind=10 budget=1680s genCap=160
+gen 0 fit 1895 intercept 90% (1z 80% 3z 100%) stuck 0.85s | 800 eps 37.8s 21.2 eps/s | total 800 eps 21.2 eps/s elapsed 38s
+gen 1 fit 1389 intercept 80% (1z 60% 3z 100%) stuck 1.75s | 800 eps 125.4s 6.4 eps/s | total 1600 eps 9.8 eps/s elapsed 163s
+gen 2 fit 2037 intercept 100% (1z 100% 3z 100%) stuck 2.01s | 800 eps 48.1s 16.6 eps/s | total 2400 eps 11.4 eps/s elapsed 211s
+gen 3 fit 718 intercept 70% (1z 40% 3z 100%) stuck 3.59s | 800 eps 31.1s 25.7 eps/s | total 3200 eps 13.2 eps/s elapsed 242s
+gen 4 fit 1753 intercept 90% (1z 80% 3z 100%) stuck 1.18s | 800 eps 28.6s 28.0 eps/s | total 4000 eps 14.8 eps/s elapsed 271s
+gen 5 fit 1145 intercept 70% (1z 60% 3z 80%) stuck 3.24s | 800 eps 106.6s 7.5 eps/s | total 4800 eps 12.7 eps/s elapsed 378s
+gen 6 fit 1356 intercept 80% (1z 80% 3z 80%) stuck 1.31s | 800 eps 64.7s 12.4 eps/s | total 5600 eps 12.7 eps/s elapsed 442s
+gen 7 fit 2247 intercept 100% (1z 100% 3z 100%) stuck 0.45s | 800 eps 55.3s 14.5 eps/s | total 6400 eps 12.9 eps/s elapsed 498s
+gen 8 fit 1515 intercept 80% (1z 80% 3z 80%) stuck 2.31s | 800 eps 49.8s 16.1 eps/s | total 7200 eps 13.2 eps/s elapsed 547s
+gen 9 fit 1177 intercept 70% (1z 40% 3z 100%) stuck 2.17s | 800 eps 13.3s 60.1 eps/s | total 8000 eps 14.3 eps/s elapsed 561s
+gen 10 fit 2150 intercept 100% (1z 100% 3z 100%) stuck 0.71s | 800 eps 25.0s 32.0 eps/s | total 8800 eps 15.0 eps/s elapsed 586s
+gen 11 fit 1387 intercept 80% (1z 60% 3z 100%) stuck 1.67s | 800 eps 40.2s 19.9 eps/s | total 9600 eps 15.3 eps/s elapsed 626s
+gen 12 fit 1443 intercept 90% (1z 80% 3z 100%) stuck 3.49s | 800 eps 36.6s 21.8 eps/s | total 10400 eps 15.7 eps/s elapsed 663s
+gen 13 fit 1597 intercept 80% (1z 80% 3z 80%) stuck 1.46s | 800 eps 73.8s 10.8 eps/s | total 11200 eps 15.2 eps/s elapsed 736s
+gen 14 fit 1663 intercept 90% (1z 80% 3z 100%) stuck 1.88s | 800 eps 16.6s 48.3 eps/s | total 12000 eps 15.9 eps/s elapsed 753s
+gen 15 fit 1417 intercept 80% (1z 80% 3z 80%) stuck 2.94s | 800 eps 57.8s 13.8 eps/s | total 12800 eps 15.8 eps/s elapsed 811s
+gen 16 fit 1867 intercept 90% (1z 80% 3z 100%) stuck 1.13s | 800 eps 63.3s 12.6 eps/s | total 13600 eps 15.6 eps/s elapsed 874s
+gen 17 fit 1261 intercept 80% (1z 60% 3z 100%) stuck 1.62s | 800 eps 36.1s 22.2 eps/s | total 14400 eps 15.8 eps/s elapsed 910s
+gen 18 fit 1986 intercept 100% (1z 100% 3z 100%) stuck 2.08s | 800 eps 20.5s 39.0 eps/s | total 15200 eps 16.3 eps/s elapsed 931s
+gen 19 fit 2170 intercept 100% (1z 100% 3z 100%) stuck 0.99s | 800 eps 36.4s 22.0 eps/s | total 16000 eps 16.5 eps/s elapsed 967s
+gen 20 fit 1763 intercept 90% (1z 80% 3z 100%) stuck 1.59s | 800 eps 16.1s 49.6 eps/s | total 16800 eps 17.1 eps/s elapsed 983s
+gen 21 fit 1010 intercept 70% (1z 60% 3z 80%) stuck 2.03s | 800 eps 104.1s 7.7 eps/s | total 17600 eps 16.2 eps/s elapsed 1087s
+gen 22 fit 2131 intercept 100% (1z 100% 3z 100%) stuck 1.05s | 800 eps 20.2s 39.6 eps/s | total 18400 eps 16.6 eps/s elapsed 1108s
+gen 23 fit 1012 intercept 70% (1z 60% 3z 80%) stuck 1.74s | 800 eps 51.2s 15.6 eps/s | total 19200 eps 16.6 eps/s elapsed 1159s
+gen 24 fit 944 intercept 70% (1z 40% 3z 100%) stuck 1.08s | 800 eps 75.4s 10.6 eps/s | total 20000 eps 16.2 eps/s elapsed 1234s
+gen 25 fit 2190 intercept 100% (1z 100% 3z 100%) stuck 0.87s | 800 eps 26.8s 29.9 eps/s | total 20800 eps 16.5 eps/s elapsed 1261s
+gen 26 fit 1497 intercept 80% (1z 60% 3z 100%) stuck 1.23s | 800 eps 23.3s 34.4 eps/s | total 21600 eps 16.8 eps/s elapsed 1284s
+gen 27 fit 2246 intercept 100% (1z 100% 3z 100%) stuck 0.34s | 800 eps 9.4s 84.9 eps/s | total 22400 eps 17.3 eps/s elapsed 1294s
+gen 28 fit 929 intercept 70% (1z 40% 3z 100%) stuck 1.39s | 800 eps 21.6s 37.0 eps/s | total 23200 eps 17.6 eps/s elapsed 1315s
+gen 29 fit 2165 intercept 100% (1z 100% 3z 100%) stuck 0.69s | 800 eps 31.3s 25.5 eps/s | total 24000 eps 17.8 eps/s elapsed 1347s
+gen 30 fit 1792 intercept 90% (1z 80% 3z 100%) stuck 1.42s | 800 eps 51.0s 15.7 eps/s | total 24800 eps 17.7 eps/s elapsed 1398s
+gen 31 fit 1339 intercept 80% (1z 60% 3z 100%) stuck 2.21s | 800 eps 13.8s 57.9 eps/s | total 25600 eps 18.1 eps/s elapsed 1411s
+gen 32 fit 1801 intercept 90% (1z 80% 3z 100%) stuck 1.1s | 800 eps 28.4s 28.2 eps/s | total 26400 eps 18.3 eps/s elapsed 1440s
+gen 33 fit 1416 intercept 80% (1z 60% 3z 100%) stuck 1.54s | 800 eps 12.8s 62.7 eps/s | total 27200 eps 18.7 eps/s elapsed 1453s
+gen 34 fit 1830 intercept 90% (1z 80% 3z 100%) stuck 1.08s | 800 eps 15.2s 52.6 eps/s | total 28000 eps 19.1 eps/s elapsed 1468s
+gen 35 fit 1044 intercept 70% (1z 40% 3z 100%) stuck 2.03s | 800 eps 38.7s 20.7 eps/s | total 28800 eps 19.1 eps/s elapsed 1507s
+gen 36 fit 1109 intercept 70% (1z 60% 3z 80%) stuck 1.74s | 800 eps 54.1s 14.8 eps/s | total 29600 eps 19.0 eps/s elapsed 1561s
+gen 37 fit 1823 intercept 90% (1z 80% 3z 100%) stuck 0.59s | 800 eps 15.0s 53.4 eps/s | total 30400 eps 19.3 eps/s elapsed 1576s
+gen 38 fit 1896 intercept 90% (1z 100% 3z 80%) stuck 1.63s | 800 eps 66.7s 12.0 eps/s | total 31200 eps 19.0 eps/s elapsed 1642s
+gen 39 fit 1395 intercept 80% (1z 60% 3z 100%) stuck 2.34s | 800 eps 73.1s 10.9 eps/s | total 32000 eps 18.7 eps/s elapsed 1715s
+treino fim: 40 gerações, 32000 eps, 1715s, 18.65 eps/s
+seleção: 11 candidatos x80 eps=880 em 22.9s (38.4 eps/s) vencedor idx=0 fit=1264 intercept=77.5% (prevBest fit=1047)
+FINAL {
+ "runId": "2026-12-16T08-26-23-277Z",
+ "pop": 80,
+ "generations": 40,
+ "workers": 2,
+ "seedsPerIndividual": 10,
+ "episodesTrain": 32000,
+ "trainSeconds": 1715.5,
+ "throughputEpsPerSec": 18.65,
+ "selection": {
+  "candidates": 11,
+  "episodes": 880,
+  "winnerIndex": 0,
+  "winnerFitness": 1264,
+  "winnerOverall": {
+   "interceptRate": 0.775,
+   "meanTime": 35.19,
+   "meanStuck": 2.32,
+   "meanOsc": 0,
+   "reward": 727.5
+  },
+  "prevBestFitness": 1046.5
+ },
+ "validationSeedsPerScenario": 100,
+ "validationEpisodes": 600,
+ "validationSeconds": 19.2,
+ "validationEpsPerSec": 31.23,
+ "validation": {
+  "baselineDefaults": {
+   "overall": {
+    "interceptRate": 0.58,
+    "meanTime": 40.91,
+    "meanStuck": 8.34,
+    "meanOsc": 0,
+    "reward": 52.6
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.38,
+     "meanTime": 48.49,
+     "meanStuck": 5.27,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.78,
+     "meanTime": 33.32,
+     "meanStuck": 11.41,
+     "meanOsc": 0
+    }
+   }
+  },
+  "prevBest": {
+   "overall": {
+    "interceptRate": 0.77,
+    "meanTime": 34.89,
+    "meanStuck": 1.59,
+    "meanOsc": 0,
+    "reward": 732.5
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.66,
+     "meanTime": 40.79,
+     "meanStuck": 0.91,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.88,
+     "meanTime": 28.98,
+     "meanStuck": 2.27,
+     "meanOsc": 0
+    }
+   }
+  },
+  "newBest": {
+   "overall": {
+    "interceptRate": 0.78,
+    "meanTime": 35.1,
+    "meanStuck": 2.18,
+    "meanOsc": 0,
+    "reward": 748.5
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.64,
+     "meanTime": 42.06,
+     "meanStuck": 1.55,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.92,
+     "meanTime": 28.14,
+     "meanStuck": 2.81,
+     "meanOsc": 0
+    }
+   }
+  }
+ },
+ "bestParams": {
+  "repath": 0.934496812813303,
+  "lookahead": 1,
+  "lead": 1.2275646544886196,
+  "turnRate": 3.6426866625837744,
+  "commit": 3.4601773474575444,
+  "stuckWin": 1.6860947865761617,
+  "stuckDist": 40.61316035975463,
+  "sidestep": 1.0799993424200762,
+  "separation": 34.68167086926458,
+  "flank": 125.05967179541007,
+  "directDist": 592.7719178412278
+ },
+ "prevBestParams": {
+  "repath": 0.882174025143674,
+  "lookahead": 1.0537229611553873,
+  "lead": 1.2680004311335231,
+  "turnRate": 4.011707226072904,
+  "commit": 3.21140098702606,
+  "stuckWin": 1.5830833813419474,
+  "stuckDist": 44.65117081809857,
+  "sidestep": 1.0810112465018231,
+  "separation": 29.731352849810246,
+  "flank": 190.44657927272573,
+  "directDist": 600
+ },
+ "speeds": {
+  "zombie": 145,
+  "king": 155,
+  "human": 140
+ },
+ "note": "validação inédita 400000+; treino 100000+ rotativo; seleção 300000+"
+}

@@ -1,0 +1,131 @@
+{
+ "runId": "2026-12-16T08-26-23-277Z",
+ "pop": 80,
+ "generations": 40,
+ "workers": 2,
+ "seedsPerIndividual": 10,
+ "episodesTrain": 32000,
+ "trainSeconds": 1715.5,
+ "throughputEpsPerSec": 18.65,
+ "selection": {
+  "candidates": 11,
+  "episodes": 880,
+  "winnerIndex": 0,
+  "winnerFitness": 1264,
+  "winnerOverall": {
+   "interceptRate": 0.775,
+   "meanTime": 35.19,
+   "meanStuck": 2.32,
+   "meanOsc": 0,
+   "reward": 727.5
+  },
+  "prevBestFitness": 1046.5
+ },
+ "validationSeedsPerScenario": 100,
+ "validationEpisodes": 600,
+ "validationSeconds": 19.2,
+ "validationEpsPerSec": 31.23,
+ "validation": {
+  "baselineDefaults": {
+   "overall": {
+    "interceptRate": 0.58,
+    "meanTime": 40.91,
+    "meanStuck": 8.34,
+    "meanOsc": 0,
+    "reward": 52.6
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.38,
+     "meanTime": 48.49,
+     "meanStuck": 5.27,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.78,
+     "meanTime": 33.32,
+     "meanStuck": 11.41,
+     "meanOsc": 0
+    }
+   }
+  },
+  "prevBest": {
+   "overall": {
+    "interceptRate": 0.77,
+    "meanTime": 34.89,
+    "meanStuck": 1.59,
+    "meanOsc": 0,
+    "reward": 732.5
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.66,
+     "meanTime": 40.79,
+     "meanStuck": 0.91,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.88,
+     "meanTime": 28.98,
+     "meanStuck": 2.27,
+     "meanOsc": 0
+    }
+   }
+  },
+  "newBest": {
+   "overall": {
+    "interceptRate": 0.78,
+    "meanTime": 35.1,
+    "meanStuck": 2.18,
+    "meanOsc": 0,
+    "reward": 748.5
+   },
+   "per": {
+    "1": {
+     "interceptRate": 0.64,
+     "meanTime": 42.06,
+     "meanStuck": 1.55,
+     "meanOsc": 0
+    },
+    "2": {
+     "interceptRate": 0.92,
+     "meanTime": 28.14,
+     "meanStuck": 2.81,
+     "meanOsc": 0
+    }
+   }
+  }
+ },
+ "bestParams": {
+  "repath": 0.934496812813303,
+  "lookahead": 1,
+  "lead": 1.2275646544886196,
+  "turnRate": 3.6426866625837744,
+  "commit": 3.4601773474575444,
+  "stuckWin": 1.6860947865761617,
+  "stuckDist": 40.61316035975463,
+  "sidestep": 1.0799993424200762,
+  "separation": 34.68167086926458,
+  "flank": 125.05967179541007,
+  "directDist": 592.7719178412278
+ },
+ "prevBestParams": {
+  "repath": 0.882174025143674,
+  "lookahead": 1.0537229611553873,
+  "lead": 1.2680004311335231,
+  "turnRate": 4.011707226072904,
+  "commit": 3.21140098702606,
+  "stuckWin": 1.5830833813419474,
+  "stuckDist": 44.65117081809857,
+  "sidestep": 1.0810112465018231,
+  "separation": 29.731352849810246,
+  "flank": 190.44657927272573,
+  "directDist": 600
+ },
+ "speeds": {
+  "zombie": 145,
+  "king": 155,
+  "human": 140
+ },
+ "note": "validação inédita 400000+; treino 100000+ rotativo; seleção 300000+"
+}

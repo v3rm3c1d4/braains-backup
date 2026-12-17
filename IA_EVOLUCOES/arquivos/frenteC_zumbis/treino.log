@@ -1,0 +1,97 @@
+baseline val {"interceptRate":0.487,"meanTime":44.75,"meanStuck":8.57,"meanOsc":0,"reward":-208.7}
+gen 0 fit 1407 intercept 90% stuck 3.1s
+gen 1 fit 1413 intercept 90% stuck 2.98s
+gen 2 fit 1413 intercept 90% stuck 2.98s
+gen 3 fit 1413 intercept 90% stuck 2.98s
+gen 4 fit 1423 intercept 90% stuck 2.91s
+gen 5 fit 1433 intercept 90% stuck 1.92s
+gen 6 fit 1433 intercept 90% stuck 1.92s
+gen 7 fit 1446 intercept 90% stuck 1.64s
+gen 8 fit 1446 intercept 90% stuck 1.64s
+gen 9 fit 1446 intercept 90% stuck 1.64s
+gen 10 fit 1446 intercept 90% stuck 1.64s
+gen 11 fit 1450 intercept 90% stuck 1.23s
+gen 12 fit 1450 intercept 90% stuck 1.23s
+gen 13 fit 1450 intercept 90% stuck 1.23s
+gen 14 fit 1450 intercept 90% stuck 1.23s
+gen 15 fit 1450 intercept 90% stuck 1.23s
+gen 16 fit 1450 intercept 90% stuck 1.23s
+gen 17 fit 1454 intercept 90% stuck 1.04s
+gen 18 fit 1454 intercept 90% stuck 1.04s
+gen 19 fit 1454 intercept 90% stuck 1.04s
+gen 20 fit 1454 intercept 90% stuck 1.04s
+gen 21 fit 1454 intercept 90% stuck 1.04s
+gen 22 fit 1454 intercept 90% stuck 1.04s
+gen 23 fit 1454 intercept 90% stuck 1.04s
+gen 24 fit 1454 intercept 90% stuck 1.04s
+gen 25 fit 1454 intercept 90% stuck 1.04s
+gen 26 fit 1460 intercept 90% stuck 0.93s
+gen 27 fit 1460 intercept 90% stuck 0.93s
+gen 28 fit 1460 intercept 90% stuck 0.93s
+gen 29 fit 1460 intercept 90% stuck 0.93s
+gen 30 fit 1460 intercept 90% stuck 0.93s
+gen 31 fit 1460 intercept 90% stuck 0.93s
+gen 32 fit 1460 intercept 90% stuck 0.93s
+gen 33 fit 1460 intercept 90% stuck 0.93s
+gen 34 fit 1460 intercept 90% stuck 0.93s
+FINAL {
+ "runId": "2026-12-16T07-36-14-664Z",
+ "pop": 24,
+ "generations": 35,
+ "episodesTrain": 8400,
+ "baselineVal": {
+  "interceptRate": 0.487,
+  "meanTime": 44.75,
+  "meanStuck": 8.57,
+  "meanOsc": 0,
+  "reward": -208.7
+ },
+ "baselinePer": {
+  "1": {
+   "interceptRate": 0.2,
+   "meanTime": 55.76,
+   "meanStuck": 5.61,
+   "meanOsc": 0
+  },
+  "2": {
+   "interceptRate": 0.775,
+   "meanTime": 33.76,
+   "meanStuck": 11.54,
+   "meanOsc": 0
+  }
+ },
+ "trainedVal": {
+  "interceptRate": 0.625,
+  "meanTime": 39.05,
+  "meanStuck": 1.25,
+  "meanOsc": 0,
+  "reward": 507.6
+ },
+ "trainedPer": {
+  "1": {
+   "interceptRate": 0.375,
+   "meanTime": 48.99,
+   "meanStuck": 0.76,
+   "meanOsc": 0
+  },
+  "2": {
+   "interceptRate": 0.875,
+   "meanTime": 29.11,
+   "meanStuck": 1.74,
+   "meanOsc": 0
+  }
+ },
+ "bestParams": {
+  "repath": 0.882174025143674,
+  "lookahead": 1.0537229611553873,
+  "lead": 1.2680004311335231,
+  "turnRate": 4.011707226072904,
+  "commit": 3.21140098702606,
+  "stuckWin": 1.5830833813419474,
+  "stuckDist": 44.65117081809857,
+  "sidestep": 1.0810112465018231,
+  "separation": 29.731352849810246,
+  "flank": 190.44657927272573,
+  "directDist": 600
+ }
+}

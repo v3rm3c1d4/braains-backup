@@ -1,0 +1,260 @@
+{
+ "runId": "2026-12-16T06-32-06-362Z",
+ "pop": 36,
+ "generations": 45,
+ "trainSeeds": {
+  "1": [
+   1100,
+   1101,
+   1102,
+   1103,
+   1104,
+   1105,
+   1106,
+   1107,
+   1108,
+   1109
+  ],
+  "2": [
+   1200,
+   1201,
+   1202,
+   1203,
+   1204,
+   1205,
+   1206,
+   1207,
+   1208,
+   1209
+  ],
+  "3": [
+   1300,
+   1301,
+   1302,
+   1303,
+   1304,
+   1305,
+   1306,
+   1307,
+   1308,
+   1309
+  ]
+ },
+ "validationSeeds": {
+  "1": [
+   9100,
+   9101,
+   9102,
+   9103,
+   9104,
+   9105,
+   9106,
+   9107,
+   9108,
+   9109,
+   9110,
+   9111,
+   9112,
+   9113,
+   9114,
+   9115,
+   9116,
+   9117,
+   9118,
+   9119
+  ],
+  "2": [
+   9200,
+   9201,
+   9202,
+   9203,
+   9204,
+   9205,
+   9206,
+   9207,
+   9208,
+   9209,
+   9210,
+   9211,
+   9212,
+   9213,
+   9214,
+   9215,
+   9216,
+   9217,
+   9218,
+   9219
+  ],
+  "3": [
+   9300,
+   9301,
+   9302,
+   9303,
+   9304,
+   9305,
+   9306,
+   9307,
+   9308,
+   9309,
+   9310,
+   9311,
+   9312,
+   9313,
+   9314,
+   9315,
+   9316,
+   9317,
+   9318,
+   9319
+  ]
+ },
+ "baseline": {
+  "params": {
+   "alignTol": 0.45,
+   "approachDist": 78,
+   "pushSpeed": 0.62,
+   "moveSpeed": 0.85,
+   "correctionGain": 0.8,
+   "repositionDist": 55,
+   "stuckTime": 2.2,
+   "orbitGain": 0.7,
+   "backoffTime": 0.6,
+   "sideBias": 0,
+   "waypointMargin": 25,
+   "slowNear": 110
+  },
+  "validation": {
+   "1": {
+    "n": 20,
+    "successRate": 0.75,
+    "meanTime": 13.66,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 1231.45,
+    "meanFinalDistance": 158.1,
+    "meanReward": 787.14
+   },
+   "2": {
+    "n": 20,
+    "successRate": 0.95,
+    "meanTime": 8.9,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 552.75,
+    "meanFinalDistance": 56.75,
+    "meanReward": 1347.16
+   },
+   "3": {
+    "n": 20,
+    "successRate": 0.7,
+    "meanTime": 18.67,
+    "meanCollisions": 2,
+    "meanStuck": 0.35,
+    "meanWasted": 1005.6,
+    "meanFinalDistance": 118.2,
+    "meanReward": 1271.56
+   }
+  },
+  "overall": {
+   "n": 60,
+   "successRate": 0.8,
+   "meanTime": 13.74,
+   "meanCollisions": 0.67,
+   "meanStuck": 0.12,
+   "meanWasted": 929.93,
+   "meanFinalDistance": 111.02,
+   "meanReward": 1135.29
+  }
+ },
+ "trained": {
+  "params": {
+   "alignTol": 0.6021923507617333,
+   "approachDist": 77.3687593588558,
+   "pushSpeed": 0.9969580650497228,
+   "moveSpeed": 0.9897680833473744,
+   "correctionGain": 2.913180853939932,
+   "repositionDist": 53.17499616019176,
+   "stuckTime": 3.0839875652489215,
+   "orbitGain": 0.9776073685605233,
+   "backoffTime": 0.1,
+   "sideBias": 0.5482722593778859,
+   "waypointMargin": 16.81299815969895,
+   "slowNear": 119.93090629700312
+  },
+  "validation": {
+   "1": {
+    "n": 20,
+    "successRate": 1,
+    "meanTime": 6.44,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 548.1,
+    "meanFinalDistance": 41.7,
+    "meanReward": 1332.97
+   },
+   "2": {
+    "n": 20,
+    "successRate": 1,
+    "meanTime": 7.49,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 634.35,
+    "meanFinalDistance": 41.65,
+    "meanReward": 1428.62
+   },
+   "3": {
+    "n": 20,
+    "successRate": 0.65,
+    "meanTime": 18.69,
+    "meanCollisions": 1.55,
+    "meanStuck": 1.85,
+    "meanWasted": 1113.65,
+    "meanFinalDistance": 139,
+    "meanReward": 1137.16
+   }
+  },
+  "overall": {
+   "n": 60,
+   "successRate": 0.883,
+   "meanTime": 10.87,
+   "meanCollisions": 0.52,
+   "meanStuck": 0.62,
+   "meanWasted": 765.37,
+   "meanFinalDistance": 74.12,
+   "meanReward": 1299.58
+  },
+  "train": {
+   "1": {
+    "n": 10,
+    "successRate": 1,
+    "meanTime": 5.88,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 498.1,
+    "meanFinalDistance": 41.5,
+    "meanReward": 1307.51
+   },
+   "2": {
+    "n": 10,
+    "successRate": 1,
+    "meanTime": 7.25,
+    "meanCollisions": 0,
+    "meanStuck": 0,
+    "meanWasted": 575.4,
+    "meanFinalDistance": 41.6,
+    "meanReward": 1502.08
+   },
+   "3": {
+    "n": 10,
+    "successRate": 1,
+    "meanTime": 10.36,
+    "meanCollisions": 0.6,
+    "meanStuck": 0,
+    "meanWasted": 726.7,
+    "meanFinalDistance": 41.7,
+    "meanReward": 1767.49
+   }
+  }
+ },
+ "checkpointFinal": "/home/hatch/workspace/projects/braains-io/etapa5/checkpoints/etapa5_2026-12-16T06-32-06-362Z_gen046.json"
+}

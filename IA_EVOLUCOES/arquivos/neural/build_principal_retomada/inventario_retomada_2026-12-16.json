@@ -1,0 +1,190 @@
+{
+ "gerado": "2026-12-16T19:00-03:00",
+ "decisao": "ChatGPT backup8: treino somente build principal braains-two-houses; lab/Space arquivados historico, nao autoridade; cenarios reais JSON2018; Joao aprovou build 18:59 e mandou recomecar sem descartar treinado",
+ "inventario": {
+  "v2_etapa5_checkpoints": {
+   "dir": "etapa5/checkpoints",
+   "arquivos": 565,
+   "bytes": 1079616
+  },
+  "coop2_checkpoints": {
+   "dir": "etapa5/coop2/checkpoints",
+   "arquivos": 16,
+   "bytes": 2774134
+  },
+  "zumbis_checkpoints": {
+   "dir": "frenteC_zumbis/checkpoints",
+   "arquivos": 77,
+   "bytes": 74024
+  },
+  "neural_ga_checkpoints": {
+   "dir": "neural/checkpoints",
+   "arquivos": 209,
+   "bytes": 2955429
+  },
+  "dagger_checkpoints": {
+   "dir": "neural/dagger/checkpoints",
+   "arquivos": 4,
+   "bytes": 120365
+  },
+  "geodesico_checkpoints": {
+   "dir": "neural/geodesico/checkpoints",
+   "arquivos": 3,
+   "bytes": 90369
+  },
+  "v6_dagger_real_checkpoints": {
+   "dir": "neural/dagger_real/checkpoints",
+   "arquivos": 14,
+   "bytes": 1868088
+  },
+  "v7_v9_checkpoints": {
+   "dir": "neural/v7_barricada/checkpoints",
+   "arquivos": 3,
+   "bytes": 473
+  },
+  "v8_camadas_coop": {
+   "dir": "neural/v8_camadas_coop",
+   "arquivos": 26,
+   "bytes": 5113708
+  },
+  "v11_motor": {
+   "dir": "neural/v11_motor_empurrao",
+   "arquivos": 4,
+   "bytes": 452146
+  },
+  "v12_moveis_grandes": {
+   "dir": "neural/v12_moveis_grandes",
+   "arquivos": 6,
+   "bytes": 466246
+  }
+ },
+ "total_arquivos_inventariados": 927,
+ "baselines_importados_copia_sem_sobrescrever": {
+  "v2_campeao_params": {
+   "origem": "etapa5/checkpoints/etapa5_max2_2026-12-16T07-49-13-172Z_gen061.json",
+   "copia_importada": "neural/build_principal_retomada/importados/v2_campeao_params__etapa5_max2_2026-12-16T07-49-13-172Z_gen061.json",
+   "bytes": 4774,
+   "sha256_origem": "c59182477f4ffcd3709aeab3e6533587992a2eb67def9d35c1d3ec7fba02f96d",
+   "sha256_copia": "c59182477f4ffcd3709aeab3e6533587992a2eb67def9d35c1d3ec7fba02f96d",
+   "identico": true
+  },
+  "v6_dagger_real_r2_genes6212": {
+   "origem": "neural/dagger_real/checkpoints/dagger_real_v6_r2_2026-12-16T09-47-42-807Z.json",
+   "copia_importada": "neural/build_principal_retomada/importados/v6_dagger_real_r2_genes6212__dagger_real_v6_r2_2026-12-16T09-47-42-807Z.json",
+   "bytes": 126949,
+   "sha256_origem": "a56e66b698b6a341c298b94eb299a3fca733925940bf29ca3de8430e2f5ebdf9",
+   "sha256_copia": "a56e66b698b6a341c298b94eb299a3fca733925940bf29ca3de8430e2f5ebdf9",
+   "identico": true
+  },
+  "v7_real_controlador": {
+   "origem": "neural/v7_barricada/v7_real.js",
+   "copia_importada": "neural/build_principal_retomada/importados/v7_real_controlador__v7_real.js",
+   "bytes": 12841,
+   "sha256_origem": "d11eeed88d010bf06a0b127da1bd26bb8f30b690024ecdf3027e071cf28afb5f",
+   "sha256_copia": "d11eeed88d010bf06a0b127da1bd26bb8f30b690024ecdf3027e071cf28afb5f",
+   "identico": true
+  },
+  "v8_real_camadas_coop": {
+   "origem": "neural/v8_camadas_coop/v8_real.js",
+   "copia_importada": "neural/build_principal_retomada/importados/v8_real_camadas_coop__v8_real.js",
+   "bytes": 27860,
+   "sha256_origem": "05b5907ebbee7589dbff10daac7af2775b6d5c27938629dd6245ba3beb45e515",
+   "sha256_copia": "05b5907ebbee7589dbff10daac7af2775b6d5c27938629dd6245ba3beb45e515",
+   "identico": true
+  },
+  "v9_quartos_reais": {
+   "origem": "neural/v7_barricada/v9_quartos_reais.js",
+   "copia_importada": "neural/build_principal_retomada/importados/v9_quartos_reais__v9_quartos_reais.js",
+   "bytes": 22066,
+   "sha256_origem": "b4ac3c7fd2d15c99274305be2a9e47414e0f93f81c99864e46c55e304e9e180d",
+   "sha256_copia": "b4ac3c7fd2d15c99274305be2a9e47414e0f93f81c99864e46c55e304e9e180d",
+   "identico": true
+  },
+  "v11_motor_empurrao": {
+   "origem": "neural/v11_motor_empurrao/v11_motor.js",
+   "copia_importada": "neural/build_principal_retomada/importados/v11_motor_empurrao__v11_motor.js",
+   "bytes": 24481,
+   "sha256_origem": "a91565418056b03f5adbba97bb99d3069cd84663b1cb3acfa1360a62a546f1a1",
+   "sha256_copia": "a91565418056b03f5adbba97bb99d3069cd84663b1cb3acfa1360a62a546f1a1",
+   "identico": true
+  },
+  "v12_motor_moveis_grandes": {
+   "origem": "neural/v12_moveis_grandes/v12_motor.js",
+   "copia_importada": "neural/build_principal_retomada/importados/v12_motor_moveis_grandes__v12_motor.js",
+   "bytes": 30677,
+   "sha256_origem": "c3fb8f7e38b1433bcf5a67b8d1bd424a0fc5aa16cdc91122ad3f830b597ae90e",
+   "sha256_copia": "c3fb8f7e38b1433bcf5a67b8d1bd424a0fc5aa16cdc91122ad3f830b597ae90e",
+   "identico": true
+  },
+  "detector_portas_gargalo": {
+   "origem": "neural/v7_barricada/detector_portas.js",
+   "copia_importada": "neural/build_principal_retomada/importados/detector_portas_gargalo__detector_portas.js",
+   "bytes": 4789,
+   "sha256_origem": "3e22456e5cdac05a566a035bfa369f4a67dc5ededeb6cc39d6b091a0dc47a219",
+   "sha256_copia": "3e22456e5cdac05a566a035bfa369f4a67dc5ededeb6cc39d6b091a0dc47a219",
+   "identico": true
+  },
+  "json_original_2018": {
+   "origem": "recuperados/originais_usuario/iogamemaker-20180712-api-game-client-5a7fd59b.json",
+   "copia_importada": "neural/build_principal_retomada/importados/json_original_2018__iogamemaker-20180712-api-game-client-5a7fd59b.json",
+   "bytes": 170346,
+   "sha256_origem": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e",
+   "sha256_copia": "24f13d695d67d2d30904fd7b778032ae15eafd17f63d673e753bc9946d5e362e",
+   "identico": true
+  }
+ },
+ "arquivados": {
+  "LAB_ARCHIVE": "etapa5/ + neural/ lab (historico preservado)",
+  "SPACE_ARCHIVE": "braains-treino-ia (historico, nao treino/validacao)",
+  "MAIN_CANONICAL": "braains-two-houses"
+ },
+ "historico_rotulado_nao_build_principal": {
+  "v11_quartos_reais_lab": "100 vs 50 v9 (200 pareado)",
+  "v12_movel_grande_lab": "100 vs 0 v11",
+  "v6_hierarquia_lab": "93.5/93.8/94.5"
+ },
+ "build_principal_medicao_construtor": "50 vs 41.7 anterior (teste construtor Space principal, portas centro vao) - amostra pequena, nao validacao oficial",
+ "verificacao_10_episodios": {
+  "status": "preparado, aguardando execucao ao vivo na build principal aprovada",
+  "criterio": "porta selada topologicamente E movel centro vao erro<=22px",
+  "portas_reais": [
+   [
+    8,
+    21
+   ],
+   [
+    23,
+    14
+   ],
+   [
+    29,
+    42
+   ],
+   [
+    14,
+    14
+   ]
+  ],
+  "seeds": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "registrar": [
+   "seed",
+   "quarto/porta",
+   "movel real id/tamanho",
+   "erro_centro_px",
+   "selou",
+   "tempo",
+   "falha"
+  ]
+ }
+}

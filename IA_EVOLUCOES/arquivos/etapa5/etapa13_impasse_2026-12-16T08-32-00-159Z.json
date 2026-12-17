@@ -1,0 +1,554 @@
+{
+ "etapa": 13,
+ "geradoEm": "2026-12-16T08:32:00.186Z",
+ "regra": "% sucesso atual vs anterior sempre; fisica intacta; checkpoints preservados",
+ "config": {
+  "sampleEvery": 3,
+  "windowSec": 3,
+  "graceSec": 2,
+  "cooldownSec": 2.5,
+  "wallStuckSec": 1.5,
+  "wallDispMax": 8,
+  "cmdSpeedMin": 50,
+  "wallNear": 28,
+  "oscWindowSec": 2,
+  "oscFlipsMin": 6,
+  "oscNetMax": 35,
+  "loopWindowSec": 2,
+  "loopDominance": 0.72,
+  "noProgressSec": 3,
+  "noProgressMinGain": 5,
+  "objectStuckSec": 2,
+  "objectDispMax": 4,
+  "contactDist": 78,
+  "exploreP0": 0.9,
+  "exploreDecay": 0.82,
+  "explorePMin": 0.15,
+  "exploreDurMin": 0.35,
+  "exploreDurMax": 0.9,
+  "exploreSpeedFrac": 0.85,
+  "validProbe": 48
+ },
+ "paramsCheckpoint": "etapa5_max2_2026-12-16T07-49-13-172Z_gen061.json",
+ "seeds": {
+  "base": 7700000,
+  "porNivel": 30,
+  "formula": "7700000+nivel*100000+i (ineditas, pareadas nos 3 bracos)"
+ },
+ "duracaoSec": 6.4,
+ "arms": {
+  "baseline": {
+   "overall": {
+    "n": 90,
+    "successes": 87,
+    "successPct": 96.67,
+    "meanTime": 10.48,
+    "meanCollisions": 0.79,
+    "meanStuck": 0.2,
+    "meanFinalDistance": 54.42,
+    "meanReward": 1449.35,
+    "meanFitnessExperimental": 1413.39,
+    "impasseEvents": 306,
+    "impasseByType": {
+     "WALL_STUCK": 23,
+     "OSCILLATION": 0,
+     "ACTION_LOOP": 37,
+     "NO_PROGRESS": 169,
+     "OBJECT_STUCK": 77
+    },
+    "meanWallStuckSec": 0.58,
+    "meanOscSec": 0,
+    "exploreExecuted": 0,
+    "exploreRecoveries": 0
+   },
+   "perLevel": {
+    "1": {
+     "n": 30,
+     "successes": 30,
+     "successPct": 100,
+     "meanTime": 7.95,
+     "meanCollisions": 0,
+     "meanStuck": 0,
+     "meanFinalDistance": 41.73,
+     "meanReward": 1315.77,
+     "meanFitnessExperimental": 1299.24,
+     "impasseEvents": 62,
+     "impasseByType": {
+      "WALL_STUCK": 0,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 0,
+      "NO_PROGRESS": 42,
+      "OBJECT_STUCK": 20
+     },
+     "meanWallStuckSec": 0,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    },
+    "2": {
+     "n": 30,
+     "successes": 30,
+     "successPct": 100,
+     "meanTime": 8.67,
+     "meanCollisions": 0,
+     "meanStuck": 0,
+     "meanFinalDistance": 41.63,
+     "meanReward": 1449.18,
+     "meanFitnessExperimental": 1432.65,
+     "impasseEvents": 62,
+     "impasseByType": {
+      "WALL_STUCK": 0,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 2,
+      "NO_PROGRESS": 44,
+      "OBJECT_STUCK": 16
+     },
+     "meanWallStuckSec": 0,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    },
+    "3": {
+     "n": 30,
+     "successes": 27,
+     "successPct": 90,
+     "meanTime": 14.84,
+     "meanCollisions": 2.37,
+     "meanStuck": 0.6,
+     "meanFinalDistance": 79.9,
+     "meanReward": 1583.08,
+     "meanFitnessExperimental": 1508.27,
+     "impasseEvents": 182,
+     "impasseByType": {
+      "WALL_STUCK": 23,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 35,
+      "NO_PROGRESS": 83,
+      "OBJECT_STUCK": 41
+     },
+     "meanWallStuckSec": 1.75,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    }
+   }
+  },
+  "detector": {
+   "overall": {
+    "n": 90,
+    "successes": 87,
+    "successPct": 96.67,
+    "meanTime": 10.48,
+    "meanCollisions": 0.79,
+    "meanStuck": 0.2,
+    "meanFinalDistance": 54.42,
+    "meanReward": 1449.35,
+    "meanFitnessExperimental": 1413.39,
+    "impasseEvents": 306,
+    "impasseByType": {
+     "WALL_STUCK": 23,
+     "OSCILLATION": 0,
+     "ACTION_LOOP": 37,
+     "NO_PROGRESS": 169,
+     "OBJECT_STUCK": 77
+    },
+    "meanWallStuckSec": 0.58,
+    "meanOscSec": 0,
+    "exploreExecuted": 0,
+    "exploreRecoveries": 0
+   },
+   "perLevel": {
+    "1": {
+     "n": 30,
+     "successes": 30,
+     "successPct": 100,
+     "meanTime": 7.95,
+     "meanCollisions": 0,
+     "meanStuck": 0,
+     "meanFinalDistance": 41.73,
+     "meanReward": 1315.77,
+     "meanFitnessExperimental": 1299.24,
+     "impasseEvents": 62,
+     "impasseByType": {
+      "WALL_STUCK": 0,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 0,
+      "NO_PROGRESS": 42,
+      "OBJECT_STUCK": 20
+     },
+     "meanWallStuckSec": 0,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    },
+    "2": {
+     "n": 30,
+     "successes": 30,
+     "successPct": 100,
+     "meanTime": 8.67,
+     "meanCollisions": 0,
+     "meanStuck": 0,
+     "meanFinalDistance": 41.63,
+     "meanReward": 1449.18,
+     "meanFitnessExperimental": 1432.65,
+     "impasseEvents": 62,
+     "impasseByType": {
+      "WALL_STUCK": 0,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 2,
+      "NO_PROGRESS": 44,
+      "OBJECT_STUCK": 16
+     },
+     "meanWallStuckSec": 0,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    },
+    "3": {
+     "n": 30,
+     "successes": 27,
+     "successPct": 90,
+     "meanTime": 14.84,
+     "meanCollisions": 2.37,
+     "meanStuck": 0.6,
+     "meanFinalDistance": 79.9,
+     "meanReward": 1583.08,
+     "meanFitnessExperimental": 1508.27,
+     "impasseEvents": 182,
+     "impasseByType": {
+      "WALL_STUCK": 23,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 35,
+      "NO_PROGRESS": 83,
+      "OBJECT_STUCK": 41
+     },
+     "meanWallStuckSec": 1.75,
+     "meanOscSec": 0,
+     "exploreExecuted": 0,
+     "exploreRecoveries": 0
+    }
+   }
+  },
+  "exploration": {
+   "overall": {
+    "n": 90,
+    "successes": 85,
+    "successPct": 94.44,
+    "meanTime": 12.81,
+    "meanCollisions": 0.54,
+    "meanStuck": 0.1,
+    "meanFinalDistance": 63.63,
+    "meanReward": 1389.43,
+    "meanFitnessExperimental": 1334.98,
+    "impasseEvents": 431,
+    "impasseByType": {
+     "WALL_STUCK": 41,
+     "OSCILLATION": 3,
+     "ACTION_LOOP": 50,
+     "NO_PROGRESS": 236,
+     "OBJECT_STUCK": 101
+    },
+    "meanWallStuckSec": 0.81,
+    "meanOscSec": 0.04,
+    "exploreExecuted": 160,
+    "exploreRecoveries": 145
+   },
+   "perLevel": {
+    "1": {
+     "n": 30,
+     "successes": 29,
+     "successPct": 96.67,
+     "meanTime": 10.07,
+     "meanCollisions": 0,
+     "meanStuck": 0.07,
+     "meanFinalDistance": 63.3,
+     "meanReward": 1217.7,
+     "meanFitnessExperimental": 1172.19,
+     "impasseEvents": 122,
+     "impasseByType": {
+      "WALL_STUCK": 9,
+      "OSCILLATION": 1,
+      "ACTION_LOOP": 10,
+      "NO_PROGRESS": 64,
+      "OBJECT_STUCK": 38
+     },
+     "meanWallStuckSec": 0.67,
+     "meanOscSec": 0,
+     "exploreExecuted": 43,
+     "exploreRecoveries": 39
+    },
+    "2": {
+     "n": 30,
+     "successes": 30,
+     "successPct": 100,
+     "meanTime": 11.82,
+     "meanCollisions": 0,
+     "meanStuck": 0.07,
+     "meanFinalDistance": 41.5,
+     "meanReward": 1418.77,
+     "meanFitnessExperimental": 1387.91,
+     "impasseEvents": 103,
+     "impasseByType": {
+      "WALL_STUCK": 0,
+      "OSCILLATION": 0,
+      "ACTION_LOOP": 2,
+      "NO_PROGRESS": 74,
+      "OBJECT_STUCK": 27
+     },
+     "meanWallStuckSec": 0,
+     "meanOscSec": 0,
+     "exploreExecuted": 51,
+     "exploreRecoveries": 51
+    },
+    "3": {
+     "n": 30,
+     "successes": 26,
+     "successPct": 86.67,
+     "meanTime": 16.56,
+     "meanCollisions": 1.63,
+     "meanStuck": 0.17,
+     "meanFinalDistance": 86.1,
+     "meanReward": 1531.82,
+     "meanFitnessExperimental": 1444.86,
+     "impasseEvents": 206,
+     "impasseByType": {
+      "WALL_STUCK": 32,
+      "OSCILLATION": 2,
+      "ACTION_LOOP": 38,
+      "NO_PROGRESS": 98,
+      "OBJECT_STUCK": 36
+     },
+     "meanWallStuckSec": 1.77,
+     "meanOscSec": 0.11,
+     "exploreExecuted": 66,
+     "exploreRecoveries": 55
+    }
+   }
+  }
+ },
+ "comparacaoAtualVsAnterior": {
+  "detector_vs_baseline": {
+   "overall": {
+    "atualPct": 96.67,
+    "anteriorPct": 96.67,
+    "deltaPp": 0,
+    "recovery": 0,
+    "regression": 0,
+    "persistentFail": 3
+   },
+   "perLevel": {
+    "1": {
+     "atualPct": 100,
+     "anteriorPct": 100,
+     "deltaPp": 0
+    },
+    "2": {
+     "atualPct": 100,
+     "anteriorPct": 100,
+     "deltaPp": 0
+    },
+    "3": {
+     "atualPct": 90,
+     "anteriorPct": 90,
+     "deltaPp": 0
+    }
+   }
+  },
+  "exploration_vs_detector": {
+   "overall": {
+    "atualPct": 94.44,
+    "anteriorPct": 96.67,
+    "deltaPp": -2.23,
+    "recovery": 0,
+    "regression": 2,
+    "persistentFail": 3
+   },
+   "perLevel": {
+    "1": {
+     "atualPct": 96.67,
+     "anteriorPct": 100,
+     "deltaPp": -3.33
+    },
+    "2": {
+     "atualPct": 100,
+     "anteriorPct": 100,
+     "deltaPp": 0
+    },
+    "3": {
+     "atualPct": 86.67,
+     "anteriorPct": 90,
+     "deltaPp": -3.33
+    }
+   }
+  },
+  "exploration_vs_baseline": {
+   "overall": {
+    "atualPct": 94.44,
+    "anteriorPct": 96.67,
+    "deltaPp": -2.23,
+    "recovery": 0,
+    "regression": 2,
+    "persistentFail": 3
+   },
+   "perLevel": {
+    "1": {
+     "atualPct": 96.67,
+     "anteriorPct": 100,
+     "deltaPp": -3.33
+    },
+    "2": {
+     "atualPct": 100,
+     "anteriorPct": 100,
+     "deltaPp": 0
+    },
+    "3": {
+     "atualPct": 86.67,
+     "anteriorPct": 90,
+     "deltaPp": -3.33
+    }
+   }
+  }
+ },
+ "episodios": [
+  {
+   "arm": "exploration",
+   "level": 1,
+   "seed": 7800008,
+   "success": false,
+   "time": 35,
+   "collisions": 0,
+   "stuck": 0,
+   "wasted": 4026,
+   "finalDistance": 693,
+   "reward": -1200,
+   "impasseEvents": 42,
+   "impasseByType": {
+    "WALL_STUCK": 9,
+    "OSCILLATION": 0,
+    "ACTION_LOOP": 10,
+    "NO_PROGRESS": 13,
+    "OBJECT_STUCK": 10
+   },
+   "wallStuckSec": 20.2,
+   "oscSec": 0,
+   "exploreTriggers": 39,
+   "exploreExecuted": 7,
+   "exploreSkipped": 32,
+   "exploreRecoveries": 3,
+   "invalidRejected": 1,
+   "fitnessExperimental": -1853
+  },
+  {
+   "arm": "exploration",
+   "level": 3,
+   "seed": 8000023,
+   "success": false,
+   "time": 35,
+   "collisions": 3,
+   "stuck": 1,
+   "wasted": 1284,
+   "finalDistance": 238,
+   "reward": 39,
+   "impasseEvents": 28,
+   "impasseByType": {
+    "WALL_STUCK": 7,
+    "OSCILLATION": 0,
+    "ACTION_LOOP": 9,
+    "NO_PROGRESS": 11,
+    "OBJECT_STUCK": 1
+   },
+   "wallStuckSec": 14,
+   "oscSec": 0,
+   "exploreTriggers": 27,
+   "exploreExecuted": 4,
+   "exploreSkipped": 23,
+   "exploreRecoveries": 4,
+   "invalidRejected": 2,
+   "fitnessExperimental": -403
+  },
+  {
+   "arm": "exploration",
+   "level": 3,
+   "seed": 8000024,
+   "success": false,
+   "time": 35,
+   "collisions": 1,
+   "stuck": 0,
+   "wasted": 3796,
+   "finalDistance": 799,
+   "reward": -895.2,
+   "impasseEvents": 41,
+   "impasseByType": {
+    "WALL_STUCK": 9,
+    "OSCILLATION": 0,
+    "ACTION_LOOP": 10,
+    "NO_PROGRESS": 13,
+    "OBJECT_STUCK": 9
+   },
+   "wallStuckSec": 20.25,
+   "oscSec": 0,
+   "exploreTriggers": 38,
+   "exploreExecuted": 6,
+   "exploreSkipped": 32,
+   "exploreRecoveries": 2,
+   "invalidRejected": 7,
+   "fitnessExperimental": -1539
+  },
+  {
+   "arm": "exploration",
+   "level": 3,
+   "seed": 8000025,
+   "success": false,
+   "time": 35,
+   "collisions": 1,
+   "stuck": 0,
+   "wasted": 1490,
+   "finalDistance": 218,
+   "reward": 389.4,
+   "impasseEvents": 34,
+   "impasseByType": {
+    "WALL_STUCK": 7,
+    "OSCILLATION": 0,
+    "ACTION_LOOP": 9,
+    "NO_PROGRESS": 11,
+    "OBJECT_STUCK": 7
+   },
+   "wallStuckSec": 11.4,
+   "oscSec": 0,
+   "exploreTriggers": 29,
+   "exploreExecuted": 7,
+   "exploreSkipped": 22,
+   "exploreRecoveries": 6,
+   "invalidRejected": 5,
+   "fitnessExperimental": -67.6
+  },
+  {
+   "arm": "exploration",
+   "level": 3,
+   "seed": 8000026,
+   "success": false,
+   "time": 35,
+   "collisions": 4,
+   "stuck": 2,
+   "wasted": 1673,
+   "finalDistance": 245,
+   "reward": 86.7,
+   "impasseEvents": 30,
+   "impasseByType": {
+    "WALL_STUCK": 6,
+    "OSCILLATION": 2,
+    "ACTION_LOOP": 8,
+    "NO_PROGRESS": 11,
+    "OBJECT_STUCK": 3
+   },
+   "wallStuckSec": 6.7,
+   "oscSec": 3.4,
+   "exploreTriggers": 28,
+   "exploreExecuted": 9,
+   "exploreSkipped": 19,
+   "exploreRecoveries": 3,
+   "invalidRejected": 4,
+   "fitnessExperimental": -305.8
+  }
+ ]
+}

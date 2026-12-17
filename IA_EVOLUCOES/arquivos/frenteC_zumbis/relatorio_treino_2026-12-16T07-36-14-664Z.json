@@ -1,0 +1,61 @@
+{
+ "runId": "2026-12-16T07-36-14-664Z",
+ "pop": 24,
+ "generations": 35,
+ "episodesTrain": 8400,
+ "baselineVal": {
+  "interceptRate": 0.487,
+  "meanTime": 44.75,
+  "meanStuck": 8.57,
+  "meanOsc": 0,
+  "reward": -208.7
+ },
+ "baselinePer": {
+  "1": {
+   "interceptRate": 0.2,
+   "meanTime": 55.76,
+   "meanStuck": 5.61,
+   "meanOsc": 0
+  },
+  "2": {
+   "interceptRate": 0.775,
+   "meanTime": 33.76,
+   "meanStuck": 11.54,
+   "meanOsc": 0
+  }
+ },
+ "trainedVal": {
+  "interceptRate": 0.625,
+  "meanTime": 39.05,
+  "meanStuck": 1.25,
+  "meanOsc": 0,
+  "reward": 507.6
+ },
+ "trainedPer": {
+  "1": {
+   "interceptRate": 0.375,
+   "meanTime": 48.99,
+   "meanStuck": 0.76,
+   "meanOsc": 0
+  },
+  "2": {
+   "interceptRate": 0.875,
+   "meanTime": 29.11,
+   "meanStuck": 1.74,
+   "meanOsc": 0
+  }
+ },
+ "bestParams": {
+  "repath": 0.882174025143674,
+  "lookahead": 1.0537229611553873,
+  "lead": 1.2680004311335231,
+  "turnRate": 4.011707226072904,
+  "commit": 3.21140098702606,
+  "stuckWin": 1.5830833813419474,
+  "stuckDist": 44.65117081809857,
+  "sidestep": 1.0810112465018231,
+  "separation": 29.731352849810246,
+  "flank": 190.44657927272573,
+  "directDist": 600
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "runAt": "2026-12-16T07:32:03.655Z",
+ "candidate": "treino-v3-frenteA (params novos, agente v2)",
+ "params": {
+  "alignTol": 0.7353309347742498,
+  "approachDist": 77.29199313672645,
+  "pushSpeed": 0.7441769804954284,
+  "moveSpeed": 0.8815333585958406,
+  "correctionGain": 2.955581141570583,
+  "repositionDist": 35.62912793601399,
+  "stuckTime": 1.8801729219002608,
+  "orbitGain": 1.074822169742809,
+  "backoffTime": 0.5276784741358559,
+  "sideBias": 0.8470013499926785,
+  "waypointMargin": 67.8777076165922,
+  "slowNear": 55.32608519023158
+ },
+ "trainReport": "etapa5_relatorio_treino_2026-12-16T07-26-31-196Z.json",
+ "devNivel3": {
+  "seeds": "2100000..2100299",
+  "aggregate": {
+   "n": 300,
+   "successRate": 0.94,
+   "meanTime": 13.9,
+   "meanCollisions": 1.7,
+   "meanStuck": 0.29,
+   "meanWasted": 822.25,
+   "meanFinalDistance": 49.14,
+   "meanReward": 1689.73
+  },
+  "failSeeds": [
+   2100012,
+   2100018,
+   2100055,
+   2100117,
+   2100130,
+   2100131,
+   2100151,
+   2100164,
+   2100174,
+   2100178,
+   2100183,
+   2100185,
+   2100205,
+   2100211,
+   2100232,
+   2100278,
+   2100291,
+   2100296
+  ]
+ },
+ "v2DevNivel3SuccessRate": 0.957
+}

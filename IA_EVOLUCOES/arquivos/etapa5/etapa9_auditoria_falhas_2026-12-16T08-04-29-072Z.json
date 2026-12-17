@@ -1,0 +1,4736 @@
+{
+ "runAt": "2026-12-16T08:04:29.072Z",
+ "etapa": "9-auditoria-83-falhas-persistentes-nivel4",
+ "fonte": "etapa8_validacao_nivel4_2026-12-16T08-01-47-906Z.json transicoes.persistente",
+ "hashes": {
+  "planejador": "9a543f837ae604a6dffc8dd7ad916ed743a614a870144b1fb9e85e7234797b0e",
+  "agenteV2": "55e04a037a6e68b46f78c3301cdb083d824fca576c830a482ba8d1b97d5051e2",
+  "env": "b8ef9a41d31a34a703c5a18f148a1f866d7818f486545a23292d25c5afcf7be5",
+  "frenteB": "bbf74dba249912388349f48e86f68cb22ddcb2019f4c3195b4d5642520edf159"
+ },
+ "regrasClassificacao": "precedencia: sem plano inicial > replanejamento sem solucao longe > perto destino (min<=90) > encostada+estagnacao>20s > estagnacao>30s > timeout lento",
+ "contagemCausas": {
+  "execucao-sem-progresso": 37,
+  "execucao-caixa-encostada": 46
+ },
+ "falhas": [
+  {
+   "seed": 4400013,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1130,
+    "y": 2323
+   },
+   "agentStart": {
+    "x": 965,
+    "y": 2364
+   },
+   "initDistance": 478,
+   "planoInicial": {
+    "custo": 720,
+    "celulas": 43,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2320
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 483,
+   "minDistance": 478,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1126,
+    "y": 2314
+   },
+   "agentFinal": {
+    "x": 1203,
+    "y": 2345
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400017,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1323,
+    "y": 1905
+   },
+   "agentStart": {
+    "x": 1185,
+    "y": 1805
+   },
+   "initDistance": 936,
+   "planoInicial": {
+    "custo": 1328,
+    "celulas": 81,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1904
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 992,
+   "minDistance": 936,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.3,
+   "boxFinal": {
+    "x": 1380,
+    "y": 1873
+   },
+   "agentFinal": {
+    "x": 1517,
+    "y": 1930
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400020,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1195,
+    "y": 1979
+   },
+   "agentStart": {
+    "x": 1291,
+    "y": 1838
+   },
+   "initDistance": 576,
+   "planoInicial": {
+    "custo": 832,
+    "celulas": 50,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 608,
+   "minDistance": 568,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.8,
+   "boxFinal": {
+    "x": 1246,
+    "y": 1963
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2056
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400026,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1593,
+    "y": 1895
+   },
+   "agentStart": {
+    "x": 1423,
+    "y": 1891
+   },
+   "initDistance": 897,
+   "planoInicial": {
+    "custo": 1344,
+    "celulas": 79,
+    "waypoints": [
+     {
+      "x": 1600,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 897,
+   "minDistance": 897,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1593,
+    "y": 1895
+   },
+   "agentFinal": {
+    "x": 1404,
+    "y": 1853
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400028,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1299,
+    "y": 1956
+   },
+   "agentStart": {
+    "x": 1129,
+    "y": 1956
+   },
+   "initDistance": 650,
+   "planoInicial": {
+    "custo": 928,
+    "celulas": 56,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 650,
+   "minDistance": 650,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1299,
+    "y": 1956
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2070
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400052,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 655,
+    "y": 2124
+   },
+   "agentStart": {
+    "x": 537,
+    "y": 2247
+   },
+   "initDistance": 499,
+   "planoInicial": {
+    "custo": 624,
+    "celulas": 37,
+    "waypoints": [
+     {
+      "x": 656,
+      "y": 1632
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 187,
+   "minDistance": 126,
+   "minAtSec": 13.1,
+   "maxStagnationSec": 105.4,
+   "boxFinal": {
+    "x": 604,
+    "y": 1500
+   },
+   "agentFinal": {
+    "x": 492,
+    "y": 1575
+   },
+   "collisions": 13,
+   "stuck": 0,
+   "repositions": 1,
+   "replans": 17,
+   "planFailures": 17,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400060,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1309,
+    "y": 1937
+   },
+   "agentStart": {
+    "x": 1158,
+    "y": 1859
+   },
+   "initDistance": 649,
+   "planoInicial": {
+    "custo": 928,
+    "celulas": 56,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1936
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 704,
+   "minDistance": 649,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.9,
+   "boxFinal": {
+    "x": 1385,
+    "y": 1905
+   },
+   "agentFinal": {
+    "x": 1462,
+    "y": 1930
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400066,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 823,
+    "y": 2304
+   },
+   "agentStart": {
+    "x": 901,
+    "y": 2154
+   },
+   "initDistance": 678,
+   "planoInicial": {
+    "custo": 800,
+    "celulas": 48,
+    "waypoints": [
+     {
+      "x": 816,
+      "y": 1632
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 173,
+   "minDistance": 112,
+   "minAtSec": 10.8,
+   "maxStagnationSec": 107.9,
+   "boxFinal": {
+    "x": 848,
+    "y": 1500
+   },
+   "agentFinal": {
+    "x": 876,
+    "y": 1548
+   },
+   "collisions": 7,
+   "stuck": 0,
+   "repositions": 1,
+   "replans": 17,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400070,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1379,
+    "y": 1864
+   },
+   "agentStart": {
+    "x": 1261,
+    "y": 1741
+   },
+   "initDistance": 683,
+   "planoInicial": {
+    "custo": 912,
+    "celulas": 55,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1856
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 683,
+   "minDistance": 683,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1379,
+    "y": 1864
+   },
+   "agentFinal": {
+    "x": 1262,
+    "y": 1738
+   },
+   "collisions": 4,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400072,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1434,
+    "y": 1905
+   },
+   "agentStart": {
+    "x": 1452,
+    "y": 2074
+   },
+   "initDistance": 749,
+   "planoInicial": {
+    "custo": 1056,
+    "celulas": 61,
+    "waypoints": [
+     {
+      "x": 1392,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 762,
+   "minDistance": 749,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1434,
+    "y": 1938
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1821
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400078,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1381,
+    "y": 1885
+   },
+   "agentStart": {
+    "x": 1410,
+    "y": 2053
+   },
+   "initDistance": 693,
+   "planoInicial": {
+    "custo": 944,
+    "celulas": 57,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1888
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 693,
+   "minDistance": 693,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1381,
+    "y": 1885
+   },
+   "agentFinal": {
+    "x": 1509,
+    "y": 1930
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400092,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1228,
+    "y": 2262
+   },
+   "agentStart": {
+    "x": 1093,
+    "y": 2365
+   },
+   "initDistance": 799,
+   "planoInicial": {
+    "custo": 1152,
+    "celulas": 67,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 767,
+   "minDistance": 767,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2262
+   },
+   "agentFinal": {
+    "x": 1275,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400094,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1276,
+    "y": 2231
+   },
+   "agentStart": {
+    "x": 1350,
+    "y": 2383
+   },
+   "initDistance": 806,
+   "planoInicial": {
+    "custo": 1120,
+    "celulas": 65,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 742,
+   "minDistance": 742,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2231
+   },
+   "agentFinal": {
+    "x": 1287,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400097,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 990,
+    "y": 1889
+   },
+   "agentStart": {
+    "x": 1107,
+    "y": 1766
+   },
+   "initDistance": 841,
+   "planoInicial": {
+    "custo": 1008,
+    "celulas": 61,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1888
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 841,
+   "minDistance": 841,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 990,
+    "y": 1889
+   },
+   "agentFinal": {
+    "x": 1046,
+    "y": 1708
+   },
+   "collisions": 5,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400101,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1377,
+    "y": 1878
+   },
+   "agentStart": {
+    "x": 1242,
+    "y": 1981
+   },
+   "initDistance": 986,
+   "planoInicial": {
+    "custo": 1408,
+    "celulas": 86,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1872
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 986,
+   "minDistance": 986,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1377,
+    "y": 1878
+   },
+   "agentFinal": {
+    "x": 1511,
+    "y": 1930
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400105,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1532,
+    "y": 1907
+   },
+   "agentStart": {
+    "x": 1635,
+    "y": 1771
+   },
+   "initDistance": 1052,
+   "planoInicial": {
+    "custo": 1616,
+    "celulas": 96,
+    "waypoints": [
+     {
+      "x": 1568,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1071,
+   "minDistance": 1052,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1560,
+    "y": 1907
+   },
+   "agentFinal": {
+    "x": 1445,
+    "y": 1782
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400108,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1309,
+    "y": 2120
+   },
+   "agentStart": {
+    "x": 1186,
+    "y": 2238
+   },
+   "initDistance": 753,
+   "planoInicial": {
+    "custo": 1264,
+    "celulas": 74,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 827,
+   "minDistance": 753,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2120
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2197
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400109,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1313,
+    "y": 2263
+   },
+   "agentStart": {
+    "x": 1478,
+    "y": 2221
+   },
+   "initDistance": 641,
+   "planoInicial": {
+    "custo": 1104,
+    "celulas": 64,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 580,
+   "minDistance": 580,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1313,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2250
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400113,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1177,
+    "y": 1918
+   },
+   "agentStart": {
+    "x": 1344,
+    "y": 1885
+   },
+   "initDistance": 861,
+   "planoInicial": {
+    "custo": 1168,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1920
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 837,
+   "minDistance": 817,
+   "minAtSec": 2.4,
+   "maxStagnationSec": 117,
+   "boxFinal": {
+    "x": 1220,
+    "y": 1963
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2038
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400117,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1323,
+    "y": 2150
+   },
+   "agentStart": {
+    "x": 1192,
+    "y": 2042
+   },
+   "initDistance": 731,
+   "planoInicial": {
+    "custo": 1216,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 785,
+   "minDistance": 731,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2150
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2073
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400124,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1150,
+    "y": 2132
+   },
+   "agentStart": {
+    "x": 1319,
+    "y": 2120
+   },
+   "initDistance": 649,
+   "planoInicial": {
+    "custo": 960,
+    "celulas": 58,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2128
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 649,
+   "minDistance": 649,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1150,
+    "y": 2132
+   },
+   "agentFinal": {
+    "x": 1227,
+    "y": 1974
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400140,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 953,
+    "y": 2363
+   },
+   "agentStart": {
+    "x": 1087,
+    "y": 2258
+   },
+   "initDistance": 762,
+   "planoInicial": {
+    "custo": 1008,
+    "celulas": 61,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2368
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 846,
+   "minDistance": 762,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.1,
+   "boxFinal": {
+    "x": 1013,
+    "y": 2431
+   },
+   "agentFinal": {
+    "x": 956,
+    "y": 2476
+   },
+   "collisions": 4,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400142,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1330,
+    "y": 2105
+   },
+   "agentStart": {
+    "x": 1341,
+    "y": 2274
+   },
+   "initDistance": 759,
+   "planoInicial": {
+    "custo": 1248,
+    "celulas": 73,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 827,
+   "minDistance": 759,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1415,
+    "y": 2105
+   },
+   "agentFinal": {
+    "x": 1307,
+    "y": 1974
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400143,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1533,
+    "y": 2083
+   },
+   "agentStart": {
+    "x": 1392,
+    "y": 1988
+   },
+   "initDistance": 924,
+   "planoInicial": {
+    "custo": 1408,
+    "celulas": 83,
+    "waypoints": [
+     {
+      "x": 1536,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 320,
+   "minDistance": 320,
+   "minAtSec": 22,
+   "maxStagnationSec": 101.6,
+   "boxFinal": {
+    "x": 1062,
+    "y": 2468
+   },
+   "agentFinal": {
+    "x": 1110,
+    "y": 2476
+   },
+   "collisions": 6,
+   "stuck": 2,
+   "repositions": 2,
+   "replans": 17,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400161,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1519,
+    "y": 2002
+   },
+   "agentStart": {
+    "x": 1689,
+    "y": 2010
+   },
+   "initDistance": 972,
+   "planoInicial": {
+    "custo": 1472,
+    "celulas": 87,
+    "waypoints": [
+     {
+      "x": 1520,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 972,
+   "minDistance": 972,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1519,
+    "y": 2002
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1884
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400163,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1548,
+    "y": 2000
+   },
+   "agentStart": {
+    "x": 1450,
+    "y": 2138
+   },
+   "initDistance": 994,
+   "planoInicial": {
+    "custo": 1504,
+    "celulas": 89,
+    "waypoints": [
+     {
+      "x": 1552,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1015,
+   "minDistance": 994,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.3,
+   "boxFinal": {
+    "x": 1515,
+    "y": 1942
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1868
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400167,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1157,
+    "y": 2223
+   },
+   "agentStart": {
+    "x": 1193,
+    "y": 2390
+   },
+   "initDistance": 576,
+   "planoInicial": {
+    "custo": 832,
+    "celulas": 50,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2224
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 576,
+   "minDistance": 576,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1157,
+    "y": 2223
+   },
+   "agentFinal": {
+    "x": 1275,
+    "y": 2345
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400170,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1126,
+    "y": 2264
+   },
+   "agentStart": {
+    "x": 1207,
+    "y": 2413
+   },
+   "initDistance": 743,
+   "planoInicial": {
+    "custo": 1056,
+    "celulas": 64,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2256
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 743,
+   "minDistance": 743,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1126,
+    "y": 2264
+   },
+   "agentFinal": {
+    "x": 1275,
+    "y": 2345
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400181,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1363,
+    "y": 2026
+   },
+   "agentStart": {
+    "x": 1195,
+    "y": 2001
+   },
+   "initDistance": 855,
+   "planoInicial": {
+    "custo": 1328,
+    "celulas": 78,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 879,
+   "minDistance": 855,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2026
+   },
+   "agentFinal": {
+    "x": 1320,
+    "y": 1974
+   },
+   "collisions": 3,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400189,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1160,
+    "y": 2330
+   },
+   "agentStart": {
+    "x": 1097,
+    "y": 2173
+   },
+   "initDistance": 489,
+   "planoInicial": {
+    "custo": 720,
+    "celulas": 43,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2336
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 532,
+   "minDistance": 489,
+   "minAtSec": 0,
+   "maxStagnationSec": 117.7,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2287
+   },
+   "agentFinal": {
+    "x": 1267,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400193,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1339,
+    "y": 2263
+   },
+   "agentStart": {
+    "x": 1169,
+    "y": 2254
+   },
+   "initDistance": 659,
+   "planoInicial": {
+    "custo": 1104,
+    "celulas": 64,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 707,
+   "minDistance": 659,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2263
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2186
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400195,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1472,
+    "y": 1930
+   },
+   "agentStart": {
+    "x": 1640,
+    "y": 1908
+   },
+   "initDistance": 997,
+   "planoInicial": {
+    "custo": 1424,
+    "celulas": 87,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 990,
+   "minDistance": 990,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1472,
+    "y": 1938
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1835
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400196,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1229,
+    "y": 2121
+   },
+   "agentStart": {
+    "x": 1399,
+    "y": 2130
+   },
+   "initDistance": 695,
+   "planoInicial": {
+    "custo": 1024,
+    "celulas": 59,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 657,
+   "minDistance": 657,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2121
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2199
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400203,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1225,
+    "y": 1955
+   },
+   "agentStart": {
+    "x": 1130,
+    "y": 2096
+   },
+   "initDistance": 846,
+   "planoInicial": {
+    "custo": 1184,
+    "celulas": 72,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 846,
+   "minDistance": 846,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1225,
+    "y": 1955
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2032
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400222,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1327,
+    "y": 1918
+   },
+   "agentStart": {
+    "x": 1267,
+    "y": 1759
+   },
+   "initDistance": 657,
+   "planoInicial": {
+    "custo": 928,
+    "celulas": 56,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 657,
+   "minDistance": 657,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1327,
+    "y": 1918
+   },
+   "agentFinal": {
+    "x": 1262,
+    "y": 1738
+   },
+   "collisions": 4,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400225,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1049,
+    "y": 1892
+   },
+   "agentStart": {
+    "x": 1105,
+    "y": 1732
+   },
+   "initDistance": 848,
+   "planoInicial": {
+    "custo": 1072,
+    "celulas": 65,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1888
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 848,
+   "minDistance": 848,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1049,
+    "y": 1892
+   },
+   "agentFinal": {
+    "x": 1126,
+    "y": 1559
+   },
+   "collisions": 3,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400228,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1176,
+    "y": 2345
+   },
+   "agentStart": {
+    "x": 1021,
+    "y": 2275
+   },
+   "initDistance": 838,
+   "planoInicial": {
+    "custo": 1200,
+    "celulas": 73,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2352
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 802,
+   "minDistance": 802,
+   "minAtSec": 8.6,
+   "maxStagnationSec": 118,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2304
+   },
+   "agentFinal": {
+    "x": 1250,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400230,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1496,
+    "y": 1968
+   },
+   "agentStart": {
+    "x": 1524,
+    "y": 2136
+   },
+   "initDistance": 831,
+   "planoInicial": {
+    "custo": 1200,
+    "celulas": 70,
+    "waypoints": [
+     {
+      "x": 1504,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 831,
+   "minDistance": 831,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1496,
+    "y": 1968
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1888
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400242,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1415,
+    "y": 2061
+   },
+   "agentStart": {
+    "x": 1267,
+    "y": 1976
+   },
+   "initDistance": 803,
+   "planoInicial": {
+    "custo": 1200,
+    "celulas": 70,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 803,
+   "minDistance": 803,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1415,
+    "y": 2061
+   },
+   "agentFinal": {
+    "x": 1335,
+    "y": 1974
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400247,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1266,
+    "y": 2321
+   },
+   "agentStart": {
+    "x": 1432,
+    "y": 2358
+   },
+   "initDistance": 566,
+   "planoInicial": {
+    "custo": 800,
+    "celulas": 48,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2368
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 544,
+   "minDistance": 544,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1266,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2243
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400248,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1449,
+    "y": 1871
+   },
+   "agentStart": {
+    "x": 1408,
+    "y": 1706
+   },
+   "initDistance": 752,
+   "planoInicial": {
+    "custo": 1088,
+    "celulas": 63,
+    "waypoints": [
+     {
+      "x": 1392,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 702,
+   "minDistance": 702,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1871
+   },
+   "agentFinal": {
+    "x": 1428,
+    "y": 1782
+   },
+   "collisions": 6,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400249,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1167,
+    "y": 2323
+   },
+   "agentStart": {
+    "x": 1318,
+    "y": 2401
+   },
+   "initDistance": 499,
+   "planoInicial": {
+    "custo": 800,
+    "celulas": 45,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 499,
+   "minDistance": 499,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1167,
+    "y": 2323
+   },
+   "agentFinal": {
+    "x": 1242,
+    "y": 2345
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400252,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1325,
+    "y": 2025
+   },
+   "agentStart": {
+    "x": 1157,
+    "y": 2044
+   },
+   "initDistance": 708,
+   "planoInicial": {
+    "custo": 960,
+    "celulas": 58,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 677,
+   "minDistance": 677,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1325,
+    "y": 1966
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2056
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400268,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1290,
+    "y": 2136
+   },
+   "agentStart": {
+    "x": 1223,
+    "y": 2292
+   },
+   "initDistance": 749,
+   "planoInicial": {
+    "custo": 1264,
+    "celulas": 74,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 836,
+   "minDistance": 749,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2136
+   },
+   "agentFinal": {
+    "x": 1353,
+    "y": 1974
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400273,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1239,
+    "y": 1935
+   },
+   "agentStart": {
+    "x": 1298,
+    "y": 1775
+   },
+   "initDistance": 870,
+   "planoInicial": {
+    "custo": 1200,
+    "celulas": 73,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1936
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 870,
+   "minDistance": 870,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1239,
+    "y": 1935
+   },
+   "agentFinal": {
+    "x": 1316,
+    "y": 1738
+   },
+   "collisions": 3,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400274,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1496,
+    "y": 1906
+   },
+   "agentStart": {
+    "x": 1545,
+    "y": 2069
+   },
+   "initDistance": 808,
+   "planoInicial": {
+    "custo": 1136,
+    "celulas": 69,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 820,
+   "minDistance": 808,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1496,
+    "y": 1938
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1849
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400278,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1401,
+    "y": 2059
+   },
+   "agentStart": {
+    "x": 1434,
+    "y": 1892
+   },
+   "initDistance": 791,
+   "planoInicial": {
+    "custo": 1200,
+    "celulas": 70,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 792,
+   "minDistance": 791,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2059
+   },
+   "agentFinal": {
+    "x": 1433,
+    "y": 1782
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400280,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1498,
+    "y": 1944
+   },
+   "agentStart": {
+    "x": 1630,
+    "y": 2050
+   },
+   "initDistance": 823,
+   "planoInicial": {
+    "custo": 1136,
+    "celulas": 69,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 823,
+   "minDistance": 823,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1498,
+    "y": 1944
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1857
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400281,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1346,
+    "y": 2140
+   },
+   "agentStart": {
+    "x": 1190,
+    "y": 2074
+   },
+   "initDistance": 754,
+   "planoInicial": {
+    "custo": 1216,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 792,
+   "minDistance": 754,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2140
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2063
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400285,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1125,
+    "y": 2322
+   },
+   "agentStart": {
+    "x": 1080,
+    "y": 2158
+   },
+   "initDistance": 476,
+   "planoInicial": {
+    "custo": 704,
+    "celulas": 42,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2320
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 523,
+   "minDistance": 475,
+   "minAtSec": 1.2,
+   "maxStagnationSec": 117.1,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2299
+   },
+   "agentFinal": {
+    "x": 1265,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400286,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1286,
+    "y": 2087
+   },
+   "agentStart": {
+    "x": 1449,
+    "y": 2037
+   },
+   "initDistance": 714,
+   "planoInicial": {
+    "custo": 976,
+    "celulas": 56,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 631,
+   "minDistance": 631,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2087
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2164
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400289,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1364,
+    "y": 2191
+   },
+   "agentStart": {
+    "x": 1194,
+    "y": 2187
+   },
+   "initDistance": 728,
+   "planoInicial": {
+    "custo": 1168,
+    "celulas": 68,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 755,
+   "minDistance": 728,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2191
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2114
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400304,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1274,
+    "y": 2272
+   },
+   "agentStart": {
+    "x": 1298,
+    "y": 2104
+   },
+   "initDistance": 836,
+   "planoInicial": {
+    "custo": 1328,
+    "celulas": 81,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2368
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 900,
+   "minDistance": 836,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1274,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1351,
+    "y": 1974
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400315,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1436,
+    "y": 1953
+   },
+   "agentStart": {
+    "x": 1461,
+    "y": 1785
+   },
+   "initDistance": 956,
+   "planoInicial": {
+    "custo": 1392,
+    "celulas": 85,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 956,
+   "minDistance": 956,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1436,
+    "y": 1953
+   },
+   "agentFinal": {
+    "x": 1513,
+    "y": 1782
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400317,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1284,
+    "y": 2345
+   },
+   "agentStart": {
+    "x": 1381,
+    "y": 2205
+   },
+   "initDistance": 563,
+   "planoInicial": {
+    "custo": 816,
+    "celulas": 49,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 2368
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 557,
+   "minDistance": 557,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1284,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2238
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400319,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1445,
+    "y": 1863
+   },
+   "agentStart": {
+    "x": 1333,
+    "y": 1736
+   },
+   "initDistance": 1035,
+   "planoInicial": {
+    "custo": 1488,
+    "celulas": 88,
+    "waypoints": [
+     {
+      "x": 1392,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1008,
+   "minDistance": 1008,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1863
+   },
+   "agentFinal": {
+    "x": 1313,
+    "y": 1738
+   },
+   "collisions": 5,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400331,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1285,
+    "y": 2210
+   },
+   "agentStart": {
+    "x": 1230,
+    "y": 2371
+   },
+   "initDistance": 661,
+   "planoInicial": {
+    "custo": 912,
+    "celulas": 52,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 597,
+   "minDistance": 597,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2210
+   },
+   "agentFinal": {
+    "x": 1276,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400333,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1371,
+    "y": 1946
+   },
+   "agentStart": {
+    "x": 1432,
+    "y": 1787
+   },
+   "initDistance": 925,
+   "planoInicial": {
+    "custo": 1328,
+    "celulas": 81,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 925,
+   "minDistance": 925,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1371,
+    "y": 1946
+   },
+   "agentFinal": {
+    "x": 1448,
+    "y": 1782
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400339,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1527,
+    "y": 1886
+   },
+   "agentStart": {
+    "x": 1682,
+    "y": 1817
+   },
+   "initDistance": 1065,
+   "planoInicial": {
+    "custo": 1632,
+    "celulas": 97,
+    "waypoints": [
+     {
+      "x": 1568,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1086,
+   "minDistance": 1065,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1560,
+    "y": 1886
+   },
+   "agentFinal": {
+    "x": 1449,
+    "y": 1782
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400351,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1593,
+    "y": 1908
+   },
+   "agentStart": {
+    "x": 1642,
+    "y": 1745
+   },
+   "initDistance": 1091,
+   "planoInicial": {
+    "custo": 1648,
+    "celulas": 98,
+    "waypoints": [
+     {
+      "x": 1600,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1091,
+   "minDistance": 1091,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1593,
+    "y": 1908
+   },
+   "agentFinal": {
+    "x": 1479,
+    "y": 1782
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400354,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1395,
+    "y": 1932
+   },
+   "agentStart": {
+    "x": 1251,
+    "y": 1841
+   },
+   "initDistance": 724,
+   "planoInicial": {
+    "custo": 1008,
+    "celulas": 61,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1936
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 704,
+   "minDistance": 704,
+   "minAtSec": 8.8,
+   "maxStagnationSec": 117.6,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1878
+   },
+   "agentFinal": {
+    "x": 1526,
+    "y": 1930
+   },
+   "collisions": 4,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400360,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1308,
+    "y": 2094
+   },
+   "agentStart": {
+    "x": 1222,
+    "y": 1948
+   },
+   "initDistance": 735,
+   "planoInicial": {
+    "custo": 1232,
+    "celulas": 72,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 812,
+   "minDistance": 735,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2094
+   },
+   "agentFinal": {
+    "x": 1294,
+    "y": 1974
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400372,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1158,
+    "y": 2260
+   },
+   "agentStart": {
+    "x": 1146,
+    "y": 2430
+   },
+   "initDistance": 756,
+   "planoInicial": {
+    "custo": 1088,
+    "celulas": 66,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2256
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 756,
+   "minDistance": 756,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1158,
+    "y": 2260
+   },
+   "agentFinal": {
+    "x": 1304,
+    "y": 2345
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400376,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1260,
+    "y": 2217
+   },
+   "agentStart": {
+    "x": 1180,
+    "y": 2367
+   },
+   "initDistance": 786,
+   "planoInicial": {
+    "custo": 1120,
+    "celulas": 65,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 731,
+   "minDistance": 731,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2217
+   },
+   "agentFinal": {
+    "x": 1285,
+    "y": 2345
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400380,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1242,
+    "y": 1931
+   },
+   "agentStart": {
+    "x": 1080,
+    "y": 1981
+   },
+   "initDistance": 588,
+   "planoInicial": {
+    "custo": 864,
+    "celulas": 52,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1936
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 588,
+   "minDistance": 588,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1242,
+    "y": 1931
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2017
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400390,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1472,
+    "y": 2039
+   },
+   "agentStart": {
+    "x": 1454,
+    "y": 1870
+   },
+   "initDistance": 841,
+   "planoInicial": {
+    "custo": 1232,
+    "celulas": 72,
+    "waypoints": [
+     {
+      "x": 1472,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 841,
+   "minDistance": 841,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1472,
+    "y": 2039
+   },
+   "agentFinal": {
+    "x": 1524,
+    "y": 1782
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400399,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1035,
+    "y": 1870
+   },
+   "agentStart": {
+    "x": 1180,
+    "y": 1781
+   },
+   "initDistance": 867,
+   "planoInicial": {
+    "custo": 1072,
+    "celulas": 65,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1872
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 867,
+   "minDistance": 867,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1035,
+    "y": 1870
+   },
+   "agentFinal": {
+    "x": 1112,
+    "y": 1559
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400403,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1382,
+    "y": 1869
+   },
+   "agentStart": {
+    "x": 1217,
+    "y": 1911
+   },
+   "initDistance": 996,
+   "planoInicial": {
+    "custo": 1408,
+    "celulas": 86,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1872
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 996,
+   "minDistance": 996,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1382,
+    "y": 1869
+   },
+   "agentFinal": {
+    "x": 1521,
+    "y": 1930
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400411,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1485,
+    "y": 1920
+   },
+   "agentStart": {
+    "x": 1446,
+    "y": 2086
+   },
+   "initDistance": 1012,
+   "planoInicial": {
+    "custo": 1440,
+    "celulas": 88,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 998,
+   "minDistance": 998,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1485,
+    "y": 1938
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1842
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400415,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1568,
+    "y": 1912
+   },
+   "agentStart": {
+    "x": 1581,
+    "y": 1743
+   },
+   "initDistance": 1071,
+   "planoInicial": {
+    "custo": 1600,
+    "celulas": 95,
+    "waypoints": [
+     {
+      "x": 1568,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2432
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1071,
+   "minDistance": 1071,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1568,
+    "y": 1912
+   },
+   "agentFinal": {
+    "x": 1459,
+    "y": 1782
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400416,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1157,
+    "y": 2275
+   },
+   "agentStart": {
+    "x": 1326,
+    "y": 2292
+   },
+   "initDistance": 768,
+   "planoInicial": {
+    "custo": 1104,
+    "celulas": 67,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2272
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 768,
+   "minDistance": 768,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1157,
+    "y": 2275
+   },
+   "agentFinal": {
+    "x": 1234,
+    "y": 1974
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400426,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1269,
+    "y": 2076
+   },
+   "agentStart": {
+    "x": 1438,
+    "y": 2100
+   },
+   "initDistance": 694,
+   "planoInicial": {
+    "custo": 976,
+    "celulas": 56,
+    "waypoints": [
+     {
+      "x": 1168,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1824
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 624,
+   "minDistance": 624,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1174,
+    "y": 2076
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2154
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400428,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1139,
+    "y": 2277
+   },
+   "agentStart": {
+    "x": 1289,
+    "y": 2197
+   },
+   "initDistance": 760,
+   "planoInicial": {
+    "custo": 1088,
+    "celulas": 66,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2272
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 760,
+   "minDistance": 760,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1139,
+    "y": 2277
+   },
+   "agentFinal": {
+    "x": 1216,
+    "y": 1974
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400438,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1424,
+    "y": 2092
+   },
+   "agentStart": {
+    "x": 1368,
+    "y": 1932
+   },
+   "initDistance": 827,
+   "planoInicial": {
+    "custo": 1248,
+    "celulas": 73,
+    "waypoints": [
+     {
+      "x": 1424,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 827,
+   "minDistance": 827,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1424,
+    "y": 2092
+   },
+   "agentFinal": {
+    "x": 1317,
+    "y": 1974
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400443,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1485,
+    "y": 1928
+   },
+   "agentStart": {
+    "x": 1653,
+    "y": 1899
+   },
+   "initDistance": 1007,
+   "planoInicial": {
+    "custo": 1440,
+    "celulas": 88,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 999,
+   "minDistance": 999,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1485,
+    "y": 1938
+   },
+   "agentFinal": {
+    "x": 1552,
+    "y": 1842
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400446,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1389,
+    "y": 2085
+   },
+   "agentStart": {
+    "x": 1325,
+    "y": 1927
+   },
+   "initDistance": 795,
+   "planoInicial": {
+    "custo": 1216,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 806,
+   "minDistance": 795,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2085
+   },
+   "agentFinal": {
+    "x": 1304,
+    "y": 1974
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400450,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1327,
+    "y": 2332
+   },
+   "agentStart": {
+    "x": 1412,
+    "y": 2185
+   },
+   "initDistance": 916,
+   "planoInicial": {
+    "custo": 1376,
+    "celulas": 84,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 2368
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 933,
+   "minDistance": 916,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1327,
+    "y": 2353
+   },
+   "agentFinal": {
+    "x": 1395,
+    "y": 2257
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400455,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 1426,
+    "y": 1893
+   },
+   "agentStart": {
+    "x": 1313,
+    "y": 2020
+   },
+   "initDistance": 1000,
+   "planoInicial": {
+    "custo": 1456,
+    "celulas": 86,
+    "waypoints": [
+     {
+      "x": 1392,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 1952
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 1008,
+   "minDistance": 983,
+   "minAtSec": 0,
+   "maxStagnationSec": 118.6,
+   "boxFinal": {
+    "x": 1396,
+    "y": 1864
+   },
+   "agentFinal": {
+    "x": 1518,
+    "y": 1930
+   },
+   "collisions": 3,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400458,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1329,
+    "y": 2078
+   },
+   "agentStart": {
+    "x": 1198,
+    "y": 2186
+   },
+   "initDistance": 742,
+   "planoInicial": {
+    "custo": 1216,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 803,
+   "minDistance": 742,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2078
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2153
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400467,
+   "destTile": [
+    13,
+    42
+   ],
+   "boxStart": {
+    "x": 962,
+    "y": 1897
+   },
+   "agentStart": {
+    "x": 1008,
+    "y": 1733
+   },
+   "initDistance": 829,
+   "planoInicial": {
+    "custo": 960,
+    "celulas": 58,
+    "waypoints": [
+     {
+      "x": 864,
+      "y": 1904
+     },
+     {
+      "x": 864,
+      "y": 2720
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 829,
+   "minDistance": 829,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 962,
+    "y": 1897
+   },
+   "agentFinal": {
+    "x": 1024,
+    "y": 1708
+   },
+   "collisions": 1,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  },
+  {
+   "seed": 4400470,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1316,
+    "y": 2074
+   },
+   "agentStart": {
+    "x": 1165,
+    "y": 1997
+   },
+   "initDistance": 729,
+   "planoInicial": {
+    "custo": 1216,
+    "celulas": 71,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 801,
+   "minDistance": 729,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2074
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2149
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400472,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1315,
+    "y": 2056
+   },
+   "agentStart": {
+    "x": 1145,
+    "y": 2054
+   },
+   "initDistance": 717,
+   "planoInicial": {
+    "custo": 1184,
+    "celulas": 69,
+    "waypoints": [
+     {
+      "x": 1408,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1952
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 791,
+   "minDistance": 717,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1403,
+    "y": 2056
+   },
+   "agentFinal": {
+    "x": 1182,
+    "y": 2122
+   },
+   "collisions": 2,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": true,
+   "causaPrimaria": "execucao-caixa-encostada",
+   "causasSecundarias": [
+    "caixa-final-encostada-obstaculo",
+    "muitos-replanejamentos",
+    "spawn-fora-celula-livre"
+   ]
+  },
+  {
+   "seed": 4400494,
+   "destTile": [
+    11,
+    25
+   ],
+   "boxStart": {
+    "x": 1292,
+    "y": 1918
+   },
+   "agentStart": {
+    "x": 1180,
+    "y": 1791
+   },
+   "initDistance": 626,
+   "planoInicial": {
+    "custo": 896,
+    "celulas": 54,
+    "waypoints": [
+     {
+      "x": 736,
+      "y": 1920
+     },
+     {
+      "x": 736,
+      "y": 1632
+     }
+    ]
+   },
+   "success": false,
+   "time": 120,
+   "finalDistance": 626,
+   "minDistance": 626,
+   "minAtSec": 0,
+   "maxStagnationSec": 120,
+   "boxFinal": {
+    "x": 1292,
+    "y": 1918
+   },
+   "agentFinal": {
+    "x": 1324,
+    "y": 1642
+   },
+   "collisions": 4,
+   "stuck": 0,
+   "repositions": 0,
+   "replans": 19,
+   "planFailures": 0,
+   "nearObstacle": false,
+   "causaPrimaria": "execucao-sem-progresso",
+   "causasSecundarias": [
+    "muitos-replanejamentos"
+   ]
+  }
+ ]
+}
