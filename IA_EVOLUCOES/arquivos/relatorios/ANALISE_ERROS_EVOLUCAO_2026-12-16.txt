@@ -1,0 +1,36 @@
+BRAAINS — ANÁLISE DE ERROS QUE PREJUDICAM A EVOLUÇÃO (2026-12-16)
+Para decisão do ChatGPT. Física original intocada; % atual vs anterior sempre.
+
+PLACAR (% atual vs anterior)
+- Controlador caixa L1/L2/L3: 100/100/95,00; geral 98,33 (Etapa13, 900 inéditos). Anterior L3 94,6 (amostra distinta): +0,4pp, não pareado. Exploração aleatória: 97,22 vs 98,33 (-1,11pp), rejeitada.
+- Nível4 mapa real Etapa12: 97,60 vs Etapa11 89,40 nas mesmas 500 seeds (+8,20pp). Etapa11 em outra amostra: 92,40 vs 10A 91,20 (+1,20pp). Não comparar amostras diferentes.
+- Neural validada: 15,89 geral (L1 2,0; L2 1,33; L3 44,33) vs controlador 98,67 nas mesmas 900 seeds (-82,78pp). Rebalanceada em treino gen52: melhor 46,7% em só 15 eps vs gen51 26,7%; média população 13,4 vs 5,7 — ruído, ainda sem validação.
+- Caixas múltiplas/outro cômodo: 60,0 vs baseline 67,5 (-7,5pp); L4 57,5 vs 62,5; L5 62,5 vs 72,5. Overfit confirmado.
+- Coop 2 humanos: 49,0 vs solo 56,0 (-7,0pp); vs 2 sem coordenação 31,0 (+18,0pp). Entrega 3,38/4 vs solo 3,16.
+- Zumbis validado: interceptação 62,5 vs baseline 48,7 (+13,8pp); 1 zumbi 37,5 vs 20,0; 3+king 87,5 vs 77,5. Treino atual gen25 100% em 10 seeds vs gen24 70% = ruído, não validação.
+- Barricadas NPC: 2-3/4 cômodos selados, sem validação pareada recente; não declarar evolução.
+
+ERROS PRINCIPAIS
+1. FITNESS NEURAL ENSINA ATALHO. Entrega=1500, mas progresso=2*progresso-0,25*distânciaFinal: no L3, empurrar p/ leste rende centenas de pontos mesmo falhando. Aproximação usa distância mínima histórica (tocar uma vez já paga), contato paga até +30 por encostar mesmo empurrando errado, colisão=-2 é irrelevante. Progresso euclidiano premia empurrar contra parede na direção reta do destino. Sem normalização por nível, L3 domina seleção. Resultado: especialista leste, L1/L2 ~0.
+2. CURRÍCULO/GERADOR ENVIESADO. L3 sempre caixa oeste -> destino leste, parede vertical, gap conhecido por sensor-oráculo. L1/L2 direções arbitrárias. Primeiro treino terminou pesado em L3; rebalancear igual não apaga warm-start 70% descendente do especialista. Corte treino 20s + estagnação mata recuperação lenta; validação usa 35s.
+3. SENSORES EM REFERENCIAIS MISTURADOS. 8 raios relativos ao face, mas vetores caixa/destino/velocidades em coordenadas do mundo; face gira independente. MLP sem memória precisa aprender rotação e estado oculto. Raios não distinguem parede de caixa; falta vetor p/ ponto de empurrão, erro de alinhamento, contato/normal, ação anterior. Parcialmente observável tratado como Markoviano.
+4. GA DESTRÓI COADAPTAÇÃO. 1492 genes, crossover BLX independente por gene mistura neurônios sem alinhamento (competing conventions), mutação 9% = ~134 genes/filho com sigma até 0,3-0,5. Pop512 mas só 15 eps/indivíduo (5/nível): seleção por ruído. Torneio4+elite3% sem niching/especiação = colapso de diversidade. Média sucesso oscila 8,5->5,7->13,4.
+5. EXPLORAÇÃO ERRADA. Ação determinística tanh, sem ruído temporal/entropia; exploração só mutação inicial. Ação aleatória pós-loop piorou controlador e criou impasses: detector serve p/ minerar estados difíceis, não p/ override aleatório.
+6. LAB != JOGO. Círculo r20 vs corpo 40x40, taco=ponta pontual força 0,85, caixa AABB sem rotação, sem massa/impulso/fricção/restituição/angular, dt1/60 assumido, decisão 20Hz, planejador conhece geometria/gap exatos, sucesso centro<=42px. Evoluir aqui pode não transferir p/ Box2D/build.
+7. OVERFIT/SELEÇÃO. Dev fixo reutilizado p/ escolher checkpoint (winner's curse): max3 dev L3 97,8 vs validações 95-96. Frente B treino 87,5 -> validação 60. Coop: abrigo esquerdo vence 100%, pesos do líder sem sinal. Zumbi: presa A* determinística, 10 seeds/ind no treino atual, interceptação oscila 70-100 por troca de seeds.
+8. COMPUTE MAL ALOCADO. Benchmark: 2 workers x4 mundos=18.647 eps/min venceu 8/12 mundos; gargalo é contenção. Mesmo assim neural4+max3 2+zumbis2+coop rodam juntos em 4 núcleos. Mais mundos com avaliação ruidosa != mais aprendizado.
+9. COOP/ZUMBI SUBESPECIFICADOS. Coop sucesso binário 4/4 esparso, atribuição gulosa, sem reserva espaço-tempo/comunicação; ajudantes bloqueiam slots. Zumbi só 11 parâmetros contra presa previsível e conhecimento global A*; não prova inteligência sob percepção parcial.
+
+SOLUÇÕES CONHECIDAS APLICÁVEIS (ordem de impacto)
+A. IMITAÇÃO + HIERARQUIA (maior ganho provável): behavior cloning/DAgger do controlador+A* p/ neural baixa; ou planner escolhe waypoint/ponto de empurrão e neural só executa (options/hierarchical RL). Depois fine-tune PPO/ES. Não pedir p/ MLP redescobrir geometria do zero.
+B. FITNESS POTENCIAL GEODÉSICO (Ng et al.): recompensa = delta de potencial com distância A* caixa->destino + agente->ponto de empurrão + alinhamento; sucesso lexicográfico dominante; normalizar/rank por nível e otimizar pior nível. Remover pagamento por contato/min-distância.
+C. REFERENCIAL EGOCÊNTRICO + MEMÓRIA: rotacionar todos vetores p/ frame do agente ou amarrar face ao movimento; raios tipados parede/caixa/móvel (16), ponto de empurrão, contato, ação anterior, frame-stack ou GRU (DRQN). Augmentação rotação/reflexão e L3 em todas orientações.
+D. CURRÍCULO ADAPTATIVO: PLR/ALP-GMM ou amostragem por learning potential, manter rehearsal L1/L2, mirar sucesso 50-80%, domain randomization (orientação, gap, spawn, parâmetros incertos do lab). Elite reavaliada em 30-50 eps frescos.
+E. TROCAR GA CRU: OpenAI-ES/ARS com mirrored sampling e rank shaping, sep-CMA-ES, ou NEAT com especiação; MAP-Elites/novelty p/ arquivo comportamental. Se manter GA: pop128-256, mais eps/ind, mutação 1-3% por camada, sigma auto-adaptativo, sem crossover por gene ou crossover alinhado.
+F. PPO CONTÍNUO bem feito: GAE, entropia, normalização observação/recompensa, ruído colorido/OU, vários ambientes vetorizados; ou SAC/TD3 off-policy p/ eficiência amostral. Inicializar por imitação.
+G. GO-EXPLORE/RND só p/ estados difíceis minerados pelo detector; exploração em espaço de parâmetros (NoisyNet) em vez de ação aleatória.
+H. TRANSFERÊNCIA: treinar/avaliar no Box2D da build, randomizar só incertezas do lab, validação pareada lab->jogo; nunca alterar física original p/ acelerar.
+I. COOP: MAPPO/CTDE ou QMIX, recompensa entregues+makespan+bloqueio, reserva espaço-tempo/prioritized planning, spawn/abrigo variáveis. Zumbi: league/self-play contra presas variadas, percepção parcial/last-known.
+J. PROTOCOLO: validação final intocada, nested dev, IC/bootstrap, seeds pareadas, reavaliar elites em seeds novas, regularized evolution. Escalonar frentes: no máximo 2 workers úteis por vez na VM 4 núcleos ou prioridade sequencial.
+
+PEDIDO AO CHATGPT: escolher 1 mudança por vez com maior impacto e critério de aceite pareado. Sugestão Muse: (1) corrigir gerador L3 todas orientações + fitness geodésico normalizado; (2) imitação/DAgger ou hierarquia planner->neural; (3) ES/PPO. Parar de aumentar população/gerações no GA atual: evidência mostra retorno negativo/ruído.
