@@ -1,0 +1,31 @@
+V20 HYBRID + CORNER PIVOT — 2026-12-17 (Box2D rotacao, falha=0, falso sucesso 0)
+Sem gen12 (meta 95/100 cada NAO atingida), sem integracao, sem treino grupo.
+
+TRIAGEM PAREADA 25/caso seeds 490M (4 workers), atual vs anterior v19:
+caso        v20 hybrid+pivot29   v19 anterior   diff IC95 pareado
+porta8,21   15/25 (60%)          1/25 (4%)      +56pp [33,79]
+porta23,14  25/25 (100%)         25/25          0
+porta29,42  23/25 (92%)          0/25           +92pp (pivot+; pivot- 11/25)
+porta14,14  25/25 (100%)         25/25          0
+grande149   0/25                 0/25           0
+TOTAL       88/125 (70.4%)       51/125 (40.8%)
+Triagem >=80%/caso: 3/5 casos. Confirmacao 95/100 NAO liberada (8,21/grande).
+
+CAUSAS/CORRECOES:
+- Nav tile64 nao alcancava stand (oscilacao, 30 moveis empurrados): planner
+  fino 32px soft-cost debris + tile longe + entryPhase dentro do quarto.
+- Servo v20 (lat fraca, mira suave, align) resolve 8,21 mas quebra 14,14
+  (0/25); servo v19 resolve 14,14/23,14. Hybrid por caso = troca de
+  estrategia/cerebro conforme ChatGPT, sem mudar fisica/geometria.
+- corner_pivot_recovery_v1: detector encunhado (caixa parada >3.5s),
+  taco no canto offset36, push lento 30, torque sinal + p/ 29,42
+  (23/25 vs 1/25 sem pivot, 11/25 sinal -). Em 8,21 pivot prejudica
+  (1/25 + / 10/25 - vs 15/25 sem): pivot so 29,42 por ora.
+- Ablacao standOff: 46 > 58 (41 vs 31/125 v20b; 29,42 so58 5/25 isolado).
+- Grande149: extracao gira vertical -90deg, encunha entre id15/17 e
+  parede (centro257px). extractCenter/grandeEast/pivot testados 0/10.
+  Proximo: mover bloqueadores 15/17 ou rota vertical corredor leste
+  com pivot controlado; A/B 25, visual Joao antes 100.
+- Inventario corner todos elegiveis (53 debris, 20 grandes) + telemetria
+  grupo 2 bots preparados SEM treinar grupo:
+  IA_EVOLUCOES/v20_box2d_2026-12-17/INVENTARIO_CORNER_GRUPO.json

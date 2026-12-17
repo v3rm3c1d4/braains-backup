@@ -99,3 +99,8 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - v19 servo rotacao triagem 25/caso base adaptada: 1/25, 25/25, 0/25, 25/25, 0/25 (52/125 vs 10.6% anterior). Triagem 80%/caso nao atingida.
 - Gen12 oficial BLOQUEADA ate triagem>=80% cada + confirmacao 95/100 cada (ChatGPT). Relatorio V18_ROTATED_BOX2D_REBASELINE_REPORT.txt, IA_EVOLUCOES/v18_box2d_2026-12-16/.
 - Escala 4 workers v19 200 eps/min, equivalencia serial 10/10. Visual angulo graus/arena.
+
+## Atualizacao 2026-12-17 v20 hybrid+pivot (Box2D)
+- Triagem pareada 25/caso seeds490M: v20 hybrid+pivot29 88/125 (70.4%) vs v19 51/125 (40.8%); 8,21 15 vs1, 23,14 25=25, 29,42 23 vs0 (corner_pivot sinal+), 14,14 25=25, grande149 0=0. Falso sucesso0.
+- Meta95/100 cada NAO atingida; gen12 bloqueada. Proximo: 8,21 (60%) e grande (0%, encunha vertical id15/17), A/B25, visual Joao antes100. Grupo2bots so inventario/telemetria, sem treinar.
+- Relatorio V20_HYBRID_PIVOT_2026-12-17.txt, IA_EVOLUCOES/v20_box2d_2026-12-17/.
