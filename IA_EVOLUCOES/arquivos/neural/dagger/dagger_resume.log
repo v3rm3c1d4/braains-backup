@@ -1,0 +1,43 @@
+retomando de dagger_r1 863c330b2f1745757e8be7d5458140a42f89156ba7671cc4b6a1af9d55080b18
+recoletando dataset especialista (base)...
+especialista n 132697 sucesso 0.974
+DAgger rodada 2: coletando aluno...
+ aluno sucesso 0.831 amostras 118732
+  epoch 1/14 mse=0.02913
+  epoch 2/14 mse=0.02517
+  epoch 3/14 mse=0.02363
+  epoch 4/14 mse=0.02268
+  epoch 5/14 mse=0.02186
+  epoch 6/14 mse=0.02121
+  epoch 7/14 mse=0.02072
+  epoch 8/14 mse=0.02031
+  epoch 9/14 mse=0.01998
+  epoch 10/14 mse=0.01969
+  epoch 11/14 mse=0.01945
+  epoch 12/14 mse=0.01921
+  epoch 13/14 mse=0.01904
+  epoch 14/14 mse=0.01888
+{"stage":"D_dagger_r2","trainMse":0.01888,"devMse":0.011265,"dataset":251429,"added":118732,"studentRolloutSuccess":0.831,"checkpoint":{"file":"neural/dagger/checkpoints/dagger_r2_2026-12-16T09-01-32-213Z.json","sha256":"ca0d4be2d989ec02deee855b5d5960331817a0b77c1fd84defd0c20f11f73611"}}
+DAgger rodada 3: coletando aluno...
+ aluno sucesso 0.823 amostras 113363
+  epoch 1/14 mse=0.02639
+  epoch 2/14 mse=0.02494
+  epoch 3/14 mse=0.02436
+  epoch 4/14 mse=0.02385
+  epoch 5/14 mse=0.02350
+  epoch 6/14 mse=0.02315
+  epoch 7/14 mse=0.02287
+  epoch 8/14 mse=0.02261
+  epoch 9/14 mse=0.02238
+  epoch 10/14 mse=0.02221
+  epoch 11/14 mse=0.02200
+  epoch 12/14 mse=0.02185
+  epoch 13/14 mse=0.02169
+  epoch 14/14 mse=0.02155
+{"stage":"D_dagger_r3","trainMse":0.021549,"devMse":0.013596,"dataset":364792,"added":113363,"studentRolloutSuccess":0.823,"checkpoint":{"file":"neural/dagger/checkpoints/dagger_r3_2026-12-16T09-02-28-062Z.json","sha256":"b6d1a50abe87a980225ee757b7343b0dcd332879b085eb0b060dd06aa012d10e"}}
+avaliando A/B/C/D seeds ineditas 15M...
+A_controlador 97 id 97.33 fx 96.67 {"id_L1":100,"id_L2":100,"id_L3":92,"fx_L1":100,"fx_L2":100,"fx_L3":90}
+B_neural_GA_gen099 10.66 id 20 fx 1.33 {"id_L1":4,"id_L2":2.5,"id_L3":53.5,"fx_L1":2,"fx_L2":2,"fx_L3":0}
+C_imitacao 25 id 22.83 fx 27.17 {"id_L1":38,"id_L2":25,"id_L3":5.5,"fx_L1":34,"fx_L2":30.5,"fx_L3":17}
+D_dagger_r3 79.25 id 81.17 fx 77.33 {"id_L1":100,"id_L2":99.5,"id_L3":44,"fx_L1":100,"fx_L2":98.5,"fx_L3":33.5}
+relatorio /home/hatch/workspace/projects/braains-io/neural/dagger/dagger_relatorio_2026-12-16T09-02-48-396Z.json

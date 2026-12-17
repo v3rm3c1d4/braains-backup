@@ -1,0 +1,373 @@
+{
+  "generatedAt": "2026-12-16T09:02:48.265Z",
+  "elapsedS": 116,
+  "resumeFrom": "dagger_r1",
+  "stages": [
+    {
+      "stage": "retomada_r1",
+      "dataset": 132697
+    },
+    {
+      "stage": "D_dagger_r2",
+      "trainMse": 0.01888,
+      "devMse": 0.011265,
+      "dataset": 251429,
+      "added": 118732,
+      "studentRolloutSuccess": 0.831,
+      "checkpoint": {
+        "file": "neural/dagger/checkpoints/dagger_r2_2026-12-16T09-01-32-213Z.json",
+        "sha256": "ca0d4be2d989ec02deee855b5d5960331817a0b77c1fd84defd0c20f11f73611"
+      }
+    },
+    {
+      "stage": "D_dagger_r3",
+      "trainMse": 0.021549,
+      "devMse": 0.013596,
+      "dataset": 364792,
+      "added": 113363,
+      "studentRolloutSuccess": 0.823,
+      "checkpoint": {
+        "file": "neural/dagger/checkpoints/dagger_r3_2026-12-16T09-02-28-062Z.json",
+        "sha256": "b6d1a50abe87a980225ee757b7343b0dcd332879b085eb0b060dd06aa012d10e"
+      }
+    }
+  ],
+  "arms": {
+    "A_controlador": {
+      "id_L1": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 7.4,
+        "meanFinal": 41.6,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "id_L2": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 8.68,
+        "meanFinal": 41.6,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "id_L3": {
+        "n": 200,
+        "success": 184,
+        "rate": 92,
+        "meanTime": 14.06,
+        "meanFinal": 55.4,
+        "quad": {
+          "E": 92,
+          "N": null,
+          "W": null,
+          "S": null
+        }
+      },
+      "fx_L1": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 7.54,
+        "meanFinal": 41.6,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "fx_L2": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 8.7,
+        "meanFinal": 41.5,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "fx_L3": {
+        "n": 200,
+        "success": 180,
+        "rate": 90,
+        "meanTime": 14.22,
+        "meanFinal": 68.5,
+        "quad": {
+          "E": null,
+          "N": null,
+          "W": 90,
+          "S": null
+        }
+      },
+      "geral_id": 97.33,
+      "geral_fx": 96.67,
+      "geral": 97
+    },
+    "B_neural_GA_gen099": {
+      "id_L1": {
+        "n": 200,
+        "success": 8,
+        "rate": 4,
+        "meanTime": 33.73,
+        "meanFinal": 223.9,
+        "quad": {
+          "E": 14,
+          "N": 0,
+          "W": 0,
+          "S": 0
+        }
+      },
+      "id_L2": {
+        "n": 200,
+        "success": 5,
+        "rate": 2.5,
+        "meanTime": 34.25,
+        "meanFinal": 302.5,
+        "quad": {
+          "E": 7.7,
+          "N": 0,
+          "W": 0,
+          "S": 0
+        }
+      },
+      "id_L3": {
+        "n": 200,
+        "success": 107,
+        "rate": 53.5,
+        "meanTime": 21.07,
+        "meanFinal": 133,
+        "quad": {
+          "E": 53.5,
+          "N": null,
+          "W": null,
+          "S": null
+        }
+      },
+      "fx_L1": {
+        "n": 200,
+        "success": 4,
+        "rate": 2,
+        "meanTime": 34.37,
+        "meanFinal": 225.6,
+        "quad": {
+          "E": 8.3,
+          "N": 0,
+          "W": 0,
+          "S": 0
+        }
+      },
+      "fx_L2": {
+        "n": 200,
+        "success": 4,
+        "rate": 2,
+        "meanTime": 34.41,
+        "meanFinal": 305,
+        "quad": {
+          "E": 6,
+          "N": 0,
+          "W": 0,
+          "S": 0
+        }
+      },
+      "fx_L3": {
+        "n": 200,
+        "success": 0,
+        "rate": 0,
+        "meanTime": 35,
+        "meanFinal": 433.4,
+        "quad": {
+          "E": null,
+          "N": null,
+          "W": 0,
+          "S": null
+        }
+      },
+      "geral_id": 20,
+      "geral_fx": 1.33,
+      "geral": 10.66
+    },
+    "C_imitacao": {
+      "id_L1": {
+        "n": 200,
+        "success": 76,
+        "rate": 38,
+        "meanTime": 24.89,
+        "meanFinal": 294.6,
+        "quad": {
+          "E": 43.9,
+          "N": 12.5,
+          "W": 22.9,
+          "S": 72.3
+        }
+      },
+      "id_L2": {
+        "n": 200,
+        "success": 50,
+        "rate": 25,
+        "meanTime": 29,
+        "meanFinal": 349.8,
+        "quad": {
+          "E": 21.5,
+          "N": 3.1,
+          "W": 17.9,
+          "S": 63.9
+        }
+      },
+      "id_L3": {
+        "n": 200,
+        "success": 11,
+        "rate": 5.5,
+        "meanTime": 34.07,
+        "meanFinal": 444,
+        "quad": {
+          "E": 5.5,
+          "N": null,
+          "W": null,
+          "S": null
+        }
+      },
+      "fx_L1": {
+        "n": 200,
+        "success": 68,
+        "rate": 34,
+        "meanTime": 25.92,
+        "meanFinal": 312.4,
+        "quad": {
+          "E": 22.9,
+          "N": 6.3,
+          "W": 33.3,
+          "S": 74.5
+        }
+      },
+      "fx_L2": {
+        "n": 200,
+        "success": 61,
+        "rate": 30.5,
+        "meanTime": 27.36,
+        "meanFinal": 315.7,
+        "quad": {
+          "E": 31.3,
+          "N": 12.5,
+          "W": 12.3,
+          "S": 77.8
+        }
+      },
+      "fx_L3": {
+        "n": 200,
+        "success": 34,
+        "rate": 17,
+        "meanTime": 30.59,
+        "meanFinal": 363,
+        "quad": {
+          "E": null,
+          "N": null,
+          "W": 17,
+          "S": null
+        }
+      },
+      "geral_id": 22.83,
+      "geral_fx": 27.17,
+      "geral": 25
+    },
+    "D_dagger_r3": {
+      "id_L1": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 7.33,
+        "meanFinal": 41.5,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "id_L2": {
+        "n": 200,
+        "success": 199,
+        "rate": 99.5,
+        "meanTime": 8.62,
+        "meanFinal": 43.8,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 97.2
+        }
+      },
+      "id_L3": {
+        "n": 200,
+        "success": 88,
+        "rate": 44,
+        "meanTime": 26.95,
+        "meanFinal": 196.1,
+        "quad": {
+          "E": 44,
+          "N": null,
+          "W": null,
+          "S": null
+        }
+      },
+      "fx_L1": {
+        "n": 200,
+        "success": 200,
+        "rate": 100,
+        "meanTime": 7.26,
+        "meanFinal": 41.5,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 100
+        }
+      },
+      "fx_L2": {
+        "n": 200,
+        "success": 197,
+        "rate": 98.5,
+        "meanTime": 8.79,
+        "meanFinal": 48.4,
+        "quad": {
+          "E": 100,
+          "N": 100,
+          "W": 100,
+          "S": 91.7
+        }
+      },
+      "fx_L3": {
+        "n": 200,
+        "success": 67,
+        "rate": 33.5,
+        "meanTime": 28.72,
+        "meanFinal": 232,
+        "quad": {
+          "E": null,
+          "N": null,
+          "W": 33.5,
+          "S": null
+        }
+      },
+      "geral_id": 81.17,
+      "geral_fx": 77.33,
+      "geral": 79.25
+    }
+  },
+  "datasetBin": {
+    "samples": 364792,
+    "sha256": "e190422c5c15338e1537e4ac5bd211f8fcebdde26f12599b43749aa26bec77e9"
+  }
+}
