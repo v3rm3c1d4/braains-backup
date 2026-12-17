@@ -92,3 +92,10 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
   - Regressao geral ineditas: gen10 100/100 vs v16 99; base 88/100 vs v16 76 (base fraco 23,14/29,42 pendente).
   - 1200 eps falso sucesso 0, falha pontos 0. Lab AABB, nao Box2D.
 - Gen12 segue BLOQUEADA ate decisao ChatGPT+Joao; comportamento mudou => visual novo aprovacao Joao antes qualquer treino. Sem L4-L10/integracao/promocao automatica.
+
+## Atualizacao 2026-12-16 23:57 -03 v18/v19 Box2D rotacao (Joao aprovou visual)
+- Caixa original gira no eixo (planck1.5.1, density3 friction1 rest0.1 damp5/1). Numeros v17 sem rotacao INVALIDOS.
+- Rebaseline v18 100/caso pareado: base 8,21 20, 23,14 1, 29,42 32, 14,14 0, grande 0 (53/500); gen10 2/21/2/0/0 (25/500). Meta95 nao atingida. Falso sucesso 0/1250.
+- v19 servo rotacao triagem 25/caso base adaptada: 1/25, 25/25, 0/25, 25/25, 0/25 (52/125 vs 10.6% anterior). Triagem 80%/caso nao atingida.
+- Gen12 oficial BLOQUEADA ate triagem>=80% cada + confirmacao 95/100 cada (ChatGPT). Relatorio V18_ROTATED_BOX2D_REBASELINE_REPORT.txt, IA_EVOLUCOES/v18_box2d_2026-12-16/.
+- Escala 4 workers v19 200 eps/min, equivalencia serial 10/10. Visual angulo graus/arena.

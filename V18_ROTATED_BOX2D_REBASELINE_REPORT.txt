@@ -1,0 +1,47 @@
+V18 ROTATED BOX2D REBASELINE REPORT — 2026-12-16 23:57 -03
+Joao aprovou visual v18 (caixa original gira no eixo). ChatGPT: gen12 oficial
+BLOQUEADA, rebaseline Box2D primeiro. Sem treino gen12, sem integracao.
+
+FISICA v18/v19 (planck 1.5.1 vendor, escala 30px=1m, dt1/60):
+- Debris real JSON2018 dynamic density3 friction1 restitution0.1
+  linearDamping5 angularDamping1 fixedRotation=false sleep. Rotacao inicial JSON.
+- Agente 40x40 density3 fric/rest0.01 damp5/1. Taco 12x42 density1
+  friction0 restitution1 damp1/1, soldado frente, colide SO debris.
+- Cenarios/objetos reais, falha=0 pontos, sucesso selado topologico +
+  agente dentro + centro do vao <=22px. Falso sucesso 0 em 1250 eps.
+- Numeros v17 sem rotacao (99/98/100) INVALIDOS p/ Box2D.
+
+REBASELINE v18 (controlador v17 + Box2D), 100/caso seeds pareadas 480M:
+caso        base(referencia)      gen10
+porta8,21   20/100 IC[13.3-28.9]  2/100
+porta23,14   1/100                21/100
+porta29,42  32/100                2/100
+porta14,14   0/100                 0/100
+grande149    0/100                 0/100
+Total base 53/500 (10.6%), gen10 25/500 (5%). Meta 95/caso NAO atingida.
+Causas: taco Box2D nao puxa (friction0, pull v17 era falso); stand dentro
+da caixa; agente encunha em movel/parede; caixa girada encunha no vao.
+
+CORRECOES ISOLADAS v19 (copia, v17/v18 congelados):
+Servo de empurrao ciente de rotacao, extracao diagonal grande, nav A*
+cache/margem, anti-trava geral, paredes fundidas (geometria identica).
+Rejeitados com teste: agentForce, corpo sem colisao movel, finalTorque>0,
+margem nav 64, rotacao gradual agente.
+TRIAGEM v19 25/caso: base adaptada (standOff46) porta8,21 1/25,
+23,14 25/25, 29,42 0/25, 14,14 25/25, grande149 0/25 = 52/125 (41.6%
+vs 10.6% anterior). gen10 v19 32/125. Triagem >=80%/caso NAO atingida
+(2 casos 100%, 3 casos ~0%). Sem promocao, sem gen12.
+
+ESCALA: 4 cores, 4 workers. v18 1000 eps/719s (83/min); v19 250 eps/75s
+(200/min, paredes fundidas+nav cache, fisica/timestep inalterados).
+Equivalencia deterministica serial vs 4 workers: 10/10 identicos.
+
+finalScale: gene morto, so treino_noturno contaminado; ausente motores
+v15-v19 e genes taco. Nao remover historico.
+
+CONGELADO: v17 ffc263d8, v18 664873e7, v19 8e61b97c, gen010 e3fdff3b,
+gen011 e4346e82 (candidate_diagnostic). IA_EVOLUCOES/v18_box2d_2026-12-16/
+Visual braains-treino-ia: angulo caixa graus/arena, % por caso, falhas.
+PROXIMO (fila ChatGPT): estrategia p/ casos 8,21/29,42/grande (encunhamento
+rotacao/nav stand), triagem 25/caso >=80% cada, confirmacao 95/100 cada,
+so depois gen12. L4-L10/integracao bloqueados.
