@@ -32,7 +32,7 @@ async function runPool(nWorkers,seeds,cfg){
 }
 if(require.main===module){
   (async()=>{
-    const nW=+(process.argv[2]||4),n=+(process.argv[3]||8),
+    const nW=+(process.argv[2]||8) // padrao 8 mundos: maximo medido entre 8/16/32, nunca 1,n=+(process.argv[3]||8),
       base=+(process.argv[4]||780400000),teamTime=+(process.argv[5]||300);
     const cfg={...CFG,teamTime};
     const seeds=Array.from({length:n},(_,i)=>base+i);

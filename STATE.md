@@ -154,3 +154,8 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Demo seeds780400000-7 300s: selou6/8, linha completa0/8, slots2/32, falso0. Video seed780400001 selo82s, 17 dist18, demais nao fecharam. Linha completa NAO provada; gargalo bolso SW/canto NW ratchet leste.
 - Paralelo maximo medido fisica intacta: 1 worker29,0 eps/min, 2=28,5, 4=21,5 (1,5CPU); equivalencia identica8/8. v28_parallel.js.
 - Video video_equipe_v28_linha.mp4 14s. Relatorio V28_EQUIPE_LINHA_2026-12-17.txt, IA_EVOLUCOES/v28_2026-12-17/. Joao aprova visual antes A/B; gen12 bloqueada.
+
+## Atualizacao 2026-12-17 v28 paralelo 8/16/32 + video melhor (Joao: nunca 1 mundo)
+- Benchmark 32 seeds episodios300s fisica intacta: 8 mundos18,9 eps/min, 16=15,6, 32=9,7. Resultados identicos: selou22/32, linha0/32, slots10/128, falso0.
+- Padrao operacional 8 mundos (maximo medido entre varios-mundos); nunca 1 mundo. v28_parallel.js padrao8, v28_trace_pool.js 8 mundos traces.
+- Video melhor video_equipe_v28_melhor.mp4 12,9s seed780400004: selo77,5s, linha1/4 incompleta, falso0.

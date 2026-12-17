@@ -1,0 +1,524 @@
+{
+ "workers": 8,
+ "n": 32,
+ "wallS": 101.81,
+ "epsPorMin": 18.9,
+ "ok": 0,
+ "selou": 22,
+ "slotsOkTotal": 10,
+ "falsoSucesso": 0,
+ "results": [
+  {
+   "id": 0,
+   "seed": 780400000,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 83,
+   "slotsOk": 1,
+   "slots": {
+    "15": 117,
+    "17": 9,
+    "153": 135,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 1,
+   "seed": 780400001,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 82,
+   "slotsOk": 1,
+   "slots": {
+    "15": 118,
+    "17": 18,
+    "153": 64,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 2,
+   "seed": 780400002,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78,
+   "slotsOk": 1,
+   "slots": {
+    "15": 123,
+    "17": 5,
+    "153": 129,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 3,
+   "seed": 780400003,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78,
+   "slotsOk": 0,
+   "slots": {
+    "15": 123,
+    "17": 20,
+    "153": 55,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 4,
+   "seed": 780400004,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 77.5,
+   "slotsOk": 1,
+   "slots": {
+    "15": 128,
+    "17": 18,
+    "153": 51,
+    "154": 128
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 5,
+   "seed": 780400005,
+   "ok": false,
+   "t": 187.8,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 232,
+    "153": 101,
+    "154": 129
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 6,
+   "seed": 780400006,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 80,
+   "slotsOk": 1,
+   "slots": {
+    "15": 117,
+    "17": 17,
+    "153": 65,
+    "154": 128
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 7,
+   "seed": 780400007,
+   "ok": false,
+   "t": 267.1,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 125,
+    "17": 218,
+    "153": 109,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 8,
+   "seed": 780400008,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 116,
+    "17": 21,
+    "153": 131,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 9,
+   "seed": 780400009,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78.5,
+   "slotsOk": 1,
+   "slots": {
+    "15": 127,
+    "17": 20,
+    "153": 51,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 10,
+   "seed": 780400010,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 118,
+    "17": 21,
+    "153": 68,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 11,
+   "seed": 780400011,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 88.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 131,
+    "17": 140,
+    "153": 58,
+    "154": 130
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 12,
+   "seed": 780400012,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78.5,
+   "slotsOk": 1,
+   "slots": {
+    "15": 127,
+    "17": 19,
+    "153": 66,
+    "154": 125
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 13,
+   "seed": 780400013,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 84,
+   "slotsOk": 0,
+   "slots": {
+    "15": 123,
+    "17": 74,
+    "153": 128,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 14,
+   "seed": 780400014,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 89,
+   "slotsOk": 0,
+   "slots": {
+    "15": 119,
+    "17": 57,
+    "153": 157,
+    "154": 132
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 15,
+   "seed": 780400015,
+   "ok": false,
+   "t": 267.1,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 125,
+    "17": 218,
+    "153": 109,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 16,
+   "seed": 780400016,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 80.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 118,
+    "17": 83,
+    "153": 67,
+    "154": 127
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 17,
+   "seed": 780400017,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 78.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 122,
+    "17": 26,
+    "153": 53,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 18,
+   "seed": 780400018,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 80.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 24,
+    "153": 47,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 19,
+   "seed": 780400019,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 80.5,
+   "slotsOk": 1,
+   "slots": {
+    "15": 116,
+    "17": 16,
+    "153": 63,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 20,
+   "seed": 780400020,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 79,
+   "slotsOk": 0,
+   "slots": {
+    "15": 123,
+    "17": 20,
+    "153": 63,
+    "154": 125
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 21,
+   "seed": 780400021,
+   "ok": false,
+   "t": 190.5,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 232,
+    "153": 128,
+    "154": 124
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 22,
+   "seed": 780400022,
+   "ok": false,
+   "t": 258.5,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 127,
+    "17": 219,
+    "153": 116,
+    "154": 116
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 23,
+   "seed": 780400023,
+   "ok": false,
+   "t": 183.8,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 228,
+    "153": 129,
+    "154": 132
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 24,
+   "seed": 780400024,
+   "ok": false,
+   "t": 269.1,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 221,
+    "153": 94,
+    "154": 128
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 25,
+   "seed": 780400025,
+   "ok": false,
+   "t": 258.7,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 127,
+    "17": 220,
+    "153": 116,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 26,
+   "seed": 780400026,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 88.5,
+   "slotsOk": 0,
+   "slots": {
+    "15": 123,
+    "17": 92,
+    "153": 156,
+    "154": 130
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 27,
+   "seed": 780400027,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 80,
+   "slotsOk": 1,
+   "slots": {
+    "15": 117,
+    "17": 19,
+    "153": 67,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 28,
+   "seed": 780400028,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 75,
+   "slotsOk": 0,
+   "slots": {
+    "15": 131,
+    "17": 140,
+    "153": 24,
+    "154": 143
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 29,
+   "seed": 780400029,
+   "ok": false,
+   "t": 260.7,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 127,
+    "17": 220,
+    "153": 119,
+    "154": 133
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 30,
+   "seed": 780400030,
+   "ok": false,
+   "t": 300,
+   "centro": null,
+   "sealT": 84.5,
+   "slotsOk": 1,
+   "slots": {
+    "15": 120,
+    "17": 19,
+    "153": 59,
+    "154": 126
+   },
+   "linhaCompleta": false
+  },
+  {
+   "id": 31,
+   "seed": 780400031,
+   "ok": false,
+   "t": 267,
+   "centro": null,
+   "sealT": null,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 221,
+    "153": 108,
+    "154": 126
+   },
+   "linhaCompleta": false
+  }
+ ]
+}

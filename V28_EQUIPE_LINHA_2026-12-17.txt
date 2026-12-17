@@ -6,3 +6,12 @@ Paralelo maximo medido (fisica/timestep intactos dt1/60, 8 seeds demo300s): 1 wo
 Video video_equipe_v28_linha.mp4 14s 720x896 replay real seed780400001 (selador fecha grande, equipe bota caixas na linha; linha nao completa no fim).
 Motor v28_equipe_linha.js SHA fdbd90ff...; IA_EVOLUCOES/v28_2026-12-17/.
 Proximo: Joao aprova visual/video antes A/B; melhorar ratchet/rota 15/154; gen12/integracao bloqueados.
+
+ATUALIZACAO PARALELO 8/16/32 (Joao: nunca 1 mundo, maximo capacidade)
+Benchmark 32 seeds 780400000-31, episodios300s sim, fisica/timestep intactos dt1/60:
+- 8 mundos: 101,81s parede, 18,9 eps/min
+- 16 mundos: 123,05s, 15,6 eps/min
+- 32 mundos: 197,25s, 9,7 eps/min
+Resultados identicos 8/16/32 (sha resultados 5ec8e74a680d545c): selou22/32, linha completa0/32, slots10/128, falso sucesso0.
+Padrao operacional: 8 mundos (mais rapido dos varios-mundos medidos); 16/32 rodam mas contencao CPU (celula1,5CPU) derruba throughput. Nunca 1 mundo.
+Video melhor video_equipe_v28_melhor.mp4 12,9s 720x960 seed780400004 (melhor de 32; traces top8 em 8 mundos teamTime600): selo77,5s, 153 entra no slot (dist9 t~180) depois deslocada p/51, 17 na linha dist17-18, 15/154 longe. Linha 1/4, incompleta, falso0.
