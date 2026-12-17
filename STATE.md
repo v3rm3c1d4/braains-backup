@@ -246,3 +246,15 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - Capacidade medida: 2 mundos 203.7 eps/min maximo agora; 3=174.6,4=148.1,5=135.9,6=122.3,8=106.4, identicos. Fisica intacta.
 - A/B125 pareado sementes novas: base 116/125 (19,25,25,24,23) vs hibrido 115/125 (18,25,25,24,23), falso 0. REJEITADO nao promover.
 - Video video_hibrido_v40.mp4; relatorio V40_HIBRIDO_BASE_BC_2026-12-17.txt; backup IA_EVOLUCOES/v40_hibrido_base_bc_2026-12-17/.
+
+## Atualizacao 2026-12-17 v42 ZERO so humanas (ordem Joao: revogado DAgger/hibrido/antigo)
+- REVOGADO DAgger/hibrido/modelo antigo como professor/inicializacao. Arquivos v41 DAgger apagados sem coleta/treino.
+- Novo modelo do zero SOMENTE 50 demonstracoes humanas Teach ids2-51. Auditoria antes de treinar:
+  metadados integrais 36833 frames 60Hz/6856760 bytes; stride6 6159 frames sha256 6cd72894...;
+  amostra JSONL integral id21 header/footer/contatos verificada. JSONL integral segue no Space (getepisodecontent).
+- Achados: comecos identicos por grupo (5 caixas/6 jogadores, sem variedade spawn); id26/id32 final_err 32.5/40.9
+  apesar success (fecharam e derivaram: truncar no 1o sealed+centro<=22); idle mediano 0.32-0.56 (filtrar);
+  grande+door1 67% frames (balancear); door4 centro(800,3040) tile(12,47) nao (14,14).
+- Relatorio IA_EVOLUCOES/v42_zero_so_humanas_2026-12-17/AUDITORIA_JSONL_HUMANAS_2026-12-17.txt + auditoria_por_episodio.json.
+- Proximo: treinar do zero so humanas com filtros da auditoria, holdout por episodio, maximo mundos medido,
+  fisica intacta, video; sem promover/integrar sem validacao Joao.

@@ -1,0 +1,39 @@
+V42 ZERO SO HUMANAS - AUDITORIA ANTES DE TREINAR (2026-12-17)
+REVOGADO: DAgger, hibrido base+BC, modelo antigo/base como professor ou inicializacao.
+Novo modelo: do zero, SOMENTE as 50 demonstracoes humanas do Joao (Teach ids 2-51).
+Arquivos v41 DAgger criados nesta sessao foram apagados antes de qualquer coleta/treino.
+
+FONTE AUDITADA
+- Space braains-teach-v1, acao listepisodes: 51 total, 50 boas, quota portas [10,10,10,10] + grande 10.
+- JSONL integral via getepisodecontent (header+frames 60Hz+footer), amostra integral id21 verificada:
+  header map two_houses_35x57_json2018, physics planck_box2d_scale30_step_1/60,
+  controls independent_aim_conserved_angcap8_move_curve_1.5, center_tol_px 22;
+  frame {t,p[6],b[6],in[5],c contatos,err,sealed}; footer success/sealed/approved/final_err/min_err.
+- Metadados integrais das 50: 36833 frames 60Hz, 6856760 bytes JSONL.
+- Export stride6 (10Hz) conferido: 6159 frames, sha256 6cd728940e17f4ee78f20e503507991e88c9cfe69fe648469f04f030421c0977.
+- LIMITACAO: JSONL integral completo nao foi despejado byte a byte no repo (acao devolve conteudo ao agente,
+  sem pipe p/ arquivo); auditoria = metadados integrais 50/50 + frames stride6 50/50 + amostra integral id21.
+  Nao alegar JSONL integral neste repo; ele segue no Space, acessivel por getepisodecontent id a id.
+
+ACHADOS QUE MUDAM O TREINO
+1. Comecos IDENTICOS por grupo: so 5 posicoes iniciais de caixa e 6 de jogador nas 50.
+   Sem variedade de spawn/angulo/lado. Modelo novo aprende estes 5 cenarios, nao navegacao geral.
+   door1 centro(544,1376) caixa58x58 err_ini166 jogador-caixa373px, 9021 frames;
+   door2 centro(1504,928) 56x56 err98 dist192, 2694 frames;
+   door3 centro(1888,2720) 56x56 err93 dist142, 6194 frames;
+   door4 centro(800,3040) tile(12,47) NAO (14,14), 56x56 err167 dist69, 3170 frames;
+   grande centro(544,1376) 128x56 err376 dist68, 15754 frames (43% de todos frames).
+2. 2/50 terminam FORA do centro apesar de success/sealed: id26 final_err32.47, id32 final_err40.888
+   (min_err deles 6.4 e 2.4: fecharam e depois derivaram). Cauda pos-sucesso ensina sair do centro.
+   Regra novo treino: truncar no primeiro sealed+centro<=22; nunca treinar cauda pos-sucesso.
+3. Muitos frames parados: idle mediano por grupo 0.32-0.56 (move~0). Sem filtro, modelo aprende ficar parado.
+   Regra: remover/downweight idle e frames repetidos; manter recuperacoes com contato.
+4. Mira ativa alta (mediana 0.55-0.94 por grupo): acao humana e mover+mirar independentes, treinar as duas.
+5. Desbalanceamento: grande+door1 = 24775/36833 frames (67%). Balancear por grupo/episodio, nao por frame cru.
+6. err no frame e amostrado/defasado (id21: err repete e salta); recalcular centro pela posicao caixa-porta.
+
+DECISAO
+- Auditoria APROVA treinar do zero so humanas COM os filtros acima (truncar pos-sucesso, anti-idle,
+  balancear grupos, holdout por episodio). Sem pesos antigos, sem professor base, sem DAgger/hibrido.
+- Expectativa honesta: com comecos identicos, generalizacao p/ spawn longe/posicoes novas NAO esta provada
+  pelas 50; avaliar primeiro nos mesmos 5 cenarios e declarar o limite.
