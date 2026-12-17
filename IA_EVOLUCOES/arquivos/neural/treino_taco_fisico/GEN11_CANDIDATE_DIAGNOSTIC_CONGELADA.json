@@ -1,0 +1,10 @@
+{
+ "status": "candidate_diagnostic",
+ "promovida": false,
+ "congeladaEm": "2026-12-16T22:28-03:00",
+ "motivo": "ChatGPT backup8(2): congelar na fronteira segura, nao promover; validacao 72 vs 74 e revalidacao 74 vs 75 (L2), grande 0%, porta14,14 0%",
+ "gen12": "bloqueada",
+ "L4_L10": "bloqueado",
+ "integracao": "bloqueada",
+ "gen011Sha256": "e4346e82c2d096d2e9a84381daf3a90c245ef049da8d9f78633a609ea9501d72"
+}

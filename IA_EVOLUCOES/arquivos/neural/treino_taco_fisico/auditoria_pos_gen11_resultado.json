@@ -1,0 +1,283 @@
+{
+ "stamp": "2026-12-17T01:29:44.193Z",
+ "status": "gen11 candidate_diagnostic CONGELADA, nao promovida; gen12/L4-L10/integracao bloqueadas",
+ "fitnessFalhaZero": {
+  "motor": "v15_motor_taco.js",
+  "regra": "falha pontos=0; so selado+centro<=22 pontua 700-14*desvio+300",
+  "pontosFalhaTotalTestes": 0
+ },
+ "finalScale": {
+  "presenteEm": "treino_noturno contaminado (GENES/BASE)",
+  "presenteMotorV15": false,
+  "presenteGenesTaco": false,
+  "efeitoGen11": "nenhum, gene nao lido pelo motor v15 nem evoluido no taco"
+ },
+ "grande": {
+  "gen11": {
+   "nome": "gen11 movel grande 128x56 id149 quarto8,21",
+   "n": 25,
+   "ok": 0,
+   "sucessoPct": 0,
+   "semPlano": 0,
+   "deslocamentoMedioPx": 0,
+   "distFinalMediaPx": 379,
+   "batContatoMedio": 0,
+   "retiradaParede": 0,
+   "pontosFalhaTotal": 0,
+   "pontosSucessoTotal": 0,
+   "escolhidos": {
+    "149 128x56": 25
+   }
+  },
+  "gen010": {
+   "nome": "gen010 movel grande 128x56 id149 quarto8,21",
+   "n": 25,
+   "ok": 0,
+   "sucessoPct": 0,
+   "semPlano": 0,
+   "deslocamentoMedioPx": 4.2,
+   "distFinalMediaPx": 376.7,
+   "batContatoMedio": 187,
+   "retiradaParede": 0,
+   "pontosFalhaTotal": 0,
+   "pontosSucessoTotal": 0,
+   "escolhidos": {
+    "149 128x56": 25
+   }
+  }
+ },
+ "porta1414": {
+  "gen11": {
+   "nome": "gen11 porta 14,14",
+   "n": 25,
+   "ok": 0,
+   "sucessoPct": 0,
+   "semPlano": 0,
+   "deslocamentoMedioPx": 34.9,
+   "distFinalMediaPx": 107.7,
+   "batContatoMedio": 18,
+   "retiradaParede": 0,
+   "pontosFalhaTotal": 0,
+   "pontosSucessoTotal": 0,
+   "escolhidos": {
+    "3 56x56": 25
+   }
+  },
+  "gen010": {
+   "nome": "gen010 porta 14,14",
+   "n": 25,
+   "ok": 0,
+   "sucessoPct": 0,
+   "semPlano": 0,
+   "deslocamentoMedioPx": 51.4,
+   "distFinalMediaPx": 115.3,
+   "batContatoMedio": 174,
+   "retiradaParede": 2,
+   "pontosFalhaTotal": 0,
+   "pontosSucessoTotal": 0,
+   "escolhidos": {
+    "3 56x56": 25
+   }
+  }
+ },
+ "revalidacaoPareada": {
+  "seeds": "470000000+room*100000+i 25/quarto ineditas",
+  "gen11": {
+   "fitness": 831.84,
+   "pct": [
+    75,
+    74,
+    74,
+    52
+   ],
+   "counts": [
+    75,
+    74,
+    74,
+    13
+   ],
+   "ns": [
+    100,
+    100,
+    100,
+    25
+   ],
+   "grandePct": 0,
+   "centroMedio": 35.2,
+   "pontosMedio": 654.6,
+   "batContatoMedio": 501,
+   "tempoMedio": 28.7,
+   "porPorta": {
+    "8,21": {
+     "ok": 24,
+     "n": 25
+    },
+    "23,14": {
+     "ok": 25,
+     "n": 25
+    },
+    "29,42": {
+     "ok": 25,
+     "n": 25
+    },
+    "14,14": {
+     "ok": 0,
+     "n": 25
+    }
+   }
+  },
+  "gen010Anterior": {
+   "fitness": 844.56,
+   "pct": [
+    75,
+    77,
+    75,
+    52
+   ],
+   "counts": [
+    75,
+    77,
+    75,
+    13
+   ],
+   "ns": [
+    100,
+    100,
+    100,
+    25
+   ],
+   "grandePct": 0,
+   "centroMedio": 33.9,
+   "pontosMedio": 667.7,
+   "batContatoMedio": 528,
+   "tempoMedio": 28.7,
+   "porPorta": {
+    "8,21": {
+     "ok": 25,
+     "n": 25
+    },
+    "23,14": {
+     "ok": 25,
+     "n": 25
+    },
+    "29,42": {
+     "ok": 25,
+     "n": 25
+    },
+    "14,14": {
+     "ok": 0,
+     "n": 25
+    }
+   }
+  },
+  "deltaPp": [
+   0,
+   -3,
+   -1,
+   0
+  ]
+ },
+ "validacaoOriginal460M": {
+  "seeds": "460000000+room*100000+i, 25/quarto=100, pareado",
+  "gen11": {
+   "fitness": 810.11,
+   "pct": [
+    75,
+    72,
+    72,
+    52
+   ],
+   "counts": [
+    75,
+    72,
+    72,
+    13
+   ],
+   "ns": [
+    100,
+    100,
+    100,
+    25
+   ],
+   "grandePct": 0,
+   "centroMedio": 39.3,
+   "pontosMedio": 632.1,
+   "batContatoMedio": 488,
+   "tempoMedio": 28.4,
+   "porPorta": {
+    "8,21": {
+     "ok": 22,
+     "n": 25
+    },
+    "23,14": {
+     "ok": 25,
+     "n": 25
+    },
+    "29,42": {
+     "ok": 25,
+     "n": 25
+    },
+    "14,14": {
+     "ok": 0,
+     "n": 25
+    }
+   }
+  },
+  "gen010Anterior": {
+   "fitness": 825.36,
+   "pct": [
+    75,
+    75,
+    74,
+    52
+   ],
+   "counts": [
+    75,
+    75,
+    74,
+    13
+   ],
+   "ns": [
+    100,
+    100,
+    100,
+    25
+   ],
+   "grandePct": 0,
+   "centroMedio": 34.5,
+   "pontosMedio": 642.4,
+   "batContatoMedio": 462,
+   "tempoMedio": 27.5,
+   "porPorta": {
+    "8,21": {
+     "ok": 24,
+     "n": 25
+    },
+    "23,14": {
+     "ok": 25,
+     "n": 25
+    },
+    "29,42": {
+     "ok": 25,
+     "n": 25
+    },
+    "14,14": {
+     "ok": 0,
+     "n": 25
+    }
+   }
+  },
+  "deltaPp": [
+   0,
+   -3,
+   -2,
+   0
+  ]
+ },
+ "hashes": {
+  "gen011": "e4346e82c2d096d2e9a84381daf3a90c245ef049da8d9f78633a609ea9501d72",
+  "gen010": "e3fdff3ba36e332232f6c6f68b721adacb5a6e2a08ab24335dfa49038cedb91e",
+  "motorV15": "3f232cacc4a1dc80999c714016dea3e3e628a313280a1f27a86d818b0b26b776",
+  "gate": "978b957739b15731c6186040e6e824d79b011bfebe7823e571cab89adf11b3ba"
+ }
+}

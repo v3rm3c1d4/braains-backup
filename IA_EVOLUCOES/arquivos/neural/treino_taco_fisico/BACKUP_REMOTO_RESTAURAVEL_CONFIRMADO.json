@@ -1,0 +1,13 @@
+{
+ "confirmado": true,
+ "commit": "345fbd28f493d147846d11f25c65d94e28f86d67",
+ "head": "345fbd28",
+ "arquivos": "1205/1205",
+ "manifestoSha256": "60aeae4bd91945cab91c69cb47086aea0d6a8aa0b1d99e5e911514c5461044e0",
+ "gen010Sha256": "e3fdff3ba36e332232f6c6f68b721adacb5a6e2a08ab24335dfa49038cedb91e",
+ "restauracaoRemota": "OK",
+ "restauracaoRemotaAmostra": "OK",
+ "repo": "v3rm3c1d4/braains-backup",
+ "registradoEm": "2026-12-16T22:23-03:00",
+ "fonte": "relatorio agente backup (head 345fbd28, 1205/1205, MANIFESTO.json 60aeae4b, gen010 e3fdff3b, restauracao remota amostra OK)"
+}

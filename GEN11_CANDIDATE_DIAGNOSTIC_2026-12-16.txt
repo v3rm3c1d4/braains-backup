@@ -1,0 +1,34 @@
+GEN11 candidate_diagnostic CONGELADA — 2026-12-16 (America/Sao_Paulo)
+NAO promovida. Gen12/L4-L10/integracao BLOQUEADAS (ChatGPT backup8(2)).
+
+BACKUP GATE: remoto restauravel confirmado head 345fbd28, 1205/1205,
+MANIFESTO.json sha 60aeae4b, gen010 e3fdff3b, restauracao remota amostra OK.
+Arquivo: neural/treino_taco_fisico/BACKUP_REMOTO_RESTAURAVEL_CONFIRMADO.json
+
+CORRECAO FITNESS: motor copia nova v15_motor_taco.js, FALHA=0 pontos.
+So selado + centro do vao <=22px pontua (700-14*desvio+300).
+Teste isolado: pontos de falha total = 0 em 100 episodios grande/porta.
+finalScale: gene so do treino_noturno contaminado; ausente motor v15 e
+genes taco; efeito na gen11 = nenhum.
+
+GEN11 (L0-L3 aprovados, sem L4-L10, log10/checkpoint25, 1358 episodios):
+Treino campeao pct L0-L3 75/75/75/66.7, grande 0%, centro 32.9px.
+Validacao inedita pareada 460M 100 eps: gen11 75/72/72/52 vs gen010
+75/75/74/52 (delta L2 -2pp); centro 39.3 vs 34.5px; tempo 28.4 vs 27.5s;
+pontos 632.1 vs 642.4. Por porta gen11: 8,21 22/25, 23,14 25/25,
+29,42 25/25, 14,14 0/25. Gen010: 24/25, 25/25, 25/25, 0/25.
+Revalidacao pareada 470M 100 eps: gen11 75/74/74/52 vs gen010
+75/77/75/52 (delta L2 -1pp); centro 35.2 vs 33.9px; tempo 28.7=28.7s;
+pontos 654.6 vs 667.7. Por porta gen11: 24/25,25/25,25/25,0/25.
+=> gen11 NAO evoluiu vs anterior; pior nas duas validacoes. Nao promover.
+
+FALHAS ESTRUTURAIS ISOLADAS (v15, seeds480/481M, 25/cfg):
+Movel grande real 128x56 id149: gen11 0/25 deslocamento 0px contato0;
+gen010 0/25 deslocamento 4.2px. Descolar grande da parede NAO provado.
+Porta 14,14: gen11 0/25 deslocamento 34.9px distFinal 107.7px;
+gen010 0/25 deslocamento 51.4px distFinal 115.3px. Quebrado nos dois.
+
+HASHES: gen011 e4346e82c2d096d2e9a84381daf3a90c245ef049da8d9f78633a609ea9501d72
+motorV15 3f232cacc4a1dc80999c714016dea3e3e628a313280a1f27a86d818b0b26b776
+auditoria ce9cb998e34fc760edb1c3c3692a9dece465dded85fa3f72ab79c69a05e75c29
+Lab dt1/60 AABB sem rotacao, nao Box2D. Sem nova geracao apos gen11.
