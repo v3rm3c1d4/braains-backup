@@ -240,3 +240,9 @@ Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caix
 - Triagem 25/grupo pareada: base 115/125 (19,25,25,24,22), BC puro 0/125, falso 0. REJEITADO nao promover.
 - Causa provavel: Teach comeca dentro comodo; triagem spawn longe sem navegacao ensinada. Porta4 Teach (12,47) != 14,14 protocolo.
 - Video video_imitacao_v39.mp4; relatorio V39_IMITACAO_TEACH_2026-12-17.txt; backup IA_EVOLUCOES/v39_imitacao_teach_2026-12-17/.
+
+## Atualizacao 2026-12-17 v40 hibrido base+BC fino
+- Base navega; BC v39 so push perto caixa/porta como freio fino (direcao/face base intactas). Blend/lateral rejeitados no dev.
+- Capacidade medida: 2 mundos 203.7 eps/min maximo agora; 3=174.6,4=148.1,5=135.9,6=122.3,8=106.4, identicos. Fisica intacta.
+- A/B125 pareado sementes novas: base 116/125 (19,25,25,24,23) vs hibrido 115/125 (18,25,25,24,23), falso 0. REJEITADO nao promover.
+- Video video_hibrido_v40.mp4; relatorio V40_HIBRIDO_BASE_BC_2026-12-17.txt; backup IA_EVOLUCOES/v40_hibrido_base_bc_2026-12-17/.

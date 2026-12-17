@@ -1,0 +1,18 @@
+V40 HIBRIDO base navegacao + BC V39 fino (consenso; Joao: maximo mundos, fisica intacta)
+Design congelado antes A/B: base navega/extrai/alinhar; BC so mode push, agente-caixa<=110px
+e caixa-porta<=100px, freio fino scale=clamp(0.75+0.25*dot(base,BC),0.55,1).
+Direcao e face da base intactas; BC nao gira taco nem reverte empurrao. Fisica dt1/60 intacta.
+Dev 783M 5/grupo (descartado, nao oficial): blend direto 0.4 e correcao lateral BC
+destruiram (15/25 e 20/25 vs base 23/25); freio fino 23/25 = base. So entao congelado.
+CAPACIDADE mesma carga 50 hibrido, resultados identicos 48/50 em todos:
+2 mundos 203.7 eps/min (maximo medido agora); 3=174.6; 4=148.1; 5=135.9; 6=122.3; 8=106.4.
+Mais mundos = mais lento nesta maquina/contencao atual; usado maximo medido, nunca 1.
+A/B oficial pareado 25/grupo sementes novas 784200000+g*10000+i, selo+centro<=22, falso 0:
+BASE: 19,25,25,24,23 = 116/125 (92.8%), tempo medio sucesso 50.1s.
+HIBRIDO: 18,25,25,24,23 = 115/125 (92.0%), tempo medio sucesso 50.6s, BC ticks 61918.
+Pares: ambos 114, so base 2, so hibrido 1, nenhum 8. Erros 0. 158.8 eps/min no A/B.
+GATE NAO ATINGIDO (hibrido -1, grupo 8,21 inferior). REJEITADO, nao promover/integrar.
+Leitura: BC Teach nao agrega nem como freio fino; base v27/v38 segue melhor.
+Proximo util: Teach comecando do spawn/navegacao, ou DAgger nos estados da base.
+Video video_hibrido_v40.mp4 (retrato: selou centro21 vs falhou onde base selou).
+Backup IA_EVOLUCOES/v40_hibrido_base_bc_2026-12-17/.
