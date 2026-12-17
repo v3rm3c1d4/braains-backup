@@ -1,0 +1,20 @@
+V23 PORTAS + GRANDE149 — 2026-12-17 (Box2D rotacao, falha=0, sem permissao ordem Joao)
+Diagnostico grande149: extracao diagonal gira -20..-48 e encunha oeste;
+primitiva Sim face SW vel NW extrai dy-50 gira -76 (vertical), mas nav
+real varre taco e empurra oeste; grandeServo estado nao confiavel ainda.
+Grande149 segue 0/25. Meta triagem >=20/25 NAO atingida; visual Joao
+antes 100 mantido, confirmacao100/gen12 bloqueadas.
+Portas dev610M sweep: standOff38 porta29,42 22/25 vs base17, 14,14 25=25;
+standOff54 regrediu 14,14 8/25. V23: standOff38 SO porta29,42 (hibrido),
+8,21 34, demais 46; pivot gate so grande desligado (bug corrigido).
+A/B PAREADO 25/caso seeds INEDITAS 620M, 4 workers, v23 vs v22:
+caso        v23        v22
+porta8,21   17/25      17/25
+porta23,14  25/25      25/25
+porta29,42  23/25      19/25
+porta14,14  24/25      24/25
+grande149   0/25       0/25
+TOTAL       89/125 (71.2%) 85/125 (68.0%)
+Falso sucesso 0/250, falha com pontos 0.
+Meta95/100 cada NAO atingida. Proximo: grande extracao confiavel
+(primitiva face SW sem varredura), 8,21; grupo so preparacao.

@@ -116,3 +116,9 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - A/B 25/caso ineditas540M: v22 84/125 vs v21 71/125; 8,21 21 vs8, 23,14 25=25, 29,42 16=16, 14,14 22=22, grande 0=0. Falso0.
 - Meta95 nao atingida, gen12 bloqueada. Relatorio V22_GRANDE_821_2026-12-17.txt, IA_EVOLUCOES/v22_2026-12-17/.
 - ChatGPT atual backup8(3): https://chatgpt.com/c/6b235901-5970-83e9-b711-4d9f055edc37
+
+## Atualizacao 2026-12-17 v23 portas/grande (sem permissao, ordem Joao)
+- Grande149 diagnostico: diagonal encunha oeste; primitiva face SW vel NW extrai dy-50 gira-76 no Sim, nav real varre taco; grandeServo nao confiavel, segue 0/25.
+- Sweep dev610M: standOff38 porta29,42 22 vs17, 14,14 25=25. V23 standOff38 so 29,42.
+- A/B 25/caso ineditas620M: v23 89/125 vs v22 85/125; 8,21 17=17, 23,14 25=25, 29,42 23 vs19, 14,14 24=24, grande 0=0. Falso0.
+- Meta95 nao atingida, gen12/confirmacao100 bloqueadas, visual Joao antes100. Relatorio V23_PORTAS_GRANDE_2026-12-17.txt, IA_EVOLUCOES/v23_2026-12-17/.
