@@ -1,0 +1,75 @@
+BRAAINS.IO - RELATORIO V16 MOVEL GRANDE + PORTA 14,14
+Data: 2026-12-16 noite (-03) | Fila ChatGPT backup 8 (2) | SEM gen nova, SEM treino
+Criterio ChatGPT: 100 tentativas/objeto (5 blocos x20 seeds), meta 95/100,
+falso sucesso 0, IC95, visual. Sucesso = selo topologico (flood rua nao chega
+ao interior) + agente dentro + centro do movel <=22px do centro do vao.
+Falha = 0 pontos (v15 mantido). Lab dt1/60 AABB sem rotacao, NAO Box2D/jogo.
+
+RESULTADO (atual v16 vs anterior v15, mesmas seeds)
+- Movel grande real 128x56 id149 (porta 8,21, forceId, seeds 450000000+i):
+  base  99/100 = 99,0% IC95[94,6-99,8] blocos 20/20 20/20 20/20 20/20 19/20
+        vs v15 0/25. Centro medio sucesso 15,0px, tempo 37,6s.
+  gen10 99/100 = 99,0% IC95[94,6-99,8] vs v15 0/25. Centro 19,7px, 39,1s.
+  META 95 ATINGIDA. Unica falha seed +90 (pull norte trava em y~1500).
+- Porta 14,14 (movel id3 56x56, seeds 440300000+i):
+  base  70/100 = 70,0% IC95[60,4-78,1] vs v15 0/25. Centro 14,0px, 67,0s.
+  gen10 93/100 = 93,0% IC95[86,3-96,6] blocos 19/19/19/18/18 vs v15 0/25.
+        Centro 12,9px, 66,4s.
+  META 95 NAO atingida (gen10 perto; base longe). Falha tipica: movel empurrado
+  p/ canto SE (988,996), empurrao oeste bloqueado pela parede do canto e
+  oscilacao nav/push; pull perpendicular testado e REJEITADO (piorou geral).
+- Regressao 100 pareada 4 portas reais (25/porta, seeds 440000000+room*100000+i):
+  base  v16 65/100 vs v15 62/100 (discordantes soV16 22, soV15 19).
+        Por porta v16/v15: 8,21 20/16; 23,14 18/21; 29,42 11/25; 14,14 16/0.
+        REGRESSAO base na 29,42 nao resolvida.
+  gen10 v16 95/100 IC95[88,8-97,8] vs v15 69/100 (discordantes 29/3).
+        Por porta: 24/20, 24/24, 23/25, 24/0.
+- 900 episodios total: falso sucesso 0, falha com pontos 0.
+
+AUDITORIA GEOMETRIA REAL (JSON 2018, sem inventar)
+- id149 128x56 centro(352,1703), fundo1731 encosta parede sul (tile27 topo1728).
+  Stand oeste antigo x=262 cai na margem da parede oeste (agente raio20, centro
+  min276) e corredor oeste ocupado por id15/17 => contato taco escolhido 0,
+  deslocamento ~3px (causa do 0/25). Corredor row22 x384-512 exige centro x448.
+  id153 58x58 em (383,1336) bloqueia contorno norte se movel sobe demais.
+- Porta 14,14 centro(928,928), interior x960-1152 y832-1024, id3 56x56
+  centro(997,958) AABB x969-1025 y930-986. Gap fisico norte 34px (896-930),
+  agente 40 passa espremido. Causas 0%: A* tiles selava unico corredor
+  (planner empurrava leste primeiro) + nav longe caia no fallback e travava.
+  Geometria VIAVEL, provado por 93/100 gen10; nao e inviavel.
+- Bug de criterio achado: movel sobre tile central do spawn => comp=-1 =>
+  sealed=false mesmo selado (6 falhas falsas do id149). Corrigido: rua = comp
+  do tile livre mais perto do centro do spawn. Nao muda fisica.
+- Spawn dentro do AABB do movel gigante id151 (173x331) travava nav (6 falhas);
+  side-step destravado longe da porta so no stage do movel grande.
+
+CORRECOES V16 (copia do v15; v14/v15/checkpoints intactos)
+1. Movel grande stages: pull leste ate centro448, pull norte alinhado x448 ate
+   y=porta+22, contorno norte/oeste (370,1287)->(330,1287)->(330,y)->stand,
+   empurra leste c/ correcao norte. Pull = taco atras do movel, contato real.
+2. Planner: stand interior aceito se movel sobre o vao e agente alcanca tile
+   da porta (gap fisico que tiles nao veem).
+3. Nav: entrada fisica pelo vao c/ waypoints lado livre, so do lado de fora
+   (proj<40) e so movel-no-vao/grande; nav longe rota p/ fora do vao.
+4. sealed(): spawn coberto nao abre passagem (acima).
+5. Side/recovery longe da porta so stage0 (destrava spawn, nao atrapalha vao).
+
+VISUAL (comportamento mudou; preparar, NAO treinar)
+- v16_demo_visual.html: replay da simulacao real (id149 sela 706pts centro21px;
+  14,14 sela 790pts centro15px), retrato, botoes por cenario. Aguardando
+  aprovacao Joao no celular antes de qualquer treino (regra visual-antes).
+
+HASHES SHA-256
+- v16_motor_taco.js 6ce89fcadbe91542d5383977063e8be3d0742b18d6e20f4c82567beed9990559
+- v15_motor_taco.js 3f232cacc4a1dc80999c714016dea3e3e628a313280a1f27a86d818b0b26b776
+- v16_teste.js bb00c476bf6bb66d5a7c53297553eb3dd35069fcabe967ad7e0b6c84a6c8962c
+- v16_teste_resultado.json 41784c78dada2c6e0bfc92cdd4e040673a1b627b86df027bfaf0f8977df041c1
+- v16_demo_visual.html 6b6a38f8c9b05448f8f1f8c878ffb67a1addebd617510a140ddfa71e04361a86
+- gen010.json e3fdff3ba36e332232f6c6f68b721adacb5a6e2a08ab24335dfa49038cedb91e
+
+LIMITES / PROXIMO
+- Lab AABB dt1/60 sem rotacao, nao Box2D, nao build principal. Sem promocao,
+  sem gen12, sem L4-L10, sem integracao. Gen11 segue candidate_diagnostic
+  congelada; fitness falha=0 (v15/v16); finalScale morto auditado a parte.
+- Pendente p/ meta95 porta 14,14 base e regressao 29,42 base: correcao
+  isolada nova + revalidacao 100/objeto + visual aprovado Joao.

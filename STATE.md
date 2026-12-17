@@ -69,3 +69,16 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Relatorio: RECUPERACAO_EVOLUTIVA_STATUS_2026-12-16.txt (relatorios/ e repo_backup/).
 - Proxima tarefa: fechar Etapa1 backup remoto restauravel (incluir taco), publicar STATE/LOG/CURRENT+relatorio, enviar raw ChatGPT.
 - Etapa1 local 22:02: treino_taco_fisico incluido append-only no IA_EVOLUCOES (17 arq; total 1197, hashes 1197/1197 OK; manifesto 2131 preservado). Publicacao git pendente credencial (ver LOG).
+
+## Atualizacao 2026-12-16 22:51 -03 gen11/fitness/v16 (ChatGPT backup 8 (2))
+- Backup remoto restauravel CONFIRMADO 22:21: head 345fbd28, 1205/1205 arquivos, MANIFESTO.json 60aeae4b, gen010 e3fdff3b, restore remoto amostra OK (binarios via binarios_b64/).
+- Gen11 rodou e foi CONGELADA candidate_diagnostic (ordem ChatGPT): sem promocao/descarte/sobrescrita. Gen12+ BLOQUEADA, L4-L10 so plano, integracao Two Houses proibida.
+- Fitness corrigida v15/v16: FALHA=0 pontos; so selado+centro vao<=22px pontua. Teste mecanica isolado anterior (base 62 vs gen010 69/100) NAO prova evolucao (pontuacao premiava falha).
+- Auditoria evolutiva: genetica funciona, fitness saturada, gene finalScale morto, campeao protegido por empate. Relatorio em IA_EVOLUCOES/auditoria_evolutiva_2026-12-16/.
+- V16 correcoes isoladas sem gen nova (relatorio V16_MOVEL_GRANDE_PORTA1414_2026-12-16.txt, IA_EVOLUCOES/v16_2026-12-16/):
+  - Movel grande 128x56 id149: 99/100 base e gen10 (meta95 OK) vs v15 0/25. IC95[94,6-99,8], falso sucesso 0.
+  - Porta 14,14: gen10 93/100 IC95[86,3-96,6], base 70/100, vs v15 0/25. Meta95 NAO atingida.
+  - Regressao 100 pareada: gen10 v16 95 vs v15 69; base 65 vs 62 (regressao base porta 29,42: 11 vs 25).
+  - 900 eps: falso sucesso 0, falha com pontos 0. Lab AABB dt1/60, nao Box2D.
+  - Visual demo v16_demo_visual.html preparado (replay real), NAO treinar; aprovacao Joao pendente.
+- Proximo: apresentar Joao/ChatGPT, correcao isolada 14,14 base + 29,42 base, revalidar 100/objeto. Sem treino/gen12 sem autorizacao expressa.

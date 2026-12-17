@@ -33,3 +33,12 @@ Atualizado: 2026-12-16T05:13-03:00
 - [ ] Publicar STATE/LOG/CURRENT+relatorio GitHub, enviar raw ChatGPT backup 8 (1).
 - [ ] Etapa3 mecanica taco/pontuacao reproduzivel; Etapa4 visual celular aprovacao Joao; Etapa5 diagnostico isolado.
 - BLOQUEADO: gen2/gen11, treino oficial, L4-L10, integracao Two Houses ate autorizacao expressa Joao.
+
+## V16 2026-12-16 22:51 -03
+- [x] Gen11 congelada candidate_diagnostic; fitness falha=0 v15/v16.
+- [x] Movel grande id149 99/100 (meta95 OK); porta 14,14 gen10 93/100 base 70/100 (meta nao).
+- [x] Regressao 100: gen10 95 vs 69 anterior; base 65 vs 62.
+- [x] Relatorio+visual demo+IA_EVOLUCOES/v16_2026-12-16/ hashes OK.
+- [ ] Publicar lote GitHub (STATE/CURRENT/relatorio/v16) e enviar raw ChatGPT backup 8 (2).
+- [ ] Visual v16 aprovacao Joao no celular (sem treinar).
+- BLOQUEADO: gen12, promocao, L4-L10 treino, integracao, ate revalidacao+autorizacao expressa.
