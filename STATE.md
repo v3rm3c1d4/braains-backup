@@ -82,3 +82,13 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
   - 900 eps: falso sucesso 0, falha com pontos 0. Lab AABB dt1/60, nao Box2D.
   - Visual demo v16_demo_visual.html preparado (replay real), NAO treinar; aprovacao Joao pendente.
 - Proximo: apresentar Joao/ChatGPT, correcao isolada 14,14 base + 29,42 base, revalidar 100/objeto. Sem treino/gen12 sem autorizacao expressa.
+
+## Atualizacao 2026-12-16 23:05 -03 v17 porta 14,14 (ChatGPT backup 8 (2))
+- V17 copia experimental v16, SEM gen nova/treino (relatorio V17_PORTA1414_2026-12-16.txt, IA_EVOLUCOES/v17_2026-12-16/, motor ffc263d8...):
+  - Causas 7 falhas gen10 v16: 5 agente preso spawn leste (side/recovery nao valia fora/stage99, batContact 0); 2 canto por sinal correcao lateral invertido no empurrao do plano.
+  - Correcoes: side/recovery movel pequeno longe porta (>560px, gate w/h<=80 exclui grande); sinal correcao corrigido. Sem geometria inventada.
+  - Porta 14,14 seeds INEDITAS 440400000+i: gen10 98/100 IC95[93,0-99,4] vs v16 96/100; base 99/100 vs v16 63/100. META 95 ATINGIDA base+gen10.
+  - Movel grande id149 ineditas: 99/100 base+gen10 IDENTICO v16 (discordantes 0/0), aprovado nao alterado.
+  - Regressao geral ineditas: gen10 100/100 vs v16 99; base 88/100 vs v16 76 (base fraco 23,14/29,42 pendente).
+  - 1200 eps falso sucesso 0, falha pontos 0. Lab AABB, nao Box2D.
+- Gen12 segue BLOQUEADA ate decisao ChatGPT+Joao; comportamento mudou => visual novo aprovacao Joao antes qualquer treino. Sem L4-L10/integracao/promocao automatica.

@@ -1,0 +1,51 @@
+BRAAINS.IO - RELATORIO V17 PORTA 14,14
+Data: 2026-12-16 noite (-03) | ChatGPT: corrigir 14,14 ate >=95/100 antes
+gen12, movel grande aprovado NAO alterar. SEM gen nova, SEM treino.
+Sucesso = selo topologico + agente dentro + centro movel <=22px centro vao.
+Falha = 0 pontos. Lab dt1/60 AABB sem rotacao, NAO Box2D/jogo.
+
+RESULTADO VALIDACAO SEEDS INEDITAS (v17 vs v16, mesmas seeds)
+- Porta 14,14 (id3 56x56, seeds 440400000+i, nunca usadas):
+  gen10 98/100 = 98% IC95[93,0-99,4] vs v16 96/100. Centro 10,3 vs 13,3px,
+        tempo 60,1 vs 67,6s. META 95 ATINGIDA.
+  base  99/100 = 99% IC95[94,6-99,8] vs v16 63/100. Centro 12,8px, 41,8s.
+        META 95 ATINGIDA (v16 base era 70/100 nas seeds antigas).
+  Discordantes: gen10 soV17 2/soV16 0; base soV17 36/soV16 0.
+- Movel grande 128x56 id149 (seeds ineditas 451000000+i): 99/100 base e
+  gen10, IDENTICO ao v16 (discordantes 0/0, centro/tempo iguais). Nao alterado.
+- Regressao geral 4 portas (seeds ineditas 441000000+room*100000+i):
+  gen10 100/100 vs v16 99/100. base 88/100 vs v16 76/100
+  (discordantes soV17 19/soV16 7; base segue fraco portas 23,14/29,42).
+- 1200 episodios: falso sucesso 0, falha com pontos 0.
+- Seeds antigas v16 (440300000+i, conferencia): porta gen10 98/100 (era 93),
+  base 100/100 (era 70); regressao gen10 100/100, base 86/100; grande 99/99.
+
+INVESTIGACAO 7 FALHAS GEN10 V16 (seeds +12,+27,+59,+64,+76,+92,+97)
+- 5/7: batContact 0, centro 75px, timeout 118s, agente preso no spawn leste
+  (x~1223-1256,y~1952-2080), movel nunca tocado. Causa: side/recovery
+  anti-trava so valia dentro do quarto ou stage0 (movel grande); porta usa
+  stage99 fora do quarto => nunca destravava.
+- 2/7: movel empurrado p/ canto (988,860)/(988,996) e oscilacao. Causa:
+  sinal da correcao lateral no empurrao do plano invertido (empurrava p/
+  longe do alinhamento). Gen10 sobrevivia corrGain 0,14; base corrGain 1,0
+  falhava 30/100 no canto.
+
+CORRECOES V17 (copia experimental do v16; v14/v15/v16/checkpoints intactos)
+1. Side/recovery anti-trava vale tambem movel pequeno (w/h<=80) fora do
+   quarto e longe da porta (>560px). Gate exclui movel grande: caminho
+   aprovado identico, provado 99/99 discordantes 0/0 nas ineditas.
+2. Sinal da correcao lateral do empurrao do plano invertido p/ o correto.
+Sem geometria inventada, sem mudar fisica/cenario/criterio/pontuacao.
+
+HASHES SHA-256
+- v17_motor_taco.js ffc263d8fdee96350959b24851b1cc1bf1097ee9dd8b6736a29f96f5d2b3ec87
+- v16_motor_taco.js 6ce89fcadbe91542d5383977063e8be3d0742b18d6e20f4c82567beed9990559
+- v17_teste.js 6965405cfc742e1c4e9ea6c8031db4c7274e82fc110c3aafc0fd6f5f2866c59d
+- v17_teste_resultado.json 0e5acba580316f81d1ff8806364078825d6fbd8bd460fafb7a63818ea66946d2
+- gen010.json e3fdff3ba36e332232f6c6f68b721adacb5a6e2a08ab24335dfa49038cedb91e
+
+LIMITES / PROXIMO
+- Lab AABB, nao build principal. Sem promocao automatica, sem gen12 sem
+  decisao ChatGPT+Joao, sem L4-L10, sem integracao. Gen11 candidate_diagnostic
+  congelada. Comportamento mudou: visual novo p/ aprovacao Joao antes treino.
+- Pendente: base portas 23,14/29,42 (regressao 88/100 ineditas).
