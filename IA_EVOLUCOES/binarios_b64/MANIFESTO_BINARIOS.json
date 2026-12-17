@@ -1,0 +1,89 @@
+{
+ "nota": "Binarios codificados base64 em partes de 3MiB brutos; concatenar partes na ordem e decodificar. Conferir sha256.",
+ "arquivos": [
+  {
+   "original": "IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz",
+   "bytes": 33715728,
+   "sha256": "07f12e86a64b220603c5dfa1620419d57146c3d9c17d6cfb7cfb199dba3751e0",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part000",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part001",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part002",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part003",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part004",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part005",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part006",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part007",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part008",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part009",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/data.bin.gz.b64.part010"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz",
+   "bytes": 32362381,
+   "sha256": "ffef9ee2907310cc362bd436f3f3ce16515d0510a7b99624cfdcc111bbe6e4d8",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part000",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part001",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part002",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part003",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part004",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part005",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part006",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part007",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part008",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part009",
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger/dagger_dataset_agregado.bin.gz.b64.part010"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/etapa5/grafico_treino.png",
+   "bytes": 63867,
+   "sha256": "cabff9ac94376b0912457a42f26e01fc275781474151fd1c4cde8b8e4acbaa50",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/etapa5/grafico_treino.png.b64.part000"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/etapa5/grafico_sucesso.png",
+   "bytes": 57360,
+   "sha256": "7a8086d6cef751cc299cd0a8917c23c385bba1aaf90d8f2d375037f0e806dc74",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/etapa5/grafico_sucesso.png.b64.part000"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/etapa5/grafico_evolucao.png",
+   "bytes": 49615,
+   "sha256": "5e6ab9ece7df17438b111a6bdf90e3f9f4f216ae8a56f350ff461c400bc32da1",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/etapa5/grafico_evolucao.png.b64.part000"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/etapa5/grafico_nivel1.png",
+   "bytes": 43728,
+   "sha256": "b54093a4ff6a88bbf3972167c5b4257e830567745dfe269048012715218dad91",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/etapa5/grafico_nivel1.png.b64.part000"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/neural/dagger_real/work/out.bin",
+   "bytes": 24848,
+   "sha256": "ebe6e46e065c9426000d3db181ff90548cbb83d5189c24a392557044e8910b29",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/out.bin.b64.part000"
+   ]
+  },
+  {
+   "original": "IA_EVOLUCOES/arquivos/neural/dagger_real/work/init.bin",
+   "bytes": 24848,
+   "sha256": "3089c22faa22466b0984ca17f97828a4d723b50b1de56d17dba1102b6353d29d",
+   "parts": [
+    "IA_EVOLUCOES/binarios_b64/IA_EVOLUCOES/arquivos/neural/dagger_real/work/init.bin.b64.part000"
+   ]
+  }
+ ]
+}
