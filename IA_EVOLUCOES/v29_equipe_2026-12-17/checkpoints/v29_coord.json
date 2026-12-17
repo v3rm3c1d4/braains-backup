@@ -1,0 +1,389 @@
+{
+ "workers": 8,
+ "n": 8,
+ "wallS": 45.7,
+ "epsPorMin": 10.5,
+ "erros": 0,
+ "ok": 0,
+ "selou": 0,
+ "slotsOkTotal": 0,
+ "slotsBeforeSealTotal": 0,
+ "falsoSucesso": 0,
+ "batTargetSecTotal": 319.4,
+ "bodyAnySecTotal": 1294.5,
+ "jointSecTotal": 1.6,
+ "rewardMediana": -335.8,
+ "sealTMediana": null,
+ "results": [
+  {
+   "id": 0,
+   "seed": 780500000,
+   "ok": false,
+   "t": 360,
+   "centro": 338,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 121,
+    "17": 148,
+    "153": 134,
+    "154": 49
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 62,
+     "1": 2.9,
+     "2": 20.7
+    },
+    "bodySecByBot": {
+     "0": 82.8,
+     "1": 33.2,
+     "2": 20.2
+    },
+    "batTargetSec": 44.5,
+    "bodyAnySec": 136.2,
+    "jointSec": 0,
+    "alignStages": 4,
+    "pushStages": 3,
+    "realigns": 0,
+    "alignTimeouts": 3,
+    "bodyRetreats": 163,
+    "loopsDetected": 12,
+    "yields": 94,
+    "recoveries": 12,
+    "skips": 4,
+    "stuckBots": 5,
+    "reward": -319.6
+   }
+  },
+  {
+   "id": 1,
+   "seed": 780500001,
+   "ok": false,
+   "t": 360,
+   "centro": 375,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 123,
+    "17": 188,
+    "153": 147,
+    "154": 124
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 66.1,
+     "1": 8.2,
+     "2": 17.3
+    },
+    "bodySecByBot": {
+     "0": 97.7,
+     "1": 31.2,
+     "2": 28.2
+    },
+    "batTargetSec": 59,
+    "bodyAnySec": 157.1,
+    "jointSec": 0.5,
+    "alignStages": 3,
+    "pushStages": 3,
+    "realigns": 0,
+    "alignTimeouts": 3,
+    "bodyRetreats": 368,
+    "loopsDetected": 11,
+    "yields": 74,
+    "recoveries": 11,
+    "skips": 3,
+    "stuckBots": 5,
+    "reward": -352.1
+   }
+  },
+  {
+   "id": 2,
+   "seed": 780500002,
+   "ok": false,
+   "t": 360,
+   "centro": 139,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 124,
+    "17": 217,
+    "153": 129,
+    "154": 131
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 87.7,
+     "1": 5.3,
+     "2": 12.4
+    },
+    "bodySecByBot": {
+     "0": 58.4,
+     "1": 46.6,
+     "2": 23.4
+    },
+    "batTargetSec": 70.9,
+    "bodyAnySec": 128.4,
+    "jointSec": 1.1,
+    "alignStages": 1,
+    "pushStages": 1,
+    "realigns": 0,
+    "alignTimeouts": 1,
+    "bodyRetreats": 88,
+    "loopsDetected": 10,
+    "yields": 72,
+    "recoveries": 10,
+    "skips": 3,
+    "stuckBots": 4,
+    "reward": -241.4
+   }
+  },
+  {
+   "id": 3,
+   "seed": 780500003,
+   "ok": false,
+   "t": 360,
+   "centro": 393,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 125,
+    "17": 346,
+    "153": 100,
+    "154": 36
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 59.5,
+     "1": 7.1,
+     "2": 18.1
+    },
+    "bodySecByBot": {
+     "0": 112.2,
+     "1": 169.8,
+     "2": 9.4
+    },
+    "batTargetSec": 16,
+    "bodyAnySec": 291.4,
+    "jointSec": 0,
+    "alignStages": 4,
+    "pushStages": 3,
+    "realigns": 0,
+    "alignTimeouts": 3,
+    "bodyRetreats": 164,
+    "loopsDetected": 12,
+    "yields": 105,
+    "recoveries": 12,
+    "skips": 4,
+    "stuckBots": 10,
+    "reward": -842.3
+   }
+  },
+  {
+   "id": 4,
+   "seed": 780500004,
+   "ok": false,
+   "t": 360,
+   "centro": 285,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 125,
+    "17": 217,
+    "153": 157,
+    "154": 68
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 47.2,
+     "1": 4.2,
+     "2": 7.7
+    },
+    "bodySecByBot": {
+     "0": 46.6,
+     "1": 44.4,
+     "2": 8.5
+    },
+    "batTargetSec": 30.9,
+    "bodyAnySec": 99.5,
+    "jointSec": 0,
+    "alignStages": 2,
+    "pushStages": 2,
+    "realigns": 0,
+    "alignTimeouts": 2,
+    "bodyRetreats": 111,
+    "loopsDetected": 12,
+    "yields": 57,
+    "recoveries": 12,
+    "skips": 4,
+    "stuckBots": 5,
+    "reward": -236.8
+   }
+  },
+  {
+   "id": 5,
+   "seed": 780500005,
+   "ok": false,
+   "t": 360,
+   "centro": 359,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 126,
+    "17": 194,
+    "153": 325,
+    "154": 127
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 43.9,
+     "1": 6.8,
+     "2": 22.3
+    },
+    "bodySecByBot": {
+     "0": 108.5,
+     "1": 27.4,
+     "2": 68
+    },
+    "batTargetSec": 18.5,
+    "bodyAnySec": 203.9,
+    "jointSec": 0,
+    "alignStages": 1,
+    "pushStages": 1,
+    "realigns": 0,
+    "alignTimeouts": 0,
+    "bodyRetreats": 361,
+    "loopsDetected": 10,
+    "yields": 109,
+    "recoveries": 10,
+    "skips": 3,
+    "stuckBots": 12,
+    "reward": -574.6
+   }
+  },
+  {
+   "id": 6,
+   "seed": 780500006,
+   "ok": false,
+   "t": 360,
+   "centro": 258,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 116,
+    "17": 135,
+    "153": 153,
+    "154": 70
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 64.8,
+     "1": 18.8,
+     "2": 24.3
+    },
+    "bodySecByBot": {
+     "0": 67.6,
+     "1": 31.9,
+     "2": 42.4
+    },
+    "batTargetSec": 44.9,
+    "bodyAnySec": 141.9,
+    "jointSec": 0,
+    "alignStages": 2,
+    "pushStages": 2,
+    "realigns": 0,
+    "alignTimeouts": 2,
+    "bodyRetreats": 119,
+    "loopsDetected": 12,
+    "yields": 73,
+    "recoveries": 12,
+    "skips": 4,
+    "stuckBots": 6,
+    "reward": -335.8
+   }
+  },
+  {
+   "id": 7,
+   "seed": 780500007,
+   "ok": false,
+   "t": 360,
+   "centro": 375,
+   "sealT": null,
+   "lineFirstT": 200,
+   "slotsBeforeSeal": 0,
+   "slotsOk": 0,
+   "slots": {
+    "15": 127,
+    "17": 197,
+    "153": 126,
+    "154": 77
+   },
+   "linhaCompleta": false,
+   "v29": {
+    "batSecByBot": {
+     "0": 50.6,
+     "1": 5.9,
+     "2": 21.6
+    },
+    "bodySecByBot": {
+     "0": 72.4,
+     "1": 30.9,
+     "2": 32.8
+    },
+    "batTargetSec": 34.7,
+    "bodyAnySec": 136.1,
+    "jointSec": 0,
+    "alignStages": 3,
+    "pushStages": 3,
+    "realigns": 0,
+    "alignTimeouts": 3,
+    "bodyRetreats": 164,
+    "loopsDetected": 12,
+    "yields": 91,
+    "recoveries": 12,
+    "skips": 4,
+    "stuckBots": 9,
+    "reward": -339
+   }
+  }
+ ],
+ "variante": "v29",
+ "cfg": {
+  "sizeW": 1,
+  "forceNear": 0.25,
+  "switchT": 14,
+  "standOff": 46,
+  "hybridServo": 1,
+  "pivotV2": 1,
+  "grandeV24": 1,
+  "grandeV25": 1,
+  "grandeV26": 1,
+  "centerAlign": 1,
+  "forceId": 149,
+  "teamLine": 1,
+  "teamTime": 360,
+  "bodyPenalty": 3,
+  "teamV29": 1
+ }
+}

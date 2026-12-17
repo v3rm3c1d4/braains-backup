@@ -1,0 +1,12 @@
+V36 RETA UNICA (Joao: reta, nao quadrado) base v34, fisica dt=1/60 intacta.
+Quadrado v34 era 2 fileiras x442/x386 y1348/1404. V36: 4 posicoes MESMO y=1376,
+x442/388/334/280 atras da porta ate parede oeste. Qualquer caixa qualquer posicao
+(sem id dono), todos ajudam (helpMode, sem emprego fixo), arco curto tipOrbit3.
+A/B pareado 16 seeds 780700000+, 300s, 2 mundos, falso sucesso 0/0:
+- A quadrado v34 (twoLayers+reuniao+arco): selou 10/16, slots 7/64, linha 0, 82.2x/mundo, contato ponta 43%
+- B reta unica v36 (singleLine+reuniao+arco): selou 10/16, slots 6/64, linha 0, 78.7x/mundo, contato ponta 65%
+Variantes reta: sem reuniao slots 1/64; espacamento 60px+reuniao 3/64; 60px sem reuniao 0/64.
+Honesto: reta NAO venceu quadrado em slots (6 vs 7), selo igual, linha completa 0.
+Video: video_equipe_v36_reta_unica.mp4 24.5s 720x960, seed 780700007 selo 78.5s reta 1/4
++ falha visivel seed 780700002 nao selou reta 0/4. Falso sucesso 0.
+Motor: neural/treino_taco_fisico/v36_reta_unica.js sha256 e518695e...

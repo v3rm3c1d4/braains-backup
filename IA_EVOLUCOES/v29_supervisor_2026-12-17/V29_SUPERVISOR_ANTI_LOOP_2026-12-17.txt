@@ -1,0 +1,8 @@
+V29 SUPERVISOR CEREBRO EQUIPE ANTI-LOOP 2026-12-17
+Treinamento antigo parado (ordem Joao). Novo sistema: supervisor coordenador fila caixas 1/vez, detector loop/parado (sem progresso 22s -> troca executor, tabu caixa:executor, 3 swaps pula caixa e volta), yield sair frente (bot parado 4s desvia lateral 1s; separacao <64px; terceiro yield park; selador yield longe fase linha), taco credito corpo zero (reward so contato taco/joint, penalidade corpo x3, reflexo recuo), alinhar linha primeiro (fase0 staging sul deadline90s) selar depois (fase1 grande) reparo joint fase2, 8 mundos maximo medido, fisica dt1/60 intacta.
+A/B pareado 16 seeds 780500000+, 360s, 8 mundos:
+v29 supervisor: selou 0/16, slots 0/64, linha 0/16, falso 0, 17.9 eps/min, loops 48, yields 522, recoveries 48, skips 16, taco-alvo 765.2s, corpo 746.1s, joint 21.7s.
+v28 anterior: selou 11/16, slots 4/64, linha 0/16, falso 0, 15.7 eps/min.
+HONESTO: supervisor PIOROU selo (0 vs 11) e linha segue 0. Alinhar-primeiro consome tempo e staging nao fecha (slots dist>120); grande chega perto em algumas seeds (centro min 76px) sem selar. Nao promover. Proximo: staging alcancavel/ratchet linha ou selo com supervisor so anti-loop/yield.
+Video video_equipe_v29_supervisor.mp4 (seed780500007, melhor centro76, sem selo/linha).
+Motor neural/treino_taco_fisico/v29_equipe_taco.js + v29_equipe_parallel.js (8 mundos).

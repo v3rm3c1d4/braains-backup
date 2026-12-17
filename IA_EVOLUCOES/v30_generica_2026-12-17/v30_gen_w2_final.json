@@ -1,0 +1,17 @@
+{
+ "workers": 2,
+ "wallS": 25.74,
+ "epsMin": 37.3,
+ "xPorMundo": 93.3,
+ "xAgregado": 186.5,
+ "selou": 13,
+ "slots": 0,
+ "linha": 0,
+ "falso": 0,
+ "coord": {
+  "claims": 85,
+  "swaps": 30,
+  "yields": 39,
+  "loops": 30
+ }
+}

@@ -1,0 +1,19 @@
+V31 qualquer caixa qualquer slot + V32 orbital livre (Joao 2026-12-17)
+Regras: sem caixa numerada p/ lugar, sem emprego fixo, todos ajudando, sem grande especial na linha,
+sem uma-caixa-vez rigida; barricada emergente qualquer caixa na regiao da linha. Fisica dt=1/60 intacta.
+Inventario real quarto 8,21: 4 caixas pequenas reais (56/58) + grande 128x56. Slots viraram so posicoes
+[442,280,334,388]x1376 sem id dono; slot conta preenchido por QUALQUER caixa <=20px.
+Atribuicao dinamica: melhor par global (bot,caixa,slot) custo caixa->slot+0.6 bot->caixa+bolso;
+extracao por regiao da caixa (bolso SW/NW), nao por id. Bot livre ajuda caixa em andamento (offset lateral).
+A/B pareado 16 seeds 780700000+, 300s, 2 mundos (maximo util ~93x/mundo), falso sucesso 0 todos:
+- v30 generico (id-slot): selou 10/16, slots 2/64, 97,4x/mundo
+- v31 qualquer caixa: selou 10/16, slots 2/64, 90,7x
+- v31 qualquer+ajuda conjunta: selou 10/16, slots 7/64, 90,6x  <- melhor
+- v32 orbital amp1.15: selou 10/16, slots 1/64, 92,1x
+- v32 orbital amp0.7: selou 10/16, slots 6/64, 89,4x
+- v32 orbital amp0.45: selou 10/16, slots 5/64, 94,8x
+- v32 orbital so ajudante: selou 10/16, slots 2/64, 94,8x
+Linha completa 0 em todos. Honesto: orbital (bot circula, taco varre tangencial batendo girando)
+NAO bateu empurrao reto com ajuda conjunta; manter v31+ajuda como referencia, orbital como variante.
+Video: video_equipe_v32_orbital_livre.mp4 (seed 780700001, selo 80,5s, slots 0/4 nessa seed, falhas visiveis)
+Motores: v31_qualquer_caixa.js sha ca65b859..., v32_orbital_livre.js sha 21ffe138...

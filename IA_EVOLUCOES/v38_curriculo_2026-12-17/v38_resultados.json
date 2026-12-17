@@ -1,0 +1,152 @@
+{
+ "etapa1": {
+  "best": {
+   "genes": {
+    "arcAmp": 0.629,
+    "arcRate": 0.632,
+    "arcPush": 21.174,
+    "tipR": 37.505,
+    "currFine": 62.875
+   }
+  },
+  "valid": "16/16 vs base 11/16 seeds780910000"
+ },
+ "etapa2": {
+  "best": {
+   "genes": {
+    "arcAmp": 0.677,
+    "arcRate": 0.465,
+    "arcPush": 28.412,
+    "tipR": 41.908,
+    "currFine": 76.094
+   },
+   "ok": 0,
+   "n": 6,
+   "slots": 6,
+   "fit": -1.59,
+   "selou": 0,
+   "falso": 0,
+   "erros": 0
+  },
+  "hist": [
+   {
+    "gen": 0,
+    "bestFit": -4.09,
+    "bestOk": 0,
+    "bestSlots": 4,
+    "epsMin": 60.7,
+    "xMundo": 152
+   },
+   {
+    "gen": 1,
+    "bestFit": -1.59,
+    "bestOk": 0,
+    "bestSlots": 6,
+    "epsMin": 80.8,
+    "xMundo": 202
+   },
+   {
+    "gen": 2,
+    "bestFit": -1.59,
+    "bestOk": 0,
+    "bestSlots": 6,
+    "epsMin": 52.8,
+    "xMundo": 132
+   },
+   {
+    "gen": 3,
+    "bestFit": -1.59,
+    "bestOk": 0,
+    "bestSlots": 6,
+    "epsMin": 64.8,
+    "xMundo": 162
+   },
+   {
+    "gen": 4,
+    "bestFit": -1.59,
+    "bestOk": 0,
+    "bestSlots": 6,
+    "epsMin": 66.9,
+    "xMundo": 167
+   }
+  ]
+ },
+ "etapa2_valid": {
+  "wall": 30.629,
+  "epsMin": 62.68569003232231,
+  "xMundo": 156.71422508080576,
+  "fits": [
+   {
+    "genes": {
+     "arcAmp": 0.55,
+     "arcRate": 0.7,
+     "arcPush": 18,
+     "tipR": 46,
+     "currFine": 60
+    },
+    "ok": 0,
+    "n": 16,
+    "slots": 10,
+    "fit": -15.84,
+    "selou": 0,
+    "falso": 0,
+    "erros": 0
+   },
+   {
+    "genes": {
+     "arcAmp": 0.677,
+     "arcRate": 0.465,
+     "arcPush": 28.412,
+     "tipR": 41.908,
+     "currFine": 76.094
+    },
+    "ok": 0,
+    "n": 16,
+    "slots": 11,
+    "fit": -13.65,
+    "selou": 0,
+    "falso": 0,
+    "erros": 0
+   }
+  ]
+ },
+ "etapa3_valid": {
+  "wall": 91.056,
+  "epsMin": 21.085925144965735,
+  "xMundo": 52.71481286241434,
+  "fits": [
+   {
+    "genes": {
+     "arcAmp": 0.55,
+     "arcRate": 0.7,
+     "arcPush": 18,
+     "tipR": 46,
+     "currFine": 60
+    },
+    "ok": 0,
+    "n": 16,
+    "slots": 2,
+    "fit": -25.85,
+    "selou": 0,
+    "falso": 0,
+    "erros": 0
+   },
+   {
+    "genes": {
+     "arcAmp": 0.677,
+     "arcRate": 0.465,
+     "arcPush": 28.412,
+     "tipR": 41.908,
+     "currFine": 76.094
+    },
+    "ok": 0,
+    "n": 16,
+    "slots": 5,
+    "fit": -23.3,
+    "selou": 0,
+    "falso": 0,
+    "erros": 0
+   }
+  ]
+ }
+}

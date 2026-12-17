@@ -1,0 +1,18 @@
+V34 reuniao comodo + barricada 2 camadas + orbital arco curto (consenso gameplay 2026-12-17)
+Base v33/v31 qualquer caixa qualquer slot, ajuda conjunta, sem emprego fixo. Fisica dt=1/60 intacta.
+Reuniao: pos-selo bots se reunem no comodo (320/384/448,1520) ate juntar ou 16s, depois dispersam.
+2 camadas: slots posicoes [[442,1348],[442,1404],[386,1348],[386,1404]] frente x442 + tras x386,
+qualquer caixa real preenche qualquer slot <=20px, sem id dono.
+Arco curto: bot oscila arco +-0.5rad atras da caixa (R=metade+44), ponta do taco apontada p/ caixa,
+contato medido ponta-perimetro <=8px; sem volta inteira, sem varredura longe.
+A/B pareado 16 seeds 780700000+, 300s, 2 mundos, falso sucesso 0 todos:
+- v31 ajuda 2camadas (reto): selou 10/16, slots 2/64
+- v34 arco 2camadas: selou 10/16, slots 7/64, contato ponta 8% (params iniciais)
+- v34 reuniao+arco: selou 10/16, slots 5/64, contato 12%
+- v34 reuniao+arco fino R44/amp.5/rate.6 (padrao atual): selou 10/16, slots 8/64, contato 39%,
+  dist media ponta 13.7px, ~83x/mundo
+- variante R50 lento: slots 7/64, contato 45%
+Linha/2camadas completas 0 em todos. Honesto: arco+2camadas melhorou slots vs reto (8 vs 2),
+mas contato continuo NAO provado (39% amostras encostado) e barricada completa nao provada.
+Video: video_equipe_v34_reuniao_2camadas_arco.mp4 (melhor seed dos 8 primeiros, falhas visiveis)
+Motor: neural/treino_taco_fisico/v34_reuniao_2camadas_arco.js

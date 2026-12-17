@@ -1,0 +1,17 @@
+V30 velocidade + equipe generica (Joao: minimo 32x; todos mesma funcao, sem papeis fixos)
+Data: 2026-12-17. Fisica/dt=1/60/solver/colliders intactos. Nunca 1 mundo em treino/teste (medicao serial so diagnostico).
+
+VELOCIDADE (equipe, episodio 300s sim, 16 seeds 780600000+, headless)
+- v28 3 mundos: 27,5 eps/min, 45,9x/mundo, 137,6x agregado, selou 13/16, slots 7/64, linha 0, falso 0
+- v30 otimizado 3 mundos: 34,5 eps/min (+25%), 57,5x/mundo, 172,6x agregado, selou 13/16, slots 6/64, falso 0
+- v30 generico 2 mundos: 37,3 eps/min, 93,3x/mundo, 186,5x agregado, selou 13/16, slots 0/64, linha 0, falso 0
+- v30 generico 3 mundos: 49,1x/mundo; 4 mundos: 36,8x/mundo (contencao CPU)
+- Conclusao: 32x/mundo ja superado com 2-4 mundos (93/49/37x). 8 mundos derruba x/mundo p/ ~12x. Maximo util = 2 mundos (x/mundo e agregado), nunca 1.
+- Otimizacao exata-ish: componentsFast typed arrays (sealed), soft pre-computado contagem inteira, sync pula corpo dormindo, Vec2 scratch. Equivalencia estrita DIVERGE (slots 6 vs 7/64; selo igual 13/16) - nao alegar identico.
+
+EQUIPE GENERICA v30 (supervisor sobre fluxo v28 selar primeiro)
+- Todos trabalhador0/1/2 mesma funcao: fila compartilhada de caixas, bot livre pega caixa, qualquer um busca/alinha/sela linha.
+- Coordenador so anti-loop/colisao/atribuicao: caixa sem mover >10px em 90s -> libera+tabu bot:caixa+yield; bot livre <40px sai da frente.
+- Resultado honesto PIOR: slots 0/64 vs v28 7/64 (selou igual 13/16). Atribuicao dinamica cruza bots e desfaz slots; variantes FIFO/nearest/yield/anti-loop testadas, todas 0 slots.
+- NAO promover generico. Manter v28 como referencia equipe; velocidade v30opt aproveitar.
+- Video: video_equipe_v30_generica.mp4 (seed 780600004, selo 90,5s, slots 0/4, falhas visiveis)

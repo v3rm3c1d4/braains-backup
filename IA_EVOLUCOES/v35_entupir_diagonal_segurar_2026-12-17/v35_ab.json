@@ -1,0 +1,867 @@
+{
+ "seeds": [
+  780700000,
+  780700001,
+  780700002,
+  780700003,
+  780700004,
+  780700005,
+  780700006,
+  780700007,
+  780700008,
+  780700009,
+  780700010,
+  780700011,
+  780700012,
+  780700013,
+  780700014,
+  780700015
+ ],
+ "teamTime": 300,
+ "v34_reuniao_2camadas_arco": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 29.4,
+  "xPorMundo": 81.8,
+  "selou": 10,
+  "seloFinal": 14,
+  "slots": 8,
+  "camadasCompletas": 0,
+  "falso": 0,
+  "erros": 0,
+  "coberturaPortaMedia": 55,
+  "gapPortaMedio": 26.9,
+  "coberturaAtrasMedia": 44.7,
+  "gapAtrasMedio": 34.6,
+  "extrasAtrasTotal": 16,
+  "diagonal": 1,
+  "botsSegurandoMedia": 0.5,
+  "sealLostTotal": 0,
+  "sealTMedioSelados": 80.8,
+  "porSeed": [
+   {
+    "seed": 780700000,
+    "sealT": 82.5,
+    "slots": 2,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 8
+     },
+     "atras": {
+      "coberturaPct": 75,
+      "gapPx": 16
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 0,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700001,
+    "sealT": 80.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 81,
+      "gapPx": 12
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 5,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700002,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 9,
+      "gapPx": 58
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 37,
+     "diagonal": 1,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700003,
+    "sealT": 83.5,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 50,
+      "gapPx": 32
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 3,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700004,
+    "sealT": 88.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 31,
+      "gapPx": 34
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 5,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700005,
+    "sealT": 80.5,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 47,
+      "gapPx": 34
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 4,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700006,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 56,
+      "gapPx": 28
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 90,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700007,
+    "sealT": 78.5,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 44,
+      "gapPx": 36
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 3,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700008,
+    "sealT": 75.5,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 6
+     },
+     "atras": {
+      "coberturaPct": 72,
+      "gapPx": 16
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 3,
+     "diagonal": 0,
+     "botsSegurando": 2,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700009,
+    "sealT": 81.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 53,
+      "gapPx": 30
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700010,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "extrasAtras": 0,
+     "camadaFrente": 0,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 14,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 0
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700011,
+    "sealT": 77.5,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700012,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 66,
+      "gapPx": 22
+     },
+     "extrasAtras": 0,
+     "camadaFrente": 0,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 10,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700013,
+    "sealT": null,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 56,
+      "gapPx": 28
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 88,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700014,
+    "sealT": 80,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 75,
+      "gapPx": 16
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700015,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 90,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 0
+    },
+    "sealLost": 0,
+    "error": null
+   }
+  ]
+ },
+ "v35_entupir_diagonal_segurar": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 29.1,
+  "xPorMundo": 82.5,
+  "selou": 10,
+  "seloFinal": 14,
+  "slots": 1,
+  "camadasCompletas": 0,
+  "falso": 0,
+  "erros": 0,
+  "coberturaPortaMedia": 55.2,
+  "gapPortaMedio": 26.9,
+  "coberturaAtrasMedia": 58.8,
+  "gapAtrasMedio": 26.4,
+  "extrasAtrasTotal": 21,
+  "diagonal": 1,
+  "botsSegurandoMedia": 0.7,
+  "sealLostTotal": 0,
+  "sealTMedioSelados": 80.8,
+  "porSeed": [
+   {
+    "seed": 780700000,
+    "sealT": 82.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 91,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 97,
+      "gapPx": 2
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 5,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700001,
+    "sealT": 80.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 100,
+      "gapPx": 0
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700002,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 9,
+      "gapPx": 58
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 37,
+     "diagonal": 1,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700003,
+    "sealT": 83.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 6
+     },
+     "atras": {
+      "coberturaPct": 97,
+      "gapPx": 2
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 2,
+     "diagonal": 0,
+     "botsSegurando": 2,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700004,
+    "sealT": 88.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 6
+     },
+     "atras": {
+      "coberturaPct": 22,
+      "gapPx": 50
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 1,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 3,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700005,
+    "sealT": 80.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 19,
+      "gapPx": 52
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 4,
+     "diagonal": 0,
+     "botsSegurando": 2,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700006,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 56,
+      "gapPx": 28
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 90,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700007,
+    "sealT": 78.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 100,
+      "gapPx": 0
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700008,
+    "sealT": 75.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 100,
+      "gapPx": 0
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700009,
+    "sealT": 81.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 100,
+      "gapPx": 0
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 6,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700010,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "extrasAtras": 0,
+     "camadaFrente": 0,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 14,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 0
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700011,
+    "sealT": 77.5,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 6
+     },
+     "atras": {
+      "coberturaPct": 63,
+      "gapPx": 24
+     },
+     "extrasAtras": 2,
+     "camadaFrente": 2,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 3,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700012,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 66,
+      "gapPx": 22
+     },
+     "extrasAtras": 0,
+     "camadaFrente": 0,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 10,
+     "diagonal": 0,
+     "botsSegurando": 0,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700013,
+    "sealT": null,
+    "slots": 1,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 56,
+      "gapPx": 28
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 88,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700014,
+    "sealT": 80,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 88,
+      "gapPx": 4
+     },
+     "atras": {
+      "coberturaPct": 56,
+      "gapPx": 28
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 1,
+     "camadaTras": 0,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 7,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 1
+    },
+    "sealLost": 0,
+    "error": null
+   },
+   {
+    "seed": 780700015,
+    "sealT": null,
+    "slots": 0,
+    "jam": {
+     "porta": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "atras": {
+      "coberturaPct": 0,
+      "gapPx": 64
+     },
+     "extrasAtras": 1,
+     "camadaFrente": 0,
+     "camadaTras": 1,
+     "camadasCompletas": 0,
+     "chosenAngleDeg": 90,
+     "diagonal": 0,
+     "botsSegurando": 1,
+     "seloFinal": 0
+    },
+    "sealLost": 0,
+    "error": null
+   }
+  ]
+ }
+}

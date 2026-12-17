@@ -1,0 +1,13 @@
+V29 ANTI-LOOP / CEREBRO EQUIPE (Joao 2026-12-17) — resto PAUSADO
+Ordem: parar treinamento atual, anti-loop/cerebro equipe primeiro, preservar checkpoints.
+Checkpoints preservados IA_EVOLUCOES/v29_equipe_2026-12-17/checkpoints/ (pre-antiloop c542c344, coord_v2 1e3f8a3f, antiloop 8a10d213, smokes JSON, SHA256.txt). Nenhum processo nosso rodando ao fechar.
+Implementado v29_equipe_taco.js (flag teamV29; sem flag=v28, fisica/objetos intactos):
+- Coordenador: fila 1 caixa/vez, 3 papeis (executor taco ratchet v28, estabilizador guarda, yield fora do caminho), conjunto 2 empurradores+estabilizador so encaixe final aberto (align antes push).
+- Alinhar linha primeiro: fileira staging sul 17/15/154 (fora rota grande), selar depois (selador preparo corredor leste, guardas yield quadrante oposto), reparo conjunto pos-selo. 153 norte ate pos-selo.
+- Incentivo taco/corpo zero: recompensa contato taco alvo + conjunto, penalidade contato corpo, reflexo anti-corpo nav/push, sem contato taco velocidade push reduzida (sem credito).
+- Anti-loop: progresso caixa (sem melhorar 13s = loop), troca executor, yield recuo, 3 trocas pula caixa e volta depois; detector bot parado 4s -> desvio lateral; yield prioridade entre bots; watchdog selo grande sem progresso 25s -> retry extracao.
+Validacao 8 mundos (nunca 1), 8 seeds 780500000-7, 420s sim, falso sucesso 0/8:
+- ANTES anti-loop (smoke pre, 360s): selou0/8, slots0/32, corpo total1669s, taco alvo450s, conjunto53s.
+- DEPOIS anti-loop (420s): selou0/8, slots0/32, corpo total391s, taco alvo561s, conjunto63s, loops detectados ~12/ep, yields ~33/ep, bots parados ~5/ep, centro grande mediana ~183px (antes ~210-375).
+HONESTO: anti-loop funciona (detecta/recupera, corpo caiu ~77%), mas linha/selo NAO provados ainda (0/8). Gargalo: extracao/selo grande apos fase linha + caixas staging nao fecham.
+PAUSADO por ordem Joao: video, A/B 32, GitHub/STATE publish, treino/gen12. Proximo apos liberacao: selo grande isolado pos-linha (retry extracao com sala limpa) antes qualquer treino.

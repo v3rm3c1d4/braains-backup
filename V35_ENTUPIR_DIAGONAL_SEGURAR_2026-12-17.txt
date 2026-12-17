@@ -1,0 +1,47 @@
+V35 ENTUPIR DIAGONAL + SEGURAR DENTRO (experimental append-only, base v34; gameplay epoca)
+NAO promovido/integrado, NAO geracao oficial, GitHub NAO publicado (lote pendente abaixo).
+Fisica dt=1/60/mapa/objetos/avaliador selo (topologico + centro vao <=22px) intactos.
+Taco credito/corpo zero (so contato fisico), sem ID->slot, qualquer caixa qualquer regiao,
+todos ajudam mesma caixa (helpMode), anti-loop 45s (v34: 90s).
+
+MUDANCA (cfg.jamHold, sem flag = v34):
+- Objetivo pos-selo = cobertura/continuidade/gap, nao slot perfeito (slots so comparativo).
+- 8 regioes jam baguncadas atras da barricada, frente primeiro:
+  [458,1342][458,1410][430,1376][398,1338][398,1414][362,1376][330,1346][330,1406];
+  caixa conta na regiao <=34px, tarefa conclui <=30px; se sair, reabre (segurar/reparar).
+- Diagonal aceita: chosen nao e endireitado pos-selo; angulo reportado (15-75deg=diagonal).
+- Segurar dentro: sem tarefa, bot fica atras da barricada (x392, taco p/ porta), sem reuniao
+  longe; se grande recuar >18px do centro da porta, todos empurram o mesmo movel de volta.
+- Limite real do cenario: so 4 moveis extras dentro do quarto (15/17/153/154); quantidade
+  maxima atras = 4, nao da p/ "entupir com muitos" neste comodo sem buscar fora (quebraria selo).
+
+A/B PAREADO mesmas 16 seeds 780700000..015, 300s, 2 mundos (~82x/mundo), falso sucesso 0/0:
+                        v34 reuniao+2cam+arco    v35 entupir+segurar
+selou (centro<=22)      10/16                    10/16 (mesmas seeds; jam e pos-selo)
+tempo selo medio        80.8s                    80.8s
+selo topologico final   14/16                    14/16 (4 sem centro<=22 nao contam)
+slots comparativo       8/64                     1/64  (PIOROU: regiao != slot perfeito)
+cobertura atras media   44.7%                    58.8% (+14.1pp)
+cobertura atras selados 52.8%                    75.4% (+22.6pp; >=90% em 6/10 vs 0/10)
+gap atras medio         34.6px                   26.4px (selados 29.0 -> 15.8px)
+cobertura porta/gap     55.0%/26.9px             55.2%/26.9px (igual, grande manda)
+extras atras total      16                       21 (selados 12 -> 17)
+camadas completas*      0                        0
+diagonal chosen         1/16                     1/16 (NAO provado: grande sela quase reto)
+bots segurando final    0.5 medio                0.7 medio (fraco: maioria ainda buscando caixa)
+sealLost                0                        0
+*camadas completas = >=2 extras na faixa frente (x>=405) E >=2 atras (x<405), |y-1376|<=72.
+
+HONESTO: melhorou no objetivo novo (cobertura/gap/extras atras), piorou slots, selo igual,
+2 camadas completas continua 0 e diagonal nao provada. Nao e barricada completa provada.
+
+Video continuo: video_equipe_v35_entupir_diagonal_segurar.mp4 (27.6s)
+  melhor seed 780700008 (selo 75.5s, cobertura atras 100%, gap 0, extras 2, slots 0/4)
+  + falha visivel seed 780700010 (nao selou, cobertura 0%).
+Motor: neural/treino_taco_fisico/v35_entupir_diagonal_segurar.js (sha256 5e62c1fd...)
+Bench/worker/dados: v35_bench_ab.js, v35_worker.js, v35_ab.json (aa267821...)
+v34 preservada: v34_reuniao_2camadas_arco.js sha256 3baf24ee... (conferido antes/depois)
+Backup local: clone_github_pronto_push/IA_EVOLUCOES/v35_entupir_diagonal_segurar_2026-12-17/
+  com MANIFESTO_SHA256.txt. STATE local atualizado (clone_github_pronto_push/STATE.md).
+PENDENTE PUBLICAR GITHUB (lote, nao publicado): IA_EVOLUCOES/v35_entupir_diagonal_segurar_2026-12-17/
+  (motor, bench, worker, v35_ab.json, relatorio, render, traces, video) + STATE.md atualizado.

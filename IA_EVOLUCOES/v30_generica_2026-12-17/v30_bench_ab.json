@@ -1,0 +1,68 @@
+{
+ "v28_w3": {
+  "workers": 3,
+  "n": 16,
+  "wallS": 34.89,
+  "epsMin": 27.5,
+  "xPorMundo": 45.9,
+  "xAgregado": 137.6,
+  "selou": 13,
+  "slots": 7,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0
+ },
+ "v30opt_w3": {
+  "workers": 3,
+  "n": 16,
+  "wallS": 27.82,
+  "epsMin": 34.5,
+  "xPorMundo": 57.5,
+  "xAgregado": 172.6,
+  "selou": 13,
+  "slots": 6,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0
+ },
+ "equivalenciaOpt": "DIVERGE",
+ "v30gen_w2": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 25.78,
+  "epsMin": 37.2,
+  "xPorMundo": 93.1,
+  "xAgregado": 186.2,
+  "selou": 13,
+  "slots": 0,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0
+ },
+ "v30gen_w3": {
+  "workers": 3,
+  "n": 16,
+  "wallS": 32.57,
+  "epsMin": 29.5,
+  "xPorMundo": 49.1,
+  "xAgregado": 147.4,
+  "selou": 13,
+  "slots": 0,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0
+ },
+ "v30gen_w4": {
+  "workers": 4,
+  "n": 16,
+  "wallS": 32.58,
+  "epsMin": 29.5,
+  "xPorMundo": 36.8,
+  "xAgregado": 147.3,
+  "selou": 13,
+  "slots": 0,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0
+ }
+}

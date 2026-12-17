@@ -1,0 +1,15 @@
+V37 TREINAR TRABALHADORES 1/2 mesmo mapa Two Houses porta8,21 (Joao). Fisica intacta.
+Auditoria trabalhador0: agente principal com servo v27 completo (extracao grande, centerAlign,
+pivot, anti-trava); trabalhadores1/2 = extraAgents com teamBotCmd simples (arco+nav).
+Clone/imitação: cloneFine = empurrao fino centro bot-caixa-slot alinhado do trabalhador0
+aplicado a qualquer caixa/reta nos trab1/2. Treino cooperativo evolutivo genes arco+fino:
+pop10 x 5 geracoes x 6 seeds treino 780800000+ = 300 eps (<teto 500/agente), 2 mundos.
+Fitness treino: gen0 slots2/24 -> gen4 slots3/24, selo5/6 (melhora fraca, amostra pequena).
+A/B pareado validacao 16 seeds novas 780810000+, 300s, 2 mundos, falso sucesso 0/0:
+- A v36: selou 10/16, slots 1/64, regiao reta 5, linha 0, 111x/mundo
+- B v37 treinado: selou 10/16, slots 1/64, regiao reta 2, linha 0, 140x/mundo
+Honesto: treino NAO generalizou; slots igual, regiao pior. Nao promover. Gargalo nao e
+parametro do arco: extracao dos bolsos SW/NW e atribuicao cruzam bots/desfazem progresso.
+Video: video_equipe_v37_treinados.mp4 seed780810005 selo74.5s reta1/4, falhas visiveis.
+Genes best: arcAmp.511 arcRate.643 arcPush17.3 tipR44.3 standBack42.2 fineDist76.3
+fineSpeed52.5 fineGain1.09 fineLat16.7 fineLatGain2.2

@@ -164,3 +164,66 @@ Ver TASKS/CURRENT.md. Aguardando decisao ChatGPT backup6 sobre promocao 10A / pr
 - Pool persistente+batching v29_pool_otimizado.js, minimo2 mundos enforced, fisica dt1/60 intacta.
 - Benchmark v27 100eps: 2 workers58,9 eps/min, 4 workers66,4 eps/min (+12,7% sobre2; equipe28,5 era cenario300s nao comparavel direto).
 - Equivalencia cfg2 vs cfg4 100/100 identica, falso0. 500 nao fechou sob contencao CPU (timeout280s), nao inventado.
+
+## Atualizacao 2026-12-17 v29 supervisor anti-loop (Joao: parar treino antigo, novo sistema)
+- Supervisor cerebro equipe: fila 1 caixa/vez, detector loop/parado sem progresso22s troca executor + tabu caixa:executor + pula caixa, yield sair frente, taco credito corpo zero (penalidade x3), alinhar linha primeiro (deadline90s) selar depois, 8 mundos maximo, fisica intacta.
+- A/B 16 seeds780500000 360s 8 mundos: v29 selou0/16 slots0/64 linha0/16 falso0 17.9eps/min loops48 yields522 vs v28 selou11/16 slots4/64 linha0/16 falso0. PIOROU selo, nao promover.
+- Video video_equipe_v29_supervisor.mp4 seed780500007 centro76 sem selo. Relatorio V29_SUPERVISOR_ANTI_LOOP_2026-12-17.txt, IA_EVOLUCOES/v29_supervisor_2026-12-17/.
+
+## Atualizacao 2026-12-17 v29 anti-loop/cerebro equipe (Joao: pausar resto)
+- Treinamento parado, checkpoints preservados IA_EVOLUCOES/v29_equipe_2026-12-17/checkpoints/ SHA256.txt (pre c542c344, antiloop 8a10d213).
+- Coordenador 1 caixa/vez 3 papeis (executor/estabilizador/yield), conjunto encaixe final, alinhar staging sul primeiro selar depois, taco credito corpo zero/penalidade, detector loop/progresso+bot parado, yield prioridade, troca executor/pula caixa, watchdog selo retry.
+- 8 mundos 8 seeds420s: selou0/8 slots0/32 falso0; corpo391s vs1669 antes, taco alvo561 vs450, conjunto63 vs53, loops~12/ep. Linha/selo NAO provados.
+- PAUSADO: video/A/B/GitHub publish/treino/gen12. Relatorio V29_ANTILOOP_CEREBRO_EQUIPE_2026-12-17.txt.
+
+## Atualizacao 2026-12-17 v30 velocidade + equipe generica
+- Velocidade equipe 300s/16 seeds: v28 3 mundos 45,9x/mundo; v30opt 57,5x/mundo (+25% eps/min); v30 generico 2 mundos 93,3x/mundo, 186,5x agregado, 37,3 eps/min. 32x/mundo superado com 2-4 mundos; 8 mundos ~12x/mundo (contencao). Maximo util=2 mundos, nunca 1.
+- Otimizacao: componentsFast, soft pre-computado, sync dormindo, Vec2 scratch. Equivalencia estrita diverge (slots 6 vs 7/64, selo 13=13).
+- Equipe generica (todos mesma funcao, coordenador so anti-loop/colisao, selar primeiro): selou 13/16 igual, slots 0/64 vs v28 7/64, linha 0, falso 0. NAO promover.
+- Video video_equipe_v30_generica.mp4; relatorio V30_VELOCIDADE_EQUIPE_GENERICA_2026-12-17.txt; backup IA_EVOLUCOES/v30_generica_2026-12-17/. GitHub publicar 1 lote pendente parent.
+
+## Atualizacao 2026-12-17 v31 qualquer caixa + v32 orbital livre
+- Joao/consenso: revogar grande especial, empregos fixos, ID-slot, uma-caixa-vez. Slots=so posicoes sem dono; qualquer caixa real preenche qualquer slot; atribuicao dinamica melhor par (bot,caixa,slot); bot livre ajuda caixa em andamento; extracao por regiao, nao id. Barricada emergente qualquer caixa na regiao da linha.
+- A/B 16 seeds 780700000+, 300s, 2 mundos ~93x/mundo, falso 0: v30 id-slot selou 10/16 slots 2/64; v31 qualquer selou 10/16 slots 2/64; v31+ajuda conjunta selou 10/16 slots 7/64 (melhor); linha 0 todos.
+- Orbital (bot circula caixa, taco varre tangencial batendo girando, sem cardinal): amp1.15 slots 1/64, amp0.7 slots 6/64, amp0.45 slots 5/64, so ajudante 2/64; selou 10/16 todos. NAO bateu reto+ajuda; variante preservada.
+- Video video_equipe_v32_orbital_livre.mp4; relatorio V31_V32_QUALQUER_CAIXA_ORBITAL_2026-12-17.txt; backup IA_EVOLUCOES/v31_v32_2026-12-17/. GitHub publicar 1 lote pendente parent (conector/aprovacao).
+
+## Atualizacao 2026-12-17 v34 reuniao + 2 camadas + arco curto ponta
+- Consenso gameplay: bots se reunem no comodo pos-selo (320/384/448,1520, ate juntar ou 16s), barricada profundidade 2 camadas slots [[442,1348],[442,1404],[386,1348],[386,1404]] qualquer caixa, orbital arco curto +-0.5rad ponta taco encostada perimetro (R metade+44), sem volta inteira/varredura longe. Fisica intacta.
+- A/B 16 seeds, 300s, 2 mundos ~83x/mundo, falso 0: reto 2camadas selou 10/16 slots 2/64; reuniao+arco fino selou 10/16 slots 8/64, contato ponta 39% amostras, dist media 13.7px; 2 camadas completas 0. Contato continuo nao provado.
+- Video video_equipe_v34_reuniao_2camadas_arco.mp4 (seed 780700000, selo 82.5s, slots 2/4, contato 45% nessa seed); relatorio V34_REUNIAO_2CAMADAS_ARCO_2026-12-17.txt; backup IA_EVOLUCOES/v34_reuniao_2026-12-17/. GitHub publicar 1 lote pendente parent.
+V37 TREINAR TRABALHADORES 1/2 mesmo mapa Two Houses porta8,21 (Joao). Fisica intacta.
+Auditoria trabalhador0: agente principal com servo v27 completo (extracao grande, centerAlign,
+pivot, anti-trava); trabalhadores1/2 = extraAgents com teamBotCmd simples (arco+nav).
+Clone/imitação: cloneFine = empurrao fino centro bot-caixa-slot alinhado do trabalhador0
+aplicado a qualquer caixa/reta nos trab1/2. Treino cooperativo evolutivo genes arco+fino:
+pop10 x 5 geracoes x 6 seeds treino 780800000+ = 300 eps (<teto 500/agente), 2 mundos.
+Fitness treino: gen0 slots2/24 -> gen4 slots3/24, selo5/6 (melhora fraca, amostra pequena).
+A/B pareado validacao 16 seeds novas 780810000+, 300s, 2 mundos, falso sucesso 0/0:
+- A v36: selou 10/16, slots 1/64, regiao reta 5, linha 0, 111x/mundo
+- B v37 treinado: selou 10/16, slots 1/64, regiao reta 2, linha 0, 140x/mundo
+Honesto: treino NAO generalizou; slots igual, regiao pior. Nao promover. Gargalo nao e
+parametro do arco: extracao dos bolsos SW/NW e atribuicao cruzam bots/desfazem progresso.
+Video: video_equipe_v37_treinados.mp4 seed780810005 selo74.5s reta1/4, falhas visiveis.
+Genes best: arcAmp.511 arcRate.643 arcPush17.3 tipR44.3 standBack42.2 fineDist76.3
+fineSpeed52.5 fineGain1.09 fineLat16.7 fineLatGain2.2
+
+## Atualizacao 2026-12-17 v38 curriculo etapas (Joao)
+Etapa1 1bot caixa pequena gate25: 24/25 vs base18/25 APROVADO. Etapa2 1bot 4caixas: slots11/64 vs10, linha0/16 gate NAO atingido. Etapa3 equipe+grande: selou8/16=base, slots7/64 vs3. Falso0, 2 mundos. Parar aguardando aprovacao Joao etapa1.
+
+## Atualizacao 2026-12-17 v35 entupir diagonal + segurar dentro
+- Base v34, fisica/avaliador intactos, falso 0, 2 mundos, A/B 16 seeds 780700000+ 300s: selou 10/16 = v34 10/16, cobertura atras 58.8% vs 44.7%, slots 1/64 vs 8/64 (piorou no criterio slot), camadas completas 0=0, diagonal 1/16 nao provada.
+- Objetivo pos-selo virou cobertura/gap/segurar dentro, qualquer caixa qualquer regiao, todos ajudam. Nao promovida/integrada. Video video_equipe_v35_entupir_diagonal_segurar.mp4; relatorio V35_ENTUPIR_DIAGONAL_SEGURAR_2026-12-17.txt; codigo IA_EVOLUCOES/v35_entupir_diagonal_segurar_2026-12-17/.
+
+## Atualizacao 2026-12-17 v36 reta unica (Joao: reta, nao quadrado)
+- 4 posicoes mesmo y=1376 (x442/388/334/280), qualquer caixa qualquer posicao, todos ajudando, sem cargo fixo/ID-slot. A/B 16 seeds: selou 10/16 = quadrado v34, slots 6/64 vs 7/64, linha completa 0, falso 0. Reta nao venceu em slots; e a base de v37/v38 por ordem/consenso.
+- Video video_equipe_v36_reta_unica.mp4; relatorio V36_RETA_UNICA_2026-12-17.txt; codigo IA_EVOLUCOES/v36_reta_unica_2026-12-17/.
+
+## Handoff 2026-12-17 - continuar com outro agente Muse (Joao no limite de tokens)
+- LEIA PRIMEIRO: CONTINUAR_AQUI.md (raiz deste repo), depois este STATE.md inteiro e os relatorios V34-V38 na raiz.
+- Estado: v38 curriculo etapa1 gate APROVADO 24/25 vs base 18/25; etapa2 slots 11/64 vs 10, linha 0/16, gate NAO atingido; etapa3 selou 8/16=base, slots 7/64 vs 3, falso 0, 2 mundos. PARADO aguardando aprovacao de Joao na etapa1 (video_curriculo_v38.mp4, em IA_EVOLUCOES/binarios_b64/). Nao insistir etapa2 sem aprovacao dele.
+- v37 treinar trabalhadores nao generalizou: slots 1/64 = 1/64, selo 10/16=10/16. Nao promover.
+- Bloqueado: gen12, confirmacao 100, promocao, integracao na build principal - so com visual aprovado por Joao + consenso ChatGPT.
+- ChatGPT backup 8 (4): https://chatgpt.com/c/6b237bd5-2f08-83e9-99e1-5055bab2940b (consenso a cada mensagem do Joao, STATE raw e a fonte de continuidade, nunca TXT direto).
+- Regras Joao: nunca 1 mundo (maximo util medido 2 mundos; regra dele e maximo de capacidade varios mundos/workers acelerado SEM alterar fisica/timestep); so originais classicos/JSON 2018; qualquer caixa qualquer lugar, todos bots ajudando, sem cargos fixos/ID-slot; caixa grande e competencia de todos; visual aprovado ANTES de treinar/promover; respostas diretas curtas em portugues, Joao so tem celular, visual de treino em retrato, sucesso so com caixa no centro do vao da porta (<=22px) + selo topologico.
+- Videos v29-v38 publicados em base64 em IA_EVOLUCOES/binarios_b64/ com MANIFESTO_VIDEOS_SHA256.txt (snapshot so aceita UTF-8). Binarios grandes antigos (.bin.gz 31M/33M em IA_EVOLUCOES/arquivos) NAO foram re-publicados neste lote; manifesto/hashes antigos seguem no repo.

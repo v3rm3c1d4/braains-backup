@@ -1,0 +1,16 @@
+V38 CURRICULO Joao (caixas pequenas primeiro): etapa1 1 bot 1 caixa pequena->lugar,
+etapa2 1 bot 4 caixas sequencial, etapa3 varios bots + caixa grande compartilhada.
+Base v36 reta unica, fisica intacta, 2 mundos (maximo util medido), falso sucesso 0.
+Consenso gates: 25 seeds/porta por etapa, parar cada etapa p/ aprovacao Joao.
+ETAPA1 treino evolutivo genes arco+fino pop8x5genx6seeds: validacao 16/16 vs base 11/16.
+GATE ETAPA1 25 seeds ineditas 780950000 porta8,21: treinado 24/25 vs base 18/25. APROVADO gate.
+Genes E1: arcAmp.629 arcRate.632 arcPush21.174 tipR37.505 currFine62.875
+ETAPA2 treino a partir E1 pop8x5gen: validacao slots 11/64 vs base 10/64, linha completa 0/16.
+Gate etapa2 NAO atingido (1 bot nao fecha 4 caixas em 300s; gargalo bolsos/extracao).
+Genes E2: arcAmp.677 arcRate.465 arcPush28.412 tipR41.908 currFine76.094
+ETAPA3 varios bots+grande genes E2: selou 8/16 = base 8/16, slots 7/64 vs base 3/64, linha 0.
+Grande: conhecimento no controlador compartilhado (selador=qualquer bot com servo v27);
+extras ainda nao executam servo grande sozinhos (honesto).
+Velocidade: E1 gate ~616 eps/min (eps curtos sucesso), E3 46.9 eps/min ~117x/mundo, 2 mundos.
+Video: video_curriculo_v38.mp4 (etapa1 + etapa3, falhas/numeros visiveis).
+PARAR: aguardar aprovacao Joao etapa1 antes de insistir etapa2 (gate nao fechado).

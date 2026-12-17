@@ -1,0 +1,580 @@
+{
+ "v30gen_w2": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 24.65,
+  "epsMin": 38.9,
+  "xPorMundo": 97.4,
+  "selou": 10,
+  "slots": 2,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0,
+  "porSeed": [
+   [
+    780700000,
+    82.5,
+    0,
+    {
+     "claims": 9,
+     "swaps": 4,
+     "yields": 4,
+     "loops": 4
+    }
+   ],
+   [
+    780700001,
+    80.5,
+    0,
+    {
+     "claims": 7,
+     "swaps": 2,
+     "yields": 3,
+     "loops": 2
+    }
+   ],
+   [
+    780700002,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700003,
+    83.5,
+    0,
+    {
+     "claims": 9,
+     "swaps": 5,
+     "yields": 5,
+     "loops": 5
+    }
+   ],
+   [
+    780700004,
+    88.5,
+    1,
+    {
+     "claims": 5,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700005,
+    80.5,
+    0,
+    {
+     "claims": 9,
+     "swaps": 4,
+     "yields": 4,
+     "loops": 4
+    }
+   ],
+   [
+    780700006,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700007,
+    78.5,
+    0,
+    {
+     "claims": 8,
+     "swaps": 3,
+     "yields": 3,
+     "loops": 3
+    }
+   ],
+   [
+    780700008,
+    75.5,
+    0,
+    {
+     "claims": 9,
+     "swaps": 4,
+     "yields": 5,
+     "loops": 4
+    }
+   ],
+   [
+    780700009,
+    81.5,
+    0,
+    {
+     "claims": 5,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700010,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700011,
+    77.5,
+    1,
+    {
+     "claims": 6,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1
+    }
+   ],
+   [
+    780700012,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700013,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700014,
+    80,
+    0,
+    {
+     "claims": 7,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700015,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ]
+  ]
+ },
+ "v31any_w2": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 26.46,
+  "epsMin": 36.3,
+  "xPorMundo": 90.7,
+  "selou": 10,
+  "slots": 2,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0,
+  "porSeed": [
+   [
+    780700000,
+    82.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700001,
+    80.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700002,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700003,
+    83.5,
+    0,
+    {
+     "claims": 8,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700004,
+    88.5,
+    1,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700005,
+    80.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700006,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700007,
+    78.5,
+    1,
+    {
+     "claims": 7,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700008,
+    75.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700009,
+    81.5,
+    0,
+    {
+     "claims": 5,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1
+    }
+   ],
+   [
+    780700010,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700011,
+    77.5,
+    0,
+    {
+     "claims": 7,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700012,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700013,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700014,
+    80,
+    0,
+    {
+     "claims": 14,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700015,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ]
+  ]
+ },
+ "v31anyHelp_w2": {
+  "workers": 2,
+  "n": 16,
+  "wallS": 26.5,
+  "epsMin": 36.2,
+  "xPorMundo": 90.6,
+  "selou": 10,
+  "slots": 7,
+  "linha": 0,
+  "falso": 0,
+  "erros": 0,
+  "porSeed": [
+   [
+    780700000,
+    82.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700001,
+    80.5,
+    1,
+    {
+     "claims": 4,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1,
+     "helps": 1
+    }
+   ],
+   [
+    780700002,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700003,
+    83.5,
+    1,
+    {
+     "claims": 4,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1,
+     "helps": 1
+    }
+   ],
+   [
+    780700004,
+    88.5,
+    1,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2,
+     "helps": 1
+    }
+   ],
+   [
+    780700005,
+    80.5,
+    1,
+    {
+     "claims": 4,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1,
+     "helps": 1
+    }
+   ],
+   [
+    780700006,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700007,
+    78.5,
+    0,
+    {
+     "claims": 4,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1,
+     "helps": 1
+    }
+   ],
+   [
+    780700008,
+    75.5,
+    0,
+    {
+     "claims": 6,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2
+    }
+   ],
+   [
+    780700009,
+    81.5,
+    1,
+    {
+     "claims": 4,
+     "swaps": 1,
+     "yields": 1,
+     "loops": 1,
+     "helps": 1
+    }
+   ],
+   [
+    780700010,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700011,
+    77.5,
+    1,
+    {
+     "claims": 7,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2,
+     "helps": 1
+    }
+   ],
+   [
+    780700012,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700013,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ],
+   [
+    780700014,
+    80,
+    1,
+    {
+     "claims": 8,
+     "swaps": 2,
+     "yields": 2,
+     "loops": 2,
+     "helps": 1
+    }
+   ],
+   [
+    780700015,
+    null,
+    0,
+    {
+     "claims": 0,
+     "swaps": 0,
+     "yields": 0,
+     "loops": 0
+    }
+   ]
+  ]
+ }
+}
