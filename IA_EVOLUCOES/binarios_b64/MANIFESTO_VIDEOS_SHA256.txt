@@ -1,0 +1,11 @@
+# Videos v29-v38 em base64 (snapshot GitHub so aceita UTF-8; binario direto nao sobe)
+# Restaurar: base64 -d <arquivo>.b64.txt > <arquivo>  (conferir sha256 abaixo)
+
+9bae4a4d07524333378d165b02b8b9d4ca7cd1efc1a05a8fc7e9f6873e19260b  video_equipe_v29_supervisor.mp4  571318 bytes
+20a3edf97f669fc3c594d91550bd91f9ff3b810a642f10f9c49df252af4104d4  video_equipe_v30_generica.mp4  765885 bytes
+97c71631a7fbb4737154444e284efb2f64f366b21298bb23ced546128b2fc57d  video_equipe_v32_orbital_livre.mp4  288844 bytes
+dbdb3a431689548d765b835a9299c782ed6fb76a3761c190d4a39786e7800411  video_equipe_v34_reuniao_2camadas_arco.mp4  769641 bytes
+7717f2c0f8021be075a55c002c79fbd929889a4ee22a641223a215bea6a14ed4  video_equipe_v35_entupir_diagonal_segurar.mp4  1081469 bytes
+7cf097665b0100e9a9121b99653db38e6781aaaf6c691d9547fb1c50917ae6dc  video_equipe_v36_reta_unica.mp4  980477 bytes
+08629de0dc46b2ce5870e916b0b9a4a672dfbb2db1cc4c4a9974c776b0ce3e47  video_equipe_v37_treinados.mp4  632338 bytes
+1386e3d9fb05bdc5023acd46b9b883570fb4b1b064dbdad4df12c4f043897e21  video_curriculo_v38.mp4  140465 bytes
