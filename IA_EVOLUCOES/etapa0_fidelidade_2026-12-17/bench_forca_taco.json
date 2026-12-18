@@ -1,0 +1,182 @@
+{
+ "ORIGINAL JSON/v18 weld speed140": {
+  "58x58_giro": {
+   "deslocPx": 4,
+   "dxPx": 4,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.05
+  },
+  "58x58_reto": {
+   "deslocPx": 330,
+   "dxPx": 330,
+   "dyPx": 0,
+   "picoVelPxS": 111,
+   "rotRad": 0
+  },
+  "128x56_giro": {
+   "deslocPx": 2,
+   "dxPx": 2,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.01
+  },
+  "128x56_reto": {
+   "deslocPx": 283,
+   "dxPx": 283,
+   "dyPx": 0,
+   "picoVelPxS": 96,
+   "rotRad": 0
+  }
+ },
+ "WORKER v43 weld speed91 aim8": {
+  "58x58_giro": {
+   "deslocPx": 4,
+   "dxPx": 4,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.05
+  },
+  "58x58_reto": {
+   "deslocPx": 215,
+   "dxPx": 215,
+   "dyPx": 0,
+   "picoVelPxS": 72,
+   "rotRad": 0
+  },
+  "128x56_giro": {
+   "deslocPx": 2,
+   "dxPx": 2,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.01
+  },
+  "128x56_reto": {
+   "deslocPx": 184,
+   "dxPx": 184,
+   "dyPx": 0,
+   "picoVelPxS": 62,
+   "rotRad": 0
+  }
+ },
+ "TEACH inferido kin speed185 aim7.87": {
+  "58x58_giro": {
+   "deslocPx": 66,
+   "dxPx": 44,
+   "dyPx": 49,
+   "picoVelPxS": 306,
+   "rotRad": -1.02
+  },
+  "58x58_reto": {
+   "deslocPx": 556,
+   "dxPx": 556,
+   "dyPx": 4,
+   "picoVelPxS": 370,
+   "rotRad": 0.01
+  },
+  "128x56_giro": {
+   "deslocPx": 44,
+   "dxPx": 29,
+   "dyPx": 32,
+   "picoVelPxS": 201,
+   "rotRad": -3.12
+  },
+  "128x56_reto": {
+   "deslocPx": 556,
+   "dxPx": 556,
+   "dyPx": 2,
+   "picoVelPxS": 370,
+   "rotRad": 0.01
+  }
+ },
+ "ETAPA0 video kin speed185 (Joao: forte)": {
+  "58x58_giro": {
+   "deslocPx": 66,
+   "dxPx": 44,
+   "dyPx": 49,
+   "picoVelPxS": 306,
+   "rotRad": -1.02
+  },
+  "58x58_reto": {
+   "deslocPx": 556,
+   "dxPx": 556,
+   "dyPx": 4,
+   "picoVelPxS": 370,
+   "rotRad": 0.01
+  },
+  "128x56_giro": {
+   "deslocPx": 44,
+   "dxPx": 29,
+   "dyPx": 32,
+   "picoVelPxS": 201,
+   "rotRad": -3.12
+  },
+  "128x56_reto": {
+   "deslocPx": 556,
+   "dxPx": 556,
+   "dyPx": 2,
+   "picoVelPxS": 370,
+   "rotRad": 0.01
+  }
+ },
+ "composto speed140": {
+  "58x58_giro": {
+   "deslocPx": 6,
+   "dxPx": 5,
+   "dyPx": 1,
+   "picoVelPxS": 0,
+   "rotRad": 0.1
+  },
+  "58x58_reto": {
+   "deslocPx": 336,
+   "dxPx": 336,
+   "dyPx": 0,
+   "picoVelPxS": 117,
+   "rotRad": 0
+  },
+  "128x56_giro": {
+   "deslocPx": 3,
+   "dxPx": 3,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.02
+  },
+  "128x56_reto": {
+   "deslocPx": 291,
+   "dxPx": 291,
+   "dyPx": 0,
+   "picoVelPxS": 105,
+   "rotRad": 0
+  }
+ },
+ "weld speed185 aim7.87": {
+  "58x58_giro": {
+   "deslocPx": 4,
+   "dxPx": 4,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.05
+  },
+  "58x58_reto": {
+   "deslocPx": 436,
+   "dxPx": 436,
+   "dyPx": 0,
+   "picoVelPxS": 147,
+   "rotRad": 0
+  },
+  "128x56_giro": {
+   "deslocPx": 2,
+   "dxPx": 2,
+   "dyPx": 0,
+   "picoVelPxS": 0,
+   "rotRad": 0.01
+  },
+  "128x56_reto": {
+   "deslocPx": 374,
+   "dxPx": 374,
+   "dyPx": 0,
+   "picoVelPxS": 127,
+   "rotRad": 0
+  }
+ }
+}

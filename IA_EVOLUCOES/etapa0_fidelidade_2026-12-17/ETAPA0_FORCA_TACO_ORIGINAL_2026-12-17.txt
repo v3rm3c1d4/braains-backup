@@ -1,0 +1,47 @@
+FORCA TACO / VELOCIDADES — original vs Teach vs worker (regra Joao 22:39)
+Engine treinamento = engine original/primeiros treinamentos. Nada calibrar
+forca p/ replay passar. Taco do video etapa0 (cinematico) MUITO FORTE: certo.
+
+PARAMETROS LADO A LADO
+Original JSON 2018: Human 40x40 density3 fric/rest0.01 linearDamping5
+ angularDamping1 Speed140 baseSpeed53 rotationSpeed2. Baseball Bat 12x42
+ density1 friction0 restitution1 damping1/1 weldJoint holdPosition33
+ unitAnchor30 rotationSpeed3, collides debris+walls (divergencia Joao:
+ taco sem colisao parede). Debris: sem bodyType no JSON (desconhecido).
+Primeiros treinamentos v18 (visual aprovado Joao): Box2D planck escala30,
+ agente speed140 setLinearVelocity+setAngle(face), taco weld soldado frente
+ colide so debris, debris density3 fric1 rest0.1 damp5/1 (build Two Houses).
+Worker v43/A1: mesma fisica v18, MAS velocidade cmd max 91px/s
+ (140*0.65, curva1.5), decisao20Hz, aimRate8 — agente 35% mais lento que
+ original. Taco weld igual original.
+Teach (medido das demos): velocidade livre 185*|move|^1.5 px/s (+32% vs
+ Speed140), teto giro face ~8rad/s, transferencia taco-caixa muito maior
+ que weld (replay humano worker 2/10+0/10; forcando trajetoria agente+face
+ caixa nao segue). Implementacao fisica Teach desconhecida/fora do JSON.
+Etapa0 video (ERRADO, corrigido): taco cinematico + speed185 + agentDamp0.
+
+BENCH FORCA TACO (arena vazia, bench_forca_taco.js/json)
+Giro varredura -45..+45deg em contato, deslocamento caixa:
+ 58x58: original weld 4px | worker v43 4px | composto140 6px |
+        cinematico185 66px (16x original, pico vel306px/s)
+ 128x56: original 2px | v43 2px | composto 3px | cinematico 44px (22x)
+Empurrao reto 2s, deslocamento/pica velocidade caixa:
+ 58x58: original330px/111 | v43 215/72 | weld185 436/147 |
+        cinematico185 556/370 (desloc +68%, pico 3.3x original)
+ 128x56: original283/96 | v43 184/62 | weld185 374/127 |
+        cinematico185 556/370 (+96%, pico 3.9x)
+
+REPLAY DEMOS NA CONFIG ORIGINAL (weld speed140): porta8,21 0/10,
+caixa grande 0/10. Esperado: demos foram gravadas numa engine mais rapida
+e com taco mais forte que a original; replay fiel a original nao reproduz
+Teach. Isso nao autoriza fortalecer worker — Teach e quem esta fora.
+
+CORRECAO APLICADA: config canonica neural/etapa0_fidelidade/
+config_original.js (weld, speed140, agentDamping5, batOffset33, debris
+v18, dt1/60 solver8/3 PX30). Proibido cinematico/moveScale>1/agentDamp0/
+debris calibrado. Worker v43 velocidade 91 deve subir p/ 140 na linha
+programada (correcao p/ original, nao calibracao). Teach: se for usado de
+novo, corrigir p/ Speed140+taco weld original ou declarar divergencia.
+Bot programado: programar na engine original; sucesso medido nela.
+Print relatorios/print_forca_taco_original.png,
+video video_forca_taco_original.mp4 (replay config original, falhas visiveis).

@@ -1,2 +1,3 @@
 e07bdf6519a0e572d7cf9287bc456555396fb4c54174716a807e49bf4f60b385  relatorios/print_etapa0_fidelidade.png  147973 bytes (binario local, nao neste lote UTF-8)
-f14f871cb0271d8d0907bf499b58c858b1b8f2b3fb97343ae1f9b7d19e3727bf  video_etapa0_fidelidade.mp4  258745 bytes (binario local, nao neste lote UTF-8)
+e75fee65ef68cf3b53e1795b8e9427f9792a3b32ba00a2a583430570eeae0c44  relatorios/print_forca_taco_original.png  129594 bytes (binario local, nao neste lote UTF-8)
+9fbb94d789562bb104cbed9103c344415f544b49d255258c8b32912e039d7add  video_forca_taco_original.mp4  306817 bytes (binario local, nao neste lote UTF-8)
