@@ -1,0 +1,2 @@
+0df7d6e7f7eee500396a3ce77f1d914505b1e736c4db28ed3a613af030540a00  relatorios/print_etapa1b_programado.png
+37e8f04804d7287ca5ccf1150d0994aacca0c19f6968da375f96fcfec62b83e6  video_etapa1b_programado.mp4

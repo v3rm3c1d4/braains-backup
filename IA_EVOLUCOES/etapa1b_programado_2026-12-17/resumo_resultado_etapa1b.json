@@ -1,0 +1,813 @@
+{
+ "quando": "2026-12-18T02:03:08.088Z",
+ "auditoria": [
+  {
+   "grupo": 2,
+   "sala": "porta3_29_42",
+   "porta": [
+    1888,
+    2720
+   ],
+   "alvo": [
+    1800,
+    2656
+   ],
+   "alvoTam": [
+    56,
+    56
+   ],
+   "agente": [
+    1760,
+    2528
+   ],
+   "u": [
+    0.809,
+    0.588
+   ],
+   "sup": 39.1,
+   "poseAntiga": [
+    1725,
+    2601
+   ],
+   "paredesPerto": [
+    {
+     "cx": 1696,
+     "cy": 2592,
+     "d": 30,
+     "poseDentroTile": true
+    },
+    {
+     "cx": 1760,
+     "cy": 2592,
+     "d": 36,
+     "poseDentroTile": false
+    },
+    {
+     "cx": 1760,
+     "cy": 2656,
+     "d": 65,
+     "poseDentroTile": false
+    },
+    {
+     "cx": 1696,
+     "cy": 2528,
+     "d": 79,
+     "poseDentroTile": false
+    }
+   ],
+   "moveis": [
+    {
+     "id": 122,
+     "pos": [
+      1800,
+      2656
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 93,
+     "dAlvo": 0
+    },
+    {
+     "id": 92,
+     "pos": [
+      1858,
+      2582
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 135,
+     "dAlvo": 94
+    },
+    {
+     "id": 113,
+     "pos": [
+      1388,
+      2700
+     ],
+     "tam": [
+      58,
+      58
+     ],
+     "dPose": 351,
+     "dAlvo": 414
+    },
+    {
+     "id": 112,
+     "pos": [
+      1564,
+      2987
+     ],
+     "tam": [
+      180,
+      60
+     ],
+     "dPose": 417,
+     "dAlvo": 406
+    }
+   ],
+   "astarAntigo": "46 waypoints (detour longo)",
+   "candidatosSetor": [
+    {
+     "ang": -75,
+     "p": [
+      1727,
+      2715
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -60,
+     "p": [
+      1717,
+      2693
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -45,
+     "p": [
+      1715,
+      2669
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -30,
+     "p": [
+      1716,
+      2647
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -15,
+     "p": [
+      1716,
+      2624
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 0,
+     "p": [
+      1725,
+      2601
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 15,
+     "p": [
+      1741,
+      2583
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 30,
+     "p": [
+      1763,
+      2573
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 45,
+     "p": [
+      1787,
+      2571
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 60,
+     "p": [
+      1809,
+      2572
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": 75,
+     "p": [
+      1832,
+      2572
+     ],
+     "dentroParede": false
+    }
+   ]
+  },
+  {
+   "grupo": 4,
+   "sala": "grande_8_21",
+   "porta": [
+    544,
+    1376
+   ],
+   "alvo": [
+    352,
+    1703
+   ],
+   "alvoTam": [
+    128,
+    56
+   ],
+   "agente": [
+    352,
+    1632
+   ],
+   "u": [
+    0.505,
+    -0.863
+   ],
+   "sup": 56.5,
+   "poseAntiga": [
+    297,
+    1799
+   ],
+   "paredesPerto": [
+    {
+     "cx": 288,
+     "cy": 1760,
+     "d": 40,
+     "poseDentroTile": false
+    },
+    {
+     "cx": 352,
+     "cy": 1760,
+     "d": 68,
+     "poseDentroTile": false
+    },
+    {
+     "cx": 224,
+     "cy": 1760,
+     "d": 82,
+     "poseDentroTile": false
+    }
+   ],
+   "moveis": [
+    {
+     "id": 149,
+     "pos": [
+      352,
+      1703
+     ],
+     "tam": [
+      128,
+      56
+     ],
+     "dPose": 111,
+     "dAlvo": 0
+    },
+    {
+     "id": 17,
+     "pos": [
+      273,
+      1600
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 200,
+     "dAlvo": 130
+    },
+    {
+     "id": 15,
+     "pos": [
+      267,
+      1524
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 276,
+     "dAlvo": 198
+    },
+    {
+     "id": 153,
+     "pos": [
+      383,
+      1336
+     ],
+     "tam": [
+      58,
+      58
+     ],
+     "dPose": 471,
+     "dAlvo": 369
+    },
+    {
+     "id": 154,
+     "pos": [
+      311,
+      1271
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 528,
+     "dAlvo": 434
+    },
+    {
+     "id": 2,
+     "pos": [
+      798,
+      1002
+     ],
+     "tam": [
+      56,
+      56
+     ],
+     "dPose": 941,
+     "dAlvo": 831
+    }
+   ],
+   "astarAntigo": "72 waypoints (detour longo)",
+   "candidatosSetor": [
+    {
+     "ang": -75,
+     "p": [
+      429,
+      1781
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": -75,
+     "p": [
+      443,
+      1795
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -60,
+     "p": [
+      402,
+      1790
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": -60,
+     "p": [
+      412,
+      1808
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -45,
+     "p": [
+      374,
+      1788
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": -45,
+     "p": [
+      379,
+      1807
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -30,
+     "p": [
+      352,
+      1776
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": -30,
+     "p": [
+      352,
+      1796
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": -15,
+     "p": [
+      329,
+      1788
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": -15,
+     "p": [
+      324,
+      1807
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": 0,
+     "p": [
+      302,
+      1790
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 0,
+     "p": [
+      291,
+      1807
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": 15,
+     "p": [
+      275,
+      1780
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 15,
+     "p": [
+      260,
+      1794
+     ],
+     "dentroParede": false
+    },
+    {
+     "ang": 30,
+     "p": [
+      254,
+      1759
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 30,
+     "p": [
+      236,
+      1769
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 45,
+     "p": [
+      243,
+      1732
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 45,
+     "p": [
+      224,
+      1737
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 60,
+     "p": [
+      244,
+      1703
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 60,
+     "p": [
+      224,
+      1702
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 75,
+     "p": [
+      243,
+      1673
+     ],
+     "dentroParede": true
+    },
+    {
+     "ang": 75,
+     "p": [
+      224,
+      1668
+     ],
+     "dentroParede": true
+    }
+   ]
+  }
+ ],
+ "causa": "Pose ponto unico Etapa1 cai dentro/na borda de tile de parede nas 2 salas zeradas (29,42: pose a 30px do centro do tile, dentro dele; grande: pose encostada na parede) e A* antigo tratava movel como custo suave, bot empurrava bloqueador sem plano e entrava em escape. Nao e pose impossivel no setor: arco atras tem candidatos livres.",
+ "contatoTaco": "Pico caixa 128x56 = 96px/s vs 58x58 = 111px/s: mesma forca do taco weld, massa ~2,1x maior (area 128*56 vs 58*58, mesma density3) => menor pico. Medido canonico, nao bug.",
+ "dev": {
+  "seedBase": 843100000,
+  "mundos": 2,
+  "segundos": 6,
+  "epsPorMin": 1248.1,
+  "porSala": [
+   {
+    "sala": "porta 8,21 (58x58)",
+    "setor": "24/25",
+    "poseEstrita": "0/25",
+    "contato": "25/25",
+    "ciclosDesobstrucao": 50,
+    "erros": 0
+   },
+   {
+    "sala": "porta 23,14 (56x56)",
+    "setor": "25/25",
+    "poseEstrita": "20/25",
+    "contato": "0/25",
+    "ciclosDesobstrucao": 0,
+    "erros": 0
+   },
+   {
+    "sala": "porta 29,42 (56x56)",
+    "setor": "19/25",
+    "poseEstrita": "0/25",
+    "contato": "11/25",
+    "ciclosDesobstrucao": 24,
+    "erros": 0
+   },
+   {
+    "sala": "porta 12,47 (56x56)",
+    "setor": "25/25",
+    "poseEstrita": "2/25",
+    "contato": "19/25",
+    "ciclosDesobstrucao": 0,
+    "erros": 0
+   },
+   {
+    "sala": "caixa grande 128x56 -> porta 8,21",
+    "setor": "24/25",
+    "poseEstrita": "0/25",
+    "contato": "25/25",
+    "ciclosDesobstrucao": 2,
+    "erros": 0
+   }
+  ],
+  "setorTotal": "117/125",
+  "poseEstritaTotal": "22/125",
+  "contatoTotal": "80/125",
+  "falso": 0,
+  "falhas": [
+   {
+    "group": 0,
+    "seed": 843100010,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 34,
+     "lat": -78,
+     "distPose": 95
+    },
+    "fases": {
+     "setor": 1204,
+     "escape": 296
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300000,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 29,
+     "lat": -101,
+     "distPose": 120
+    },
+    "fases": {
+     "setor": 559,
+     "escape": 211,
+     "setor_ok": 6,
+     "desobstruir_ir": 415,
+     "desobstruiu": 2,
+     "desobstruir_empurra": 307
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300006,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 64,
+     "lat": -59,
+     "distPose": 66
+    },
+    "fases": {
+     "setor": 578,
+     "escape": 185,
+     "desobstruir_ir": 46,
+     "desobstruir_empurra": 676,
+     "desobstruiu": 2,
+     "setor_ok": 13
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300015,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 62,
+     "lat": -58,
+     "distPose": 66
+    },
+    "fases": {
+     "setor": 468,
+     "escape": 148,
+     "desobstruir_ir": 722,
+     "desobstruiu": 2,
+     "setor_ok": 160
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300016,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 52,
+     "lat": -76,
+     "distPose": 87
+    },
+    "fases": {
+     "setor": 559,
+     "escape": 196,
+     "desobstruir_ir": 406,
+     "desobstruiu": 2,
+     "desobstruir_empurra": 316,
+     "setor_ok": 21
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300017,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 64,
+     "lat": -60,
+     "distPose": 67
+    },
+    "fases": {
+     "setor": 581,
+     "escape": 185,
+     "desobstruir_ir": 365,
+     "desobstruir_empurra": 357,
+     "desobstruiu": 2,
+     "setor_ok": 10
+    }
+   },
+   {
+    "group": 2,
+    "seed": 843300023,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 38,
+     "lat": -92,
+     "distPose": 107
+    },
+    "fases": {
+     "setor": 565,
+     "escape": 205,
+     "setor_ok": 6,
+     "desobstruir_ir": 414,
+     "desobstruiu": 2,
+     "desobstruir_empurra": 308
+    }
+   },
+   {
+    "group": 4,
+    "seed": 843500012,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 48,
+     "lat": -84,
+     "distPose": 103
+    },
+    "fases": {
+     "setor": 591,
+     "escape": 185,
+     "desobstruir_ir": 21,
+     "desobstruir_empurra": 701,
+     "desobstruiu": 2
+    }
+   }
+  ]
+ },
+ "holdout": {
+  "seedBase": 851300000,
+  "mundos": 2,
+  "segundos": 8.4,
+  "epsPorMin": 892.4,
+  "porSala": [
+   {
+    "sala": "porta 8,21 (58x58)",
+    "setor": "25/25",
+    "poseEstrita": "0/25",
+    "contato": "25/25",
+    "ciclosDesobstrucao": 50,
+    "erros": 0
+   },
+   {
+    "sala": "porta 23,14 (56x56)",
+    "setor": "25/25",
+    "poseEstrita": "19/25",
+    "contato": "0/25",
+    "ciclosDesobstrucao": 0,
+    "erros": 0
+   },
+   {
+    "sala": "porta 29,42 (56x56)",
+    "setor": "23/25",
+    "poseEstrita": "0/25",
+    "contato": "6/25",
+    "ciclosDesobstrucao": 12,
+    "erros": 0
+   },
+   {
+    "sala": "porta 12,47 (56x56)",
+    "setor": "25/25",
+    "poseEstrita": "4/25",
+    "contato": "18/25",
+    "ciclosDesobstrucao": 0,
+    "erros": 0
+   },
+   {
+    "sala": "caixa grande 128x56 -> porta 8,21",
+    "setor": "25/25",
+    "poseEstrita": "0/25",
+    "contato": "25/25",
+    "ciclosDesobstrucao": 0,
+    "erros": 0
+   }
+  ],
+  "setorTotal": "123/125",
+  "poseEstritaTotal": "23/125",
+  "contatoTotal": "74/125",
+  "falso": 0,
+  "falhas": [
+   {
+    "group": 2,
+    "seed": 851500011,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 63,
+     "lat": -58,
+     "distPose": 66
+    },
+    "fases": {
+     "setor": 625,
+     "escape": 148,
+     "desobstruir_ir": 46,
+     "desobstruir_empurra": 676,
+     "desobstruiu": 2,
+     "setor_ok": 3
+    }
+   },
+   {
+    "group": 2,
+    "seed": 851500016,
+    "ciclos": 2,
+    "infoFinal": {
+     "atras": 26,
+     "lat": -102,
+     "distPose": 122
+    },
+    "fases": {
+     "setor": 560,
+     "escape": 212,
+     "desobstruir_ir": 412,
+     "desobstruiu": 2,
+     "desobstruir_empurra": 310,
+     "setor_ok": 4
+    }
+   }
+  ]
+ },
+ "gates": {
+  "qwenSetor115": {
+   "dev": true,
+   "hold": true
+  },
+  "gemini": {
+   "dev": true,
+   "hold": true
+  },
+  "chatgpt20porSala": {
+   "dev": false,
+   "hold": true
+  },
+  "falso0": true
+ },
+ "gate1B": false
+}
