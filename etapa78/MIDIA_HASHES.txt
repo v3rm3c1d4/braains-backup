@@ -1,0 +1,2 @@
+efa9fd26820ca9901af0de23a3c72c335d510945442ca65a5638fea489a5efe2  relatorios/print_mesa_etapa78.png
+eea7c0a3b4a1d9786343bdd6303a8ae596a3984754bfc86d2f010ba34a2f3854  relatorios/video_etapa78_recuar_reempurrar.mp4

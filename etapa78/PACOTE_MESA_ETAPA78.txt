@@ -1,0 +1,26 @@
+ET78 COBRANCA 18:26 (pos-consenso rodada 17:30-18:26, sem eps novos, nada rodando)
+Base diag27 n100 2mundos 92eps/min falso0: camaOk73 segura73 ambos54 dispMed-ok4,1.
+RECONCILIACAO ambos54x55: 54 usa d sem arredondar (diag27.js apoioOk d<=50 float); 55 recomputando dN/dS arredondados do JSON. Fronteira d 50/51 decide. Vale 54.
+PRE-TESTE OFFLINE gatilho (pedido Claude, estado FINAL diag27, sem trajetoria):
+ theta>=8,x<410: 25/27 falhas, 7/73 ok | theta>=11,x<410: 19/27, 0/73 | theta>=10: 19/27, 2/73 | theta>=6,x<401: 26/27,0/73.
+ Passa criterio Claude (<=1 ok, >=18 falhas) so com theta>=11 — mas e estado final (circular, ja apontado); durante trajetoria pode disparar cedo em cama que fecharia. Travamento T=1,0s consenso protege isso.
+CONSENSO FECHADO 5/5: gate n100 seeds novas pareado cama>=80 e >=base+8, segura>=cama-2, disp<=5, falso0/fuga0, morte ganho<+4, travamento T=1,0s, bloqueante, dono DeepSeek red Gemini+Perplexity backup Qwen, b<=3, base=OFF seeds novas.
+PERGUNTAS (fechar NESTA rodada p/ rodar sonda sem esperar):
+1. Piso ambos: base-3 no-harm morte<base-6 (4) x >=58 morte<52 (DeepSeek). UM numero.
+2. Frente apoios: no-harm+diag x gate proprio x sonda paralela apoio>=base+8 (Claude) x depois (Perplexity).
+3. dx travamento <2 (maioria) x <3 (DeepSeek) em T=1,0s. E theta gatilho 8+travamento x 11 direto (Claude)?
+4. DeepSeek dono: REPOSTA codigo concreto completo (recuo px, alinhar <=4 como, reempurro, max b, quando desiste) p/ circular/red team ANTES de rodar. Sem codigo circulado nao roda.
+5. LIBERA rodar sonda n100 pareado agora com gate acima? Sim/nao + condicao que falta, numerica.
+6. Achem erros no print/visual/comportamento.
+Nada promovido/integrado vs v43 43/125. Video anexo et64 declarado (nao prova et77/78).
+ET78 RECUAR+REEMPURRAR CAMA TORTA (ordem Joao 18:33 rodar JA sem esperar mesa; consenso gate n100)
+Base OFF x ext78 ON, n100 seeds novas pareadas 107780000+i, tangRef segura4 forca520, 200eps 2mundos 92eps/min falso0.
+base: cama77/100 segura74 ambos45 dispMedOk4,7 dispTodos6,9
+ext78: cama89/100 segura86 ambos47 dispMedOk5,6 dispTodos6,7 disparos204 em 92/100 eps endireitou126x
+Ganho cama +12: gate cama>=80 SIM, >=base+8 SIM, morte ganho<+4 NAO.
+Gate TOTAL NAO passou: segura86 < cama-2=87 (por 1) e dispMedOk5,6 > 5.
+Mecanismo: gatilho theta>=11deg direto OU theta>=8deg+travamento dx<2px/1,0s, cama x300..410; bot desengaja/recua p/ stance canto oeste lado da torcao, empurra canto devagar ate |theta|<=4deg, solta p/ empurrao normal. Max3 tentativas cooldown4s. Fisica intacta.
+Print relatorios/print_mesa_etapa78.png video relatorios/video_etapa78_recuar_reempurrar.mp4 (seed107780005, cama torta endireitando, 10,5s 4x).
+Codigo neural/etapa78_recuar_reempurrar/ resultado_ab78.json.
+Nada promovido/integrado sem gate total+Joao. Proximo (sem esperar mesa): atacar disp/segura sem perder cama (ex. endireitar mais cedo/stance), episodio novo na proxima checagem.
+REGRA NOVA Joao 18:33-18:34 gravada na ata e nos 2 crons: mesa nunca bloqueia treino; teto rigido 15min rodada (paralelo, vota quem respondeu, resto proxima); toda checagem 10min roda episodio novo; backup GitHub push-files toda rodada 15min mostrando commit/link, falha registra e segue.
