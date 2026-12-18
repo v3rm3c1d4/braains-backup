@@ -1,0 +1,9 @@
+
+ETAPA2 ALINHAMENTO FINO (executor, 2 ciclos) + PROTOCOLO SUPER CEREBRO
+Protocolo aprovado mesa: dono unico por modulo, gate numerico declarado antes e nunca afrouxado depois, red team/adversario rotativo, quem escreve nao mede (so Muse publica placar por script), divergencia resolve rodando numero, print+video p/ todos acharem erros, sem artefato sem voto.
+Validacao 29,42 sem mudar codigo (ChatGPT): +25dev setor23/25 +25hold22/25 = 45/50 novas, corte40/50 PASSOU; acumulado com 1B 87/100. 19/25 dev 1B era ruido amostra.
+Etapa2 pose estrita ang<=10 offset<=15 contato face correta streak0.5s verificador externo, recuo giro>12, candidatos filtrados parede/margem, abrir espaco stance/rajadas. Ciclo1 pose dev63/125; ciclo2 dev72/125 hold75/125 (1B pose antiga 22/23), setor dev117 hold123 igual 1B, falso0, 2 mundos ~690-764 eps/min.
+Por sala pose dev/hold: 8,21 22+24, 23,14 25+25, 29,42 0+1, 12,47 25+25, caixa grande 0+0.
+GATE ETAPA2 NAO PASSOU (pose>=20/sala dev+hold, nenhuma zerada): 29,42 e grande zeradas. Causa medida: pose estrita cai dentro da parede nas 2 (clearance candidato=0 em todo extra 16..58), caixa encostada no canto, agente nao alcanca face de tras nem stance de empurrao (clearance stance ~0); empurrar do setor nao move caixa (centro grande ~375, 29,42 ~91 constantes). Nao e calibracao/forca.
+Midia corrigida: indicador video recalculado por frame (POSE OK AGORA/NO SETOR/FORA), 720x960 sem faixa preta nem corte lateral, falhas 29,42+grande visiveis. Print relatorios/print_etapa2_programado.png video video_etapa2_programado.mp4 codigo neural/etapa2_programado/.
+Empurrao/selagem segue BLOQUEADO ate mesa decidir: pose estrita impossivel geometrica nas 2 salas sem mover caixa encostada (puxar/gancho taco, mover bloqueadores, ou redefinir pose por face) — decisao mesa por numero, nao afrouxar gate pos-resultado.

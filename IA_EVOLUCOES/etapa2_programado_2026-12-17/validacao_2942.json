@@ -1,0 +1,36 @@
+{
+ "quando": "2026-12-18T02:08:29.524Z",
+ "sala": "porta 29,42 (56x56)",
+ "codigo": "Etapa1B intacto, sem mudanca",
+ "dev": {
+  "seedBase": 843300025,
+  "n": 25,
+  "setor": 23,
+  "poseEstritaAntiga": 0,
+  "falso": 0,
+  "erros": 0,
+  "segundos": 2,
+  "falhas": [
+   843300037,
+   843300043
+  ]
+ },
+ "hold": {
+  "seedBase": 851500025,
+  "n": 25,
+  "setor": 22,
+  "poseEstritaAntiga": 0,
+  "falso": 0,
+  "erros": 0,
+  "segundos": 2.7,
+  "falhas": [
+   851500038,
+   851500039,
+   851500040
+  ]
+ },
+ "novoTotal": "45/50",
+ "corte40_50": true,
+ "acumuladoCom1B": "87/100 (1B dev19+hold23 + novo 45)",
+ "acumuladoCorteEquiv80_100": true
+}

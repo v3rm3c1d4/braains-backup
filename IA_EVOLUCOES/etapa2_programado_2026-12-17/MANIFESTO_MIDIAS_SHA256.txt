@@ -1,0 +1,3 @@
+6301168af000c4d1f46b564fffbf3672fcdc99bad9176e8481efdbdf25528afb  relatorios/print_etapa2_programado.png (128577 bytes)
+ea7550f7d75f980240a55becc662bd6164a821fe69bf9beed5909d8eb6318f66  video_etapa2_programado.mp4 (194251 bytes)
+34a7c233d5301d35fd9b62ae3c96cd919747a333b11ece5c45706b281534eec9  neural/etapa2_programado/resultado_etapa2.json (10107714 bytes)
