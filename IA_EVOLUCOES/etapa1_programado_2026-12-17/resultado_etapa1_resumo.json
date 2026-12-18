@@ -1,0 +1,341 @@
+{
+ "quando": "2026-12-18T01:55:58.101Z",
+ "diff": [
+  {
+   "nome": "human 40x40",
+   "json": [
+    40,
+    40
+   ],
+   "engine": [
+    40,
+    40
+   ],
+   "diff": 0
+  },
+  {
+   "nome": "human density",
+   "json": 3,
+   "engine": 3,
+   "diff": 0
+  },
+  {
+   "nome": "human friction",
+   "json": 0.01,
+   "engine": 0.01,
+   "diff": 0
+  },
+  {
+   "nome": "human restitution",
+   "json": 0.01,
+   "engine": 0.01,
+   "diff": 0
+  },
+  {
+   "nome": "human linDamp",
+   "json": 5,
+   "engine": 5,
+   "diff": 0
+  },
+  {
+   "nome": "human angDamp",
+   "json": 1,
+   "engine": 1,
+   "diff": 0
+  },
+  {
+   "nome": "bat 12x42",
+   "json": [
+    12,
+    42
+   ],
+   "engine": [
+    12,
+    42
+   ],
+   "diff": 0
+  },
+  {
+   "nome": "bat density",
+   "json": 1,
+   "engine": 1,
+   "diff": 0
+  },
+  {
+   "nome": "bat friction",
+   "json": 0,
+   "engine": 0,
+   "diff": 0
+  },
+  {
+   "nome": "bat restitution",
+   "json": 1,
+   "engine": 1,
+   "diff": 0
+  },
+  {
+   "nome": "bat linDamp",
+   "json": 1,
+   "engine": 1,
+   "diff": 0
+  },
+  {
+   "nome": "bat angDamp",
+   "json": 1,
+   "engine": 1,
+   "diff": 0
+  },
+  {
+   "nome": "bat joint",
+   "json": "weldJoint",
+   "engine": "weldJoint",
+   "diff": 0
+  },
+  {
+   "nome": "bat hold",
+   "json": 33,
+   "engine": 33,
+   "diff": 0
+  }
+ ],
+ "lacunas": [
+  "speed: JSON baseSpeed human53 zombie54 king62 sick5 SEM escala px/s; canonico primeiros treinamentos/v18 =140/145/155/10 (declarado, nao JSON)",
+  "debris bodyType/density/friction/restitution/damping: AUSENTE no JSON; canonico v18 density3 fric1 rest0.1 damp5/1",
+  "PX30, dt1/60, solver8/3, face instantanea setAngle: v18, ausentes no JSON (rotationSpeed2 sem unidade)",
+  "taco colide parede: JSON walls=true, engine NAO (divergencia Joao registrada)",
+  "unitAnchor30 vs hold33: engine usa hold33 (v18)"
+ ],
+ "trajetoriaMesmasTeclas": {
+  "frames": 600,
+  "maxDiffFrame": 0
+ },
+ "benchMedido": {
+  "58x58_giro": {
+   "janelaS": 2,
+   "frames": 120,
+   "deslocPx": 3.9,
+   "picoVelPxS": 0,
+   "rotRad": 0.052
+  },
+  "58x58_reto": {
+   "janelaS": 3,
+   "frames": 180,
+   "deslocPx": 330,
+   "picoVelPxS": 111.1,
+   "rotRad": 0.001
+  },
+  "128x56_giro": {
+   "janelaS": 2,
+   "frames": 120,
+   "deslocPx": 2.1,
+   "picoVelPxS": 0,
+   "rotRad": 0.005
+  },
+  "128x56_reto": {
+   "janelaS": 3,
+   "frames": 180,
+   "deslocPx": 282.8,
+   "picoVelPxS": 96,
+   "rotRad": 0
+  }
+ },
+ "benchGate": [
+  {
+   "teste": "58x58_giro",
+   "medido": {
+    "janelaS": 2,
+    "frames": 120,
+    "deslocPx": 3.9,
+    "picoVelPxS": 0,
+    "rotRad": 0.052
+   },
+   "ref": {
+    "deslocPx": 4,
+    "picoVelPxS": 0
+   },
+   "dentro5pct": true
+  },
+  {
+   "teste": "58x58_reto",
+   "medido": {
+    "janelaS": 3,
+    "frames": 180,
+    "deslocPx": 330,
+    "picoVelPxS": 111.1,
+    "rotRad": 0.001
+   },
+   "ref": {
+    "deslocPx": 330,
+    "picoVelPxS": 111
+   },
+   "dentro5pct": true
+  },
+  {
+   "teste": "128x56_giro",
+   "medido": {
+    "janelaS": 2,
+    "frames": 120,
+    "deslocPx": 2.1,
+    "picoVelPxS": 0,
+    "rotRad": 0.005
+   },
+   "ref": {
+    "deslocPx": 2,
+    "picoVelPxS": 0
+   },
+   "dentro5pct": true
+  },
+  {
+   "teste": "128x56_reto",
+   "medido": {
+    "janelaS": 3,
+    "frames": 180,
+    "deslocPx": 282.8,
+    "picoVelPxS": 96,
+    "rotRad": 0
+   },
+   "ref": {
+    "deslocPx": 283,
+    "picoVelPxS": 96
+   },
+   "dentro5pct": true
+  }
+ ],
+ "gate0b": [
+  {
+   "grupo": 0,
+   "porta": "porta1_8_21",
+   "cruzou": false,
+   "tCruzou": null,
+   "minCentro": 44,
+   "centroFinal": 44.7,
+   "maxRotGraus": 59.9,
+   "tombarOk": false
+  },
+  {
+   "grupo": 1,
+   "porta": "porta2_23_14",
+   "cruzou": false,
+   "tCruzou": null,
+   "minCentro": 50,
+   "centroFinal": 81.9,
+   "maxRotGraus": 38.6,
+   "tombarOk": false
+  },
+  {
+   "grupo": 2,
+   "porta": "porta3_29_42",
+   "cruzou": false,
+   "tCruzou": null,
+   "minCentro": 92,
+   "centroFinal": 91.5,
+   "maxRotGraus": 0.7,
+   "tombarOk": true
+  },
+  {
+   "grupo": 3,
+   "porta": "porta4_12_47",
+   "cruzou": false,
+   "tCruzou": null,
+   "minCentro": 61,
+   "centroFinal": 75.8,
+   "maxRotGraus": 109.2,
+   "tombarOk": false
+  },
+  {
+   "grupo": 4,
+   "porta": "grande_8_21",
+   "cruzou": false,
+   "tCruzou": null,
+   "minCentro": 376,
+   "centroFinal": 376,
+   "maxRotGraus": 0,
+   "tombarOk": true
+  }
+ ],
+ "canonicoOk": true,
+ "gate0bOk": false,
+ "dev": {
+  "seedBase": 843100000,
+  "mundos": 2,
+  "segundos": 5.7,
+  "epsPorMin": 1320.7,
+  "porSala": [
+   {
+    "porta": "porta1_8_21",
+    "pose": "24/25",
+    "contato": "25/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta2_23_14",
+    "pose": "25/25",
+    "contato": "0/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta3_29_42",
+    "pose": "0/25",
+    "contato": "16/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta4_12_47",
+    "pose": "25/25",
+    "contato": "21/25",
+    "erros": 0
+   },
+   {
+    "porta": "grande_8_21",
+    "pose": "0/25",
+    "contato": "25/25",
+    "erros": 0
+   }
+  ],
+  "poseTotal": "74/125",
+  "contatoTotal": "87/125",
+  "falso": 0
+ },
+ "holdout": {
+  "seedBase": 851300000,
+  "mundos": 2,
+  "segundos": 4.7,
+  "epsPorMin": 1583.6,
+  "porSala": [
+   {
+    "porta": "porta1_8_21",
+    "pose": "25/25",
+    "contato": "25/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta2_23_14",
+    "pose": "25/25",
+    "contato": "0/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta3_29_42",
+    "pose": "0/25",
+    "contato": "8/25",
+    "erros": 0
+   },
+   {
+    "porta": "porta4_12_47",
+    "pose": "25/25",
+    "contato": "21/25",
+    "erros": 0
+   },
+   {
+    "porta": "grande_8_21",
+    "pose": "0/25",
+    "contato": "25/25",
+    "erros": 0
+   }
+  ],
+  "poseTotal": "75/125",
+  "contatoTotal": "79/125",
+  "falso": 0
+ },
+ "etapa1Gate": false
+}
