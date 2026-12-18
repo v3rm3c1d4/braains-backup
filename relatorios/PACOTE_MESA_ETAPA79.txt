@@ -1,0 +1,7 @@
+ET79 REPLICACAO SONDA RECUAR+REEMPURRAR (18:36-18:42, ordem Joao rodar sem esperar mesa)
+ET78 seeds107780000 n100 pareado 2mundos falso0: base cama77 segura74 ambos45 dispMedOk4,7 x ext78 cama89(+12) segura86 ambos47 disp5,6.
+ET79 seeds NOVAS107790000 n100x3 300eps 98eps/min falso0: base75/71/45 disp5,5; ext78 90(+15)/87/61 disp6,3; conservador(ang10/13,7 max2) 82/77/56 disp5,7 PIOR descartado.
+Somado n200 cama/segura/ambos: base152/145/90 x ext78 179/173/108 (+27/+28/+18).
+Gate consenso: cama>=80 SIM, base+8 SIM (+12/+15), segura>=cama-2 NAO (cama-3 nos dois blocos, falta1), disp<=5 NAO (5,6/6,3; base 4,7/5,5 varia por bloco), falso0 SIM, morte NAO.
+PERGUNTAS fechar nesta rodada: 1) disp vira relativo <=base+1 (passa nos dois) ou mantem absoluto<=5 e atacamos disp? 2) segura>=cama-3 aceita (segura absoluta +12/+16 sobre base) ou mantem -2? 3) proximo passo: frente apoios (ambos 47/61, teto agora) x disp pos-assalto x promover ext78 p/ base nova e seguir? 4) achem erros print/video.
+Nada promovido/integrado vs v43 43/125. Trace trace_video79.json seed107790020.
