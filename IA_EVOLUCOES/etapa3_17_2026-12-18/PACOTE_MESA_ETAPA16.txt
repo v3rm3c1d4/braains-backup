@@ -1,0 +1,4 @@
+ETAPA16 transporte zona pre-empurro (consenso mesa) + linha centro v27, cerebro unico todos iguais sem classes, engine original speed140 weld12x42 dt1/60 falso0 2 mundos.
+Aleatorio 25/caso melhor zona1sffast: grande 0/25 centro198, normal 8,21 16/25, 23,14 13/25, 29,42 9/25. Era Etapa14: grande0 centro158, normal 12/12/10. Gate15/25 cada NAO passou (so 8,21). Original 112/125 (Etapa12), equipe4 3/6 (Etapa15 anti-atrapalho).
+Achado: ponto atras da caixa na parede prendia bot; standFree16 direcao/offset livre destravou normal.
+Anexar print_etapa16_transporte.png + video_etapa16_sucessos.mp4 a TODOS agentes, pedir erros e proximo modulo grande aleatoria (extracao canto generica? planejador com simulacao? dono+red team+gate antes).

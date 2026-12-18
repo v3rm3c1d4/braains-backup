@@ -1,0 +1,347 @@
+{
+ "quando": "2026-12-18T06:01:03.625Z",
+ "mundos": 2,
+ "regra": "Joao 2026-12-18: nada classes/funcoes fixas, todos bots inteligentes iguais",
+ "cerebro": "UNICO v27 centerAlign+pivotV2+extracao geometrica, mesmo cfg todas salas/bots; Etapa8 planner MPC nao portado (porte coreografia p/ engine isolada 45s falhou centro261, ver bot_unico.js)",
+ "fisica": "original speed140 weld12x42 dt1/60 solver8/3 debris3/1/0.1, mapa real JSON2018, prep118s",
+ "ressalva": "vs119 soma protocolos distintos (Etapa8 isolada jitter20 45s porta12,47 + v27 grande sem jitter); aqui protocolo unico mapa real spawn rua, porta14,14",
+ "lotes": {
+  "dev": {
+   "total": "112/125",
+   "porCaso": [
+    {
+     "sala": "porta8,21",
+     "n": 25,
+     "selo": 17,
+     "centroMediano": 19,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta23,14",
+     "n": 25,
+     "selo": 25,
+     "centroMediano": 15,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta29,42",
+     "n": 25,
+     "selo": 25,
+     "centroMediano": 19,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta14,14",
+     "n": 25,
+     "selo": 24,
+     "centroMediano": 20,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "grande149",
+     "n": 25,
+     "selo": 21,
+     "centroMediano": 17,
+     "falso": 0,
+     "erros": 0
+    }
+   ],
+   "falso": 0,
+   "seedBase": 843100000,
+   "segundos": 212.8,
+   "falhas": [
+    {
+     "caso": "porta8,21",
+     "seed": 843100009,
+     "centro": 47,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100008,
+     "centro": 121,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100015,
+     "centro": 144,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100013,
+     "centro": 112,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100017,
+     "centro": 132,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100022,
+     "centro": 106,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100024,
+     "centro": 132,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 843100020,
+     "centro": 125,
+     "error": null
+    },
+    {
+     "caso": "porta14,14",
+     "seed": 843400001,
+     "centro": 101,
+     "error": null
+    },
+    {
+     "caso": "grande149",
+     "seed": 843500009,
+     "centro": 387,
+     "error": null
+    },
+    {
+     "caso": "grande149",
+     "seed": 843500014,
+     "centro": 386,
+     "error": null
+    },
+    {
+     "caso": "grande149",
+     "seed": 843500016,
+     "centro": 383,
+     "error": null
+    },
+    {
+     "caso": "grande149",
+     "seed": 843500019,
+     "centro": 386,
+     "error": null
+    }
+   ]
+  },
+  "hold": {
+   "total": "116/125",
+   "porCaso": [
+    {
+     "sala": "porta8,21",
+     "n": 25,
+     "selo": 20,
+     "centroMediano": 15,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta23,14",
+     "n": 25,
+     "selo": 25,
+     "centroMediano": 16,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta29,42",
+     "n": 25,
+     "selo": 25,
+     "centroMediano": 17,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta14,14",
+     "n": 25,
+     "selo": 22,
+     "centroMediano": 21,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "grande149",
+     "n": 25,
+     "selo": 24,
+     "centroMediano": 17,
+     "falso": 0,
+     "erros": 0
+    }
+   ],
+   "falso": 0,
+   "seedBase": 851300000,
+   "segundos": 144.5,
+   "falhas": [
+    {
+     "caso": "porta8,21",
+     "seed": 851300004,
+     "centro": 92,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 851300008,
+     "centro": 133,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 851300011,
+     "centro": 140,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 851300015,
+     "centro": 74,
+     "error": null
+    },
+    {
+     "caso": "porta8,21",
+     "seed": 851300018,
+     "centro": 111,
+     "error": null
+    },
+    {
+     "caso": "porta14,14",
+     "seed": 851600012,
+     "centro": 195,
+     "error": null
+    },
+    {
+     "caso": "porta14,14",
+     "seed": 851600017,
+     "centro": 188,
+     "error": null
+    },
+    {
+     "caso": "porta14,14",
+     "seed": 851600020,
+     "centro": 112,
+     "error": null
+    },
+    {
+     "caso": "grande149",
+     "seed": 851700000,
+     "centro": 332,
+     "error": null
+    }
+   ]
+  },
+  "robustez": {
+   "total": "45/100",
+   "porCaso": [
+    {
+     "sala": "porta8,21",
+     "n": 20,
+     "selo": 12,
+     "centroMediano": 22,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta23,14",
+     "n": 20,
+     "selo": 20,
+     "centroMediano": 16,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta29,42",
+     "n": 20,
+     "selo": 4,
+     "centroMediano": 98,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "porta14,14",
+     "n": 20,
+     "selo": 5,
+     "centroMediano": 100,
+     "falso": 0,
+     "erros": 0
+    },
+    {
+     "sala": "grande149",
+     "n": 20,
+     "selo": 4,
+     "centroMediano": 255,
+     "falso": 0,
+     "erros": 0
+    }
+   ],
+   "falso": 0,
+   "seedBase": 860100000,
+   "cfg": {
+    "agentJitter": 60,
+    "faceJitter": 0.4,
+    "boxJitter": 30,
+    "jitterInterior": 1
+   },
+   "segundos": 200.1
+  }
+ },
+ "equipe4": {
+  "n": 4,
+  "segundos": 29.9,
+  "selou": 0,
+  "linhaCompleta": 0,
+  "slots": 0,
+  "coberturaAtrasMedia": 12.5,
+  "falso": 0,
+  "porSeed": [
+   {
+    "seed": 884700000,
+    "sealT": null,
+    "centro": 279,
+    "slots": 0,
+    "linha": false,
+    "cobertura": 0,
+    "gap": 64,
+    "error": null
+   },
+   {
+    "seed": 884700001,
+    "sealT": null,
+    "centro": 230,
+    "slots": 0,
+    "linha": false,
+    "cobertura": 0,
+    "gap": 64,
+    "error": null
+   },
+   {
+    "seed": 884700002,
+    "sealT": null,
+    "centro": 229,
+    "slots": 0,
+    "linha": false,
+    "cobertura": 0,
+    "gap": 64,
+    "error": null
+   },
+   {
+    "seed": 884700003,
+    "sealT": null,
+    "centro": 211,
+    "slots": 0,
+    "linha": false,
+    "cobertura": 50,
+    "gap": 32,
+    "error": null
+   }
+  ]
+ }
+}

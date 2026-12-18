@@ -1,0 +1,458 @@
+{
+ "quando": "2026-12-18T06:47:34.889Z",
+ "geracoes": 14,
+ "populacao": 16,
+ "mundos": 2,
+ "nota": "Quarto personalizado 9x7 tiles, caixa normal 58x58 aleatoria, fisica original. Pontos: +1000 selo, +perto centro, +contato teto; -tempo, -giro, -loop, -longe.",
+ "historico": [
+  {
+   "gen": 0,
+   "melhor": {
+    "params": {
+     "standOff": 44.59134889766574,
+     "latTol": 55,
+     "alignTol": 7.1340447049587965,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.4540519838919863,
+     "latMax": 50.70869157090783,
+     "pushGain": 1.9586957935243845,
+     "pushMin": 41.7400773242116,
+     "pushMax": 112.64630279969424,
+     "angTol": 0.06488782837986946,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.1727185633499175,
+     "teamWait": 1
+    },
+    "selo": 4,
+    "n": 25,
+    "scoreMed": -205,
+    "centroMed": 72,
+    "tempoMed": 41.7
+   },
+   "segundos": 18.3
+  },
+  {
+   "gen": 1,
+   "melhor": {
+    "params": {
+     "standOff": 44.59134889766574,
+     "latTol": 55,
+     "alignTol": 7.1340447049587965,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.4540519838919863,
+     "latMax": 42.63294264301658,
+     "pushGain": 1.9586957935243845,
+     "pushMin": 40,
+     "pushMax": 123.43334162980318,
+     "angTol": 0.05,
+     "loopMove": 11.3994304708438,
+     "escapeT": 2.1727185633499175,
+     "teamWait": 1
+    },
+    "selo": 6,
+    "n": 25,
+    "scoreMed": -66,
+    "centroMed": 79,
+    "tempoMed": 39.7
+   },
+   "segundos": 23.6
+  },
+  {
+   "gen": 2,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 7.1340447049587965,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.3297208368312567,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.91901704010088,
+     "pushMin": 40,
+     "pushMax": 112.64630279969424,
+     "angTol": 0.05,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.163487635727506,
+     "teamWait": 1
+    },
+    "selo": 6,
+    "n": 25,
+    "scoreMed": -3,
+    "centroMed": 66,
+    "tempoMed": 39.3
+   },
+   "segundos": 21.4
+  },
+  {
+   "gen": 3,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 7.1340447049587965,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.3297208368312567,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.91901704010088,
+     "pushMin": 40,
+     "pushMax": 112.64630279969424,
+     "angTol": 0.05,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.163487635727506,
+     "teamWait": 1
+    },
+    "selo": 6,
+    "n": 25,
+    "scoreMed": -3,
+    "centroMed": 66,
+    "tempoMed": 39.3
+   },
+   "segundos": 15.8
+  },
+  {
+   "gen": 4,
+   "melhor": {
+    "params": {
+     "standOff": 43.90551566751674,
+     "latTol": 55,
+     "alignTol": 6.811649511381984,
+     "alignSpeed": 110,
+     "contour": 147.72634399018716,
+     "latGain": 1.226709853101056,
+     "latMax": 57.65042463876307,
+     "pushGain": 1.9792421930935233,
+     "pushMin": 40,
+     "pushMax": 116.7121240249835,
+     "angTol": 0.05,
+     "loopMove": 11.236815700423904,
+     "escapeT": 2.1727185633499175,
+     "teamWait": 1
+    },
+    "selo": 7,
+    "n": 25,
+    "scoreMed": 53,
+    "centroMed": 74,
+    "tempoMed": 38.7
+   },
+   "segundos": 16.7
+  },
+  {
+   "gen": 5,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.3297208368312567,
+     "latMax": 54.64665120933205,
+     "pushGain": 2.250049639050849,
+     "pushMin": 41.81557791959494,
+     "pushMax": 108.7557677263394,
+     "angTol": 0.05,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.0434209820232354,
+     "teamWait": 1
+    },
+    "selo": 11,
+    "n": 25,
+    "scoreMed": 321,
+    "centroMed": 56,
+    "tempoMed": 35.3
+   },
+   "segundos": 14.5
+  },
+  {
+   "gen": 6,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.3297208368312567,
+     "latMax": 54.64665120933205,
+     "pushGain": 2.250049639050849,
+     "pushMin": 41.81557791959494,
+     "pushMax": 108.7557677263394,
+     "angTol": 0.05,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.0434209820232354,
+     "teamWait": 1
+    },
+    "selo": 11,
+    "n": 25,
+    "scoreMed": 321,
+    "centroMed": 56,
+    "tempoMed": 35.3
+   },
+   "segundos": 15.6
+  },
+  {
+   "gen": 7,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 134.80583261698484,
+     "latGain": 1.0645690771052614,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.9164412274025382,
+     "pushMin": 41.81557791959494,
+     "pushMax": 115.2113563970197,
+     "angTol": 0.05,
+     "loopMove": 9.041754401754588,
+     "escapeT": 2.4925513468915597,
+     "teamWait": 1
+    },
+    "selo": 12,
+    "n": 25,
+    "scoreMed": 445,
+    "centroMed": 47,
+    "tempoMed": 33.9
+   },
+   "segundos": 13.7
+  },
+  {
+   "gen": 8,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 148.6072819349356,
+     "latGain": 1.0303590630355757,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.8675399585394188,
+     "pushMin": 46.9632256841287,
+     "pushMax": 109.00515386485495,
+     "angTol": 0.05,
+     "loopMove": 3,
+     "escapeT": 2.004114001785638,
+     "teamWait": 1
+    },
+    "selo": 12,
+    "n": 25,
+    "scoreMed": 480,
+    "centroMed": 42,
+    "tempoMed": 33.5
+   },
+   "segundos": 15.1
+  },
+  {
+   "gen": 9,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 148.6072819349356,
+     "latGain": 1.0303590630355757,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.8675399585394188,
+     "pushMin": 46.9632256841287,
+     "pushMax": 109.00515386485495,
+     "angTol": 0.05,
+     "loopMove": 3,
+     "escapeT": 2.004114001785638,
+     "teamWait": 1
+    },
+    "selo": 12,
+    "n": 25,
+    "scoreMed": 480,
+    "centroMed": 42,
+    "tempoMed": 33.5
+   },
+   "segundos": 16.4
+  },
+  {
+   "gen": 10,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 148.6072819349356,
+     "latGain": 1.0303590630355757,
+     "latMax": 54.64665120933205,
+     "pushGain": 1.8675399585394188,
+     "pushMin": 46.9632256841287,
+     "pushMax": 109.00515386485495,
+     "angTol": 0.05,
+     "loopMove": 3,
+     "escapeT": 2.004114001785638,
+     "teamWait": 1
+    },
+    "selo": 12,
+    "n": 25,
+    "scoreMed": 480,
+    "centroMed": 42,
+    "tempoMed": 33.5
+   },
+   "segundos": 16.7
+  },
+  {
+   "gen": 11,
+   "melhor": {
+    "params": {
+     "standOff": 35.26214079093188,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 146.2582231584238,
+     "latGain": 0,
+     "latMax": 30.114702061749995,
+     "pushGain": 0.9294787192251532,
+     "pushMin": 48.06422122102231,
+     "pushMax": 118.28811428230256,
+     "angTol": 0.05,
+     "loopMove": 7.4493487914092835,
+     "escapeT": 2.779746043815976,
+     "teamWait": 1
+    },
+    "selo": 13,
+    "n": 25,
+    "scoreMed": 530,
+    "centroMed": 62,
+    "tempoMed": 31.3
+   },
+   "segundos": 18
+  },
+  {
+   "gen": 12,
+   "melhor": {
+    "params": {
+     "standOff": 35.26214079093188,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 146.2582231584238,
+     "latGain": 0,
+     "latMax": 30.114702061749995,
+     "pushGain": 0.9294787192251532,
+     "pushMin": 48.06422122102231,
+     "pushMax": 118.28811428230256,
+     "angTol": 0.05,
+     "loopMove": 7.4493487914092835,
+     "escapeT": 2.779746043815976,
+     "teamWait": 1
+    },
+    "selo": 13,
+    "n": 25,
+    "scoreMed": 530,
+    "centroMed": 62,
+    "tempoMed": 31.3
+   },
+   "segundos": 17.7
+  },
+  {
+   "gen": 13,
+   "melhor": {
+    "params": {
+     "standOff": 42.52659004321322,
+     "latTol": 55,
+     "alignTol": 6,
+     "alignSpeed": 110,
+     "contour": 148.14205670403317,
+     "latGain": 0.10891745347180404,
+     "latMax": 72.01153055950999,
+     "pushGain": 1.8675399585394188,
+     "pushMin": 46.9632256841287,
+     "pushMax": 109.35643666074611,
+     "angTol": 0.05914195723016746,
+     "loopMove": 4.3485145886661485,
+     "escapeT": 2.379951854381943,
+     "teamWait": 1
+    },
+    "selo": 16,
+    "n": 25,
+    "scoreMed": 700,
+    "centroMed": 57,
+    "tempoMed": 30
+   },
+   "segundos": 16.8
+  }
+ ],
+ "melhor": {
+  "params": {
+   "standOff": 42.52659004321322,
+   "latTol": 55,
+   "alignTol": 6,
+   "alignSpeed": 110,
+   "contour": 148.14205670403317,
+   "latGain": 0.10891745347180404,
+   "latMax": 72.01153055950999,
+   "pushGain": 1.8675399585394188,
+   "pushMin": 46.9632256841287,
+   "pushMax": 109.35643666074611,
+   "angTol": 0.05914195723016746,
+   "loopMove": 4.3485145886661485,
+   "escapeT": 2.379951854381943,
+   "teamWait": 1
+  },
+  "selo": 16,
+  "n": 25,
+  "scoreMed": 700,
+  "centroMed": 57,
+  "tempoMed": 30
+ },
+ "validacaoHold50": {
+  "melhor": {
+   "params": {
+    "standOff": 42.52659004321322,
+    "latTol": 55,
+    "alignTol": 6,
+    "alignSpeed": 110,
+    "contour": 148.14205670403317,
+    "latGain": 0.10891745347180404,
+    "latMax": 72.01153055950999,
+    "pushGain": 1.8675399585394188,
+    "pushMin": 46.9632256841287,
+    "pushMax": 109.35643666074611,
+    "angTol": 0.05914195723016746,
+    "loopMove": 4.3485145886661485,
+    "escapeT": 2.379951854381943,
+    "teamWait": 1
+   },
+   "selo": 20,
+   "n": 50,
+   "scoreMed": 276,
+   "centroMed": 73,
+   "tempoMed": 36.8
+  },
+  "base": {
+   "params": {
+    "standOff": 46,
+    "latTol": 55,
+    "alignTol": 14,
+    "alignSpeed": 110,
+    "contour": 115,
+    "latGain": 1,
+    "latMax": 45,
+    "pushGain": 1.2,
+    "pushMin": 70,
+    "pushMax": 140,
+    "angTol": 0.2,
+    "loopMove": 8,
+    "escapeT": 1.6,
+    "teamWait": 1
+   },
+   "selo": 0,
+   "n": 50,
+   "scoreMed": -465,
+   "centroMed": 112,
+   "tempoMed": 45
+  }
+ }
+}

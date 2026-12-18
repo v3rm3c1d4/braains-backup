@@ -1,0 +1,22 @@
+PACOTE MESA — TREINAMENTO CAIXA GRANDE v19-v27 (2026-12-18)
+Ordem Joao: explicar estrategia a mesa ANTES retreinar; inspirar melhorar; todos bots inteligentes iguais, sem classes/funcoes fixas.
+Anexar: relatorios/print_v27_grande_giro.png + video_v27_grande_girando.mp4 (giro 0 -> -107 -> -1 grau; fixedRotation=false angularDamping=1).
+
+VERDADE SIMPLES
+Nao foi treino de rede neural. Foi controlador programado iterado v19-v27, A/B pareado mesmas seeds, uma correcao isolada por versao, gate selo+centro<=22px falso0. Caixa grande id149 128x56 nasce encostada parede sul; taco nao puxa, so empurra/gira por torque.
+
+REGRAS QUE FUNCIONARAM
+v18 fisica Box2D real, caixa gira eixo, taco soldado frente colide so debris.
+v19 servo ciente rotacao, extracao diagonal, A*, anti-trava. Triagem 52/125.
+v20 planner fino16px, staging eixo vao, mira suave4rad/s, approach point.
+v21 PIVO JOAO: so canto encostado parede <=8px, so travado <10px apos empurrao normal com contato taco, empurra devagar30 canto livre oposto girar em torno canto parede. Sem canto/contato sem pivo.
+v22 pivo so contato+push real; extracao nao pula stage.
+v23-v25 grandeServo rotas extracao/gira/push; v25 grande 0/25.
+v26 consenso B: staging oeste sem mover bloqueadores, limpa id153, vertical leste/norte, gira ponta sul oeste, sul, final leste, gates contato/forca/trajetoria. Grande 23/25 triagem.
+v27 LINHA CENTRO JOAO: centro bot + centro movel + centro porta mesma linha; contato centro movel forca pelo COM sem torque; empurra erro lateral<=12px, desalinhou>30 para/realinha. Total117/125 grande21/25 seeds ineditas780M; hoje grande23/25 dev22/25 hold sem jitter, hold2 23/25, jitter20 17/25, aleatorio quarto 0/25.
+
+FALHA: decorou rota posicao original. Aleatorio grande0/25 normal10/12/4. Equipe3 selou5/6 linha completa0.
+
+PERGUNTA MESA (critica+consenso+codigo dono modulo)
+Como retreinar cerebro unico qualquer posicao sem classes, misturando pivo canto+linha centro+planejador Etapa8? Proponha gate antes rodar: aleatorio grande/normal >=15/25 cada, original nao cair <113/125, falso0, 2 mundos engine original speed140 weld12x42 dt1/60. Achem erros print/video. Divergencia registrada, numero decide.
+Retreino preparado, NAO promovido sem consenso mesa.

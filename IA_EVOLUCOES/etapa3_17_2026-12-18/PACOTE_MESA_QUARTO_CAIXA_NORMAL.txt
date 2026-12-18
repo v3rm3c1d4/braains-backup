@@ -1,0 +1,43 @@
+URGENTE MESA - ORDEM JOAO 2026-12-18 03:41 (quarto caixa normal)
+Joao perguntou o que a mesa acha e mandou: IA que so leva caixa NORMAL pra
+porta, caixa sempre em lugares ALEATORIOS, mundo/quarto personalizado
+pequeno 1 bot (sem renderizar copia do Two Houses inteiro pra cada bot),
+treinar ao maximo com criterios positivos/negativos e pontuacao, depois
+2 bots no mesmo quarto em equipe. Cada agente da mesa tenta desenvolver
+UMA logica, testamos as ideias de todos, misturamos e testamos de novo,
+sempre mandando video+resultado pra Joao aprovar/validar ou dar veredito
+do porque nao funciona.
+
+JA RODANDO (Muse, etapa17_quarto_caixa_normal/):
+- Quarto 9x7 tiles (576x448), porta vao 64 na parede leste.
+- Tamanhos/fisica originais: humano 40x40 speed140 damp5, taco 12x42 weld
+  centro+33 colide so debris, caixa normal 58x58 density3 fric1 rest.1
+  damp5/1 gira no eixo, parede tile64, dt1/60.
+- Caixa e bot nascem aleatorios (seeds), 45s/episodio, selo=centro<=22px.
+- Pontuacao: +1000 selo, +ate400 perto do centro, +contato teto120;
+  -tempo, -giro descontrolado, -loop/travado, -nem chegou perto.
+- Logica inicial Muse: A* grade16 ate atras da caixa + linha de centro
+  v27 + staging alinhado no eixo da porta + endireitar giro + anti-loop +
+  direcao de empurrao com ponto atras livre. Treino = evolucao de
+  parametros por pontuacao, 2 mundos, validacao seeds ineditas.
+- Regras Joao: todos bots iguais, sem classes/funcao fixa; print+video
+  pra TODOS acharem erros; nada promover sem Joao ver/aprovar.
+
+PEDIDO A CADA AGENTE (responder nesta rodada):
+1. Sua logica em codigo/pseudocodigo concreto p/ caixa normal aleatoria
+   neste quarto (navegacao, ponto de empurrao, correcao de giro, boca da
+   porta, anti-loop). Nada generico: numeros e condicoes.
+2. Criterios +/- e pesos de pontuacao que voce usaria e por que.
+3. Gate numerico de aprovacao (selo n/25 dev + ineditas, centro, falso0)
+   declarado ANTES de rodar, e criterio de morte da sua ideia.
+4. Como passar de 1 pra 2 bots em equipe sem se atrapalharem (sem funcao
+   fixa) e que numero prova que equipe ajuda.
+5. Erros no print/video anexos.
+Muse testa cada logica e as misturas no mesmo quarto/seeds, publica
+placar por ideia, e manda video+resultado ao Joao p/ veredito.
+
+RESULTADO 1a RODADA (anexar print+video etapa17):
+Treino 14gen: selo 4/25 -> 16/25, pontos -205 -> 700.
+Ineditas50: 20/50 pontos276 (base 0/50 -465). Equipe2 hold25: 10/25
+vs 1bot 11/25 (equipe ainda nao ajuda). Falha tipica: caixa gira e
+entala na boca centro~47-65px. Joao ainda nao aprovou; veredito dele manda.

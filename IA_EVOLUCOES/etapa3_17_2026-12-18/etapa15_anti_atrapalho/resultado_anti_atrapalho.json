@@ -1,0 +1,8 @@
+{"quando":"2026-12-18","mundos":2,"seeds":"884700000-005 mesmas do antes",
+"sistema":"anti-atrapalho cerebro unico todos iguais: reserva temporaria caixa+slot/porta (claim existente reforcado c/ custo cruzamento), quem empurra tem preferencia, quem nao tem reserva espera parado fora do corredor (4o bot fora da porta 704,1504; bolsões dentro p/ os demais), sair da frente so bot livre/perto, anti-loop/revezamento existentes. Sem classe/funcao fixa.",
+"descartado":"evacuacao ativa do corredor (fugir mexendo): 0 selos 3 e 4 bots, piorou; anti-loop 10s: claims~50 swaps~42 caos cobertura caiu. Ambos mortos por numero.",
+"fisica":"original speed140 weld12x42 dt1/60 mapa real JSON2018 selo centro<=22 falso0",
+"antes":{"3":{"selou":"5/6","coberturaAtrasMedia":52.3},"4":{"selou":"0/6","coberturaAtrasMedia":8.3}},
+"depois":{"3":{"selou":"4/6","slots":1,"coberturaAtrasMedia":77.7,"porSeedCob":[0,88,97,81,100,100]},
+"4":{"selou":"3/6","slots":0,"coberturaAtrasMedia":87.7,"porSeedSealT":[92,92,null,null,91.5,null],"porSeedCob":[88,88,81,91,84,94]}},
+"falso":0,"ressalva":"3 bots selo caiu 1 (seed884700003) mas cobertura subiu; amostra 6 seeds pequena. Linha completa slots4/4 segue 0."}

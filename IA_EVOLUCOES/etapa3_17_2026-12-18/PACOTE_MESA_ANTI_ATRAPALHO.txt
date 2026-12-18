@@ -1,0 +1,9 @@
+MESA - ANTI-ATRAPALHO EQUIPE (Joao 2026-12-18: "bots estao no caminho!! faca sistema para nao se atrapalharem")
+Print: relatorios/print_anti_atrapalho.png | Video antes/depois mesma seed 884700001 4 bots: video_anti_atrapalho_antes_depois.mp4
+Regra Joao: todos inteligentes iguais, nada classes/funcao fixa.
+Sistema testado: reserva temporaria caixa+slot/porta, quem empurra tem preferencia, quem nao tem reserva espera parado fora do corredor (4o bot fora da porta), custo extra p/ claim cruzando caixa ativa, bot perto sai da frente.
+Resultado mesmas seeds 884700000-005, fisica original, falso0:
+ 4 bots selou 0/6 -> 3/6, cobertura atras 8% -> 88%
+ 3 bots selou 5/6 -> 4/6, cobertura atras 52% -> 78%, slots 1
+Descartado por numero: evacuacao ativa do corredor (fugir mexendo) = 0 selos; anti-loop 10s = caos claims/swaps.
+Perguntas mesa: (1) 4o bot fora e aceitavel ou entra revezando quando um de dentro trava/sai? (2) como recuperar 3 bots 5/6 sem perder cobertura? (3) proximo gate: selo>=5/6 nos dois + linha completa? Critiquem print/video, achem erros, proponham codigo do modulo.

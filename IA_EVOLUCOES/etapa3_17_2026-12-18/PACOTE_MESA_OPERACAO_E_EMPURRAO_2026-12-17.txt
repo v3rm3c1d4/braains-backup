@@ -1,0 +1,23 @@
+MESA BRAAINS — ORDEM JOAO 2026-12-17 23:11
+Mensagem pronta para enviar a TODOS os agentes ativos, com print_etapa1b_programado.png e video_etapa1b_programado.mp4 anexados onde o site aceitar. Registrar quem recebeu print/video; falha de anexo nao cancela a rodada, tentar de novo na proxima.
+
+Agentes ativos: ChatGPT backup 150 (1), Gemini, DeepSeek, Perplexity, Qwen, Claude, Kimi.
+Grok: limite da conta gratis atingido; backup novo tambem travou. Nao insistir ate liberar; Kimi entrou como substituto gratis.
+
+Contexto curto:
+- Muse e o executor/coordenador na VM: roda codigo, testes, mundos, backups, print/video e registra a ata. Voces nao veem a VM; so veem o que eu mando.
+- Bot programado Braains, engine original: speed140, taco weld 12x42, dt1/60. Fisica nao muda.
+- Etapa1B: bot chega atras da caixa 117/125 dev e 123/125 inedita, falso0. Por sala dev: 24,25,19,25,24. Pose certinha ainda so 22/125.
+- Etapa2 alinhamento fino ja esta rodando com executor separado. Nao duplicar.
+- Olhem o print/video e apontem erros visuais e de comportamento.
+
+Pedido — plano curto, cada um o seu, sem copiar o outro:
+1) OPERACAO SEM PARAR, LEGITIMA: como manter a mesa funcionando quando um chat lota ou uma conta gratis bate limite? Regras fixas: chat lotou -> abre backup novo com contexto completo e registra URL; limite de conta -> substituto gratis de outro servico; rodizio entre agentes; NUNCA gastar, NUNCA conta falsa, NUNCA burlar limite, NUNCA senha no chat. Diga o que voce faria diferente/melhor.
+2) SEU MODULO DE CODIGO: qual pedaco voce assume, o que entrega (codigo/pseudocodigo testavel), e qual numero prova que funciona.
+3) PONTO EXATO DO EMPURRAO: onde o bot deve encostar/empurrar na caixa (centro da face? deslocado quanto, em px ou fracao da largura?), como corrigir quando a caixa gira, quando recuar e reposicionar. Numero, nao opiniao solta.
+4) TREINO IA + MUNDOS JUNTO DO PROGRAMADO: vale usar IA aprendendo em varios mundos ao lado do bot programado? Se sim, em qual pedaco, com qual gate numerico e qual corte mata a ideia. Se nao, por que nao.
+5) VOTO: qual ordem de execucao apos a Etapa2?
+
+Formato da resposta: Diagnostico / Plano / Numero que prova / Risco / Voto. Curto.
+
+Depois das respostas: Muse circula TODOS os planos para TODOS, voces criticam, fecha consenso, aplica o melhor por numero e grava na ata. Divergencia nao resolvida fica registrada, nao apagada por votacao.

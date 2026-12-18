@@ -1,0 +1,773 @@
+{
+ "quando": "2026-12-18T06:31:23.520Z",
+ "variant": "dirsf",
+ "n": 10,
+ "seedOff": 0,
+ "mundos": 2,
+ "segundos": 33.6,
+ "nota": "Etapa16 transporte zona pre-empurro consenso mesa + linha centro v27, cerebro unico todos iguais: planejador sokoban generico+replan, direcao cardinal, linha centro v27, sem rota decorada grande, sem classes. Fisica original speed140 weld12x42 dt1/60 falso0.",
+ "lotes": {
+  "grande_aleatoria": {
+   "n": 10,
+   "seedBase": 910100000,
+   "selo": 0,
+   "centroMediano": 260,
+   "erros": 0,
+   "eps": [
+    {
+     "seed": 910100000,
+     "ok": false,
+     "centro": 293,
+     "t": 86.2,
+     "scatter": {
+      "alvo": [
+       467,
+       1658
+      ],
+      "alvoRot": 90,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 293
+     },
+     "error": null
+    },
+    {
+     "seed": 910100001,
+     "ok": false,
+     "centro": 157,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       400,
+       1257
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 187
+     },
+     "error": null
+    },
+    {
+     "seed": 910100002,
+     "ok": false,
+     "centro": 70,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       445,
+       1566
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 214
+     },
+     "error": null
+    },
+    {
+     "seed": 910100003,
+     "ok": false,
+     "centro": 293,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       433,
+       1642
+      ],
+      "alvoRot": 90,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 288
+     },
+     "error": null
+    },
+    {
+     "seed": 910100004,
+     "ok": false,
+     "centro": 319,
+     "t": 89.8,
+     "scatter": {
+      "alvo": [
+       340,
+       1588
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 294
+     },
+     "error": null
+    },
+    {
+     "seed": 910100005,
+     "ok": false,
+     "centro": 188,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       419,
+       1504
+      ],
+      "alvoRot": 90,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 179
+     },
+     "error": null
+    },
+    {
+     "seed": 910100006,
+     "ok": false,
+     "centro": 100,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       318,
+       1333
+      ],
+      "alvoRot": 90,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 230
+     },
+     "error": null
+    },
+    {
+     "seed": 910100007,
+     "ok": false,
+     "centro": 271,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       445,
+       1315
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 116
+     },
+     "error": null
+    },
+    {
+     "seed": 910100008,
+     "ok": false,
+     "centro": 260,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       340,
+       1272
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 229
+     },
+     "error": null
+    },
+    {
+     "seed": 910100009,
+     "ok": false,
+     "centro": 201,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       346,
+       1361
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 199
+     },
+     "error": null
+    }
+   ]
+  },
+  "normal_821": {
+   "n": 10,
+   "seedBase": 911100000,
+   "selo": 0,
+   "centroMediano": 259,
+   "erros": 0,
+   "eps": [
+    {
+     "seed": 911100000,
+     "ok": false,
+     "centro": 176,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       342,
+       1275
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 226
+     },
+     "error": null
+    },
+    {
+     "seed": 911100001,
+     "ok": false,
+     "centro": 46,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       455,
+       1453
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 117
+     },
+     "error": null
+    },
+    {
+     "seed": 911100002,
+     "ok": false,
+     "centro": 96,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       456,
+       1613
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 253
+     },
+     "error": null
+    },
+    {
+     "seed": 911100003,
+     "ok": false,
+     "centro": 259,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       319,
+       1319
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 232
+     },
+     "error": null
+    },
+    {
+     "seed": 911100004,
+     "ok": false,
+     "centro": 52,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       405,
+       1594
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 259
+     },
+     "error": null
+    },
+    {
+     "seed": 911100005,
+     "ok": false,
+     "centro": 273,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       381,
+       1563
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 248
+     },
+     "error": null
+    },
+    {
+     "seed": 911100006,
+     "ok": false,
+     "centro": 327,
+     "t": 86.2,
+     "scatter": {
+      "alvo": [
+       471,
+       1682
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 315
+     },
+     "error": null
+    },
+    {
+     "seed": 911100007,
+     "ok": false,
+     "centro": 271,
+     "t": 93.4,
+     "scatter": {
+      "alvo": [
+       343,
+       1290
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 218
+     },
+     "error": null
+    },
+    {
+     "seed": 911100008,
+     "ok": false,
+     "centro": 202,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       418,
+       1448
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 145
+     },
+     "error": null
+    },
+    {
+     "seed": 911100009,
+     "ok": false,
+     "centro": 273,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       356,
+       1666
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 4,
+      "outrosOk": 4,
+      "distPorta": 346
+     },
+     "error": null
+    }
+   ]
+  },
+  "normal_2314": {
+   "n": 10,
+   "seedBase": 912100000,
+   "selo": 0,
+   "centroMediano": 259,
+   "erros": 0,
+   "eps": [
+    {
+     "seed": 912100000,
+     "ok": false,
+     "centro": 266,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1599,
+       686
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 260
+     },
+     "error": null
+    },
+    {
+     "seed": 912100001,
+     "ok": false,
+     "centro": 145,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1613,
+       817
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 155
+     },
+     "error": null
+    },
+    {
+     "seed": 912100002,
+     "ok": false,
+     "centro": 145,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1627,
+       864
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 138
+     },
+     "error": null
+    },
+    {
+     "seed": 912100003,
+     "ok": false,
+     "centro": 135,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1587,
+       796
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 156
+     },
+     "error": null
+    },
+    {
+     "seed": 912100004,
+     "ok": false,
+     "centro": 276,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1574,
+       735
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 205
+     },
+     "error": null
+    },
+    {
+     "seed": 912100005,
+     "ok": false,
+     "centro": 118,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1595,
+       816
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 144
+     },
+     "error": null
+    },
+    {
+     "seed": 912100006,
+     "ok": false,
+     "centro": 259,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1559,
+       673
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 261
+     },
+     "error": null
+    },
+    {
+     "seed": 912100007,
+     "ok": false,
+     "centro": 278,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1583,
+       688
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 252
+     },
+     "error": null
+    },
+    {
+     "seed": 912100008,
+     "ok": false,
+     "centro": 259,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1565,
+       696
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 240
+     },
+     "error": null
+    },
+    {
+     "seed": 912100009,
+     "ok": false,
+     "centro": 269,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1577,
+       688
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 0,
+      "outrosOk": 0,
+      "distPorta": 251
+     },
+     "error": null
+    }
+   ]
+  },
+  "normal_2942": {
+   "n": 10,
+   "seedBase": 913100000,
+   "selo": 0,
+   "centroMediano": 196,
+   "erros": 0,
+   "eps": [
+    {
+     "seed": 913100000,
+     "ok": false,
+     "centro": 195,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1870,
+       2606
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 115
+     },
+     "error": null
+    },
+    {
+     "seed": 913100001,
+     "ok": false,
+     "centro": 41,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1867,
+       2604
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 118
+     },
+     "error": null
+    },
+    {
+     "seed": 913100002,
+     "ok": false,
+     "centro": 199,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       1823,
+       2593
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 143
+     },
+     "error": null
+    },
+    {
+     "seed": 913100003,
+     "ok": false,
+     "centro": 91,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       1829,
+       2583
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 150
+     },
+     "error": null
+    },
+    {
+     "seed": 913100004,
+     "ok": false,
+     "centro": 192,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1916,
+       2585
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 138
+     },
+     "error": null
+    },
+    {
+     "seed": 913100005,
+     "ok": false,
+     "centro": 91,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1869,
+       2605
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 117
+     },
+     "error": null
+    },
+    {
+     "seed": 913100006,
+     "ok": false,
+     "centro": 197,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       1920,
+       2533
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 190
+     },
+     "error": null
+    },
+    {
+     "seed": 913100007,
+     "ok": false,
+     "centro": 196,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1841,
+       2560
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 167
+     },
+     "error": null
+    },
+    {
+     "seed": 913100008,
+     "ok": false,
+     "centro": 196,
+     "t": 118,
+     "scatter": {
+      "alvo": [
+       1884,
+       2528
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 192
+     },
+     "error": null
+    },
+    {
+     "seed": 913100009,
+     "ok": false,
+     "centro": 204,
+     "t": 115,
+     "scatter": {
+      "alvo": [
+       1821,
+       2586
+      ],
+      "alvoRot": 0,
+      "alvoOk": true,
+      "outros": 1,
+      "outrosOk": 1,
+      "distPorta": 150
+     },
+     "error": null
+    }
+   ]
+  }
+ },
+ "tracesSucesso": {
+  "grande_aleatoria": [],
+  "normal_821": [],
+  "normal_2314": [],
+  "normal_2942": []
+ }
+}

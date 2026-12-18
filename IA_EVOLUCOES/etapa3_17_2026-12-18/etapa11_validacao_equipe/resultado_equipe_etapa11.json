@@ -1,0 +1,249 @@
+{
+ "quando": "2026-12-18T05:56:44.722Z",
+ "mundos": 2,
+ "segundos": 175,
+ "base": "v27 grande + v35 jamHold equipe (Etapa8 outras salas separadas)",
+ "criterio": "selo centro<=22; barricada completa=linhaCompleta slots4/4; cobertura atras jam reportada",
+ "porBots": {
+  "2": {
+   "n": 6,
+   "selou": 3,
+   "linhaCompleta": 0,
+   "slots": 0,
+   "coberturaAtrasMedia": 60,
+   "gapAtrasMedio": 25.3,
+   "extrasAtras": 5,
+   "camadasCompletas": 0,
+   "falso": 0,
+   "erros": 0,
+   "porSeed": [
+    {
+     "seed": 884700000,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 0,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700001,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 75,
+     "gap": 16,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700002,
+     "sealT": 85,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 100,
+     "gap": 0,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700003,
+     "sealT": 79,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 97,
+     "gap": 2,
+     "extras": 2,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700004,
+     "sealT": 92,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 88,
+     "gap": 6,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700005,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 0,
+     "camadas": 0,
+     "error": null
+    }
+   ]
+  },
+  "3": {
+   "n": 6,
+   "selou": 5,
+   "linhaCompleta": 0,
+   "slots": 1,
+   "coberturaAtrasMedia": 52.3,
+   "gapAtrasMedio": 30,
+   "extrasAtras": 6,
+   "camadasCompletas": 0,
+   "falso": 0,
+   "erros": 0,
+   "porSeed": [
+    {
+     "seed": 884700000,
+     "sealT": 91,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 88,
+     "gap": 6,
+     "extras": 0,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700001,
+     "sealT": 90.5,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 91,
+     "gap": 4,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700002,
+     "sealT": 81.5,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 97,
+     "gap": 2,
+     "extras": 2,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700003,
+     "sealT": 77.5,
+     "centro": null,
+     "slots": 1,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700004,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700005,
+     "sealT": 78,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 38,
+     "gap": 40,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    }
+   ]
+  },
+  "4": {
+   "n": 6,
+   "selou": 0,
+   "linhaCompleta": 0,
+   "slots": 0,
+   "coberturaAtrasMedia": 8.3,
+   "gapAtrasMedio": 58.7,
+   "extrasAtras": 4,
+   "camadasCompletas": 0,
+   "falso": 0,
+   "erros": 0,
+   "porSeed": [
+    {
+     "seed": 884700000,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700001,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700002,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 0,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700003,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 50,
+     "gap": 32,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700004,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 0,
+     "camadas": 0,
+     "error": null
+    },
+    {
+     "seed": 884700005,
+     "sealT": null,
+     "centro": null,
+     "slots": 0,
+     "cobertura": 0,
+     "gap": 64,
+     "extras": 1,
+     "camadas": 0,
+     "error": null
+    }
+   ]
+  }
+ }
+}

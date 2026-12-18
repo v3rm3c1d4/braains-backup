@@ -1,0 +1,79 @@
+{
+ "quando": "2026-12-18T03:45:17.535Z",
+ "etapa5": {
+  "seloDev": "55/125 [13,24,5,13,0]",
+  "seloHold": "55/125 [10,22,9,14,0]",
+  "grandeCentroMed": 95
+ },
+ "gateDeclarado": "dev/hold>=60/125 pisos 8,21>=15 23,14>=15 29,42>=10 12,47>=15 grande>0 falso0",
+ "resultados": {
+  "planner": {
+   "dev": {
+    "seedBase": 843100000,
+    "mundos": 2,
+    "segundos": 131.9,
+    "epsPorMin": 22.7,
+    "porSala": [
+     {
+      "sala": "porta 8,21",
+      "n": 25,
+      "setor": 25,
+      "pose": 9,
+      "selo": 23,
+      "centroMediano": 5.6,
+      "minCentroMediano": 5,
+      "erros": 0
+     },
+     {
+      "sala": "porta 12,47",
+      "n": 25,
+      "setor": 25,
+      "pose": 15,
+      "selo": 24,
+      "centroMediano": 16.8,
+      "minCentroMediano": 11,
+      "erros": 0
+     }
+    ],
+    "seloTotal": "47/50",
+    "falso": 0,
+    "falhas": [
+     {
+      "group": 0,
+      "seed": 843100015,
+      "centroFinal": 62.5,
+      "minCentro": 59,
+      "fases": {
+       "planner_const": 960,
+       "planner_servo": 1110,
+       "planner_base": 630
+      }
+     },
+     {
+      "group": 0,
+      "seed": 843100018,
+      "centroFinal": 64,
+      "minCentro": 62,
+      "fases": {
+       "planner_const": 1920,
+       "planner_servo": 600,
+       "planner_base": 180
+      }
+     },
+     {
+      "group": 3,
+      "seed": 843400001,
+      "centroFinal": 49.5,
+      "minCentro": 49,
+      "fases": {
+       "planner_servo": 1020,
+       "planner_const": 1620,
+       "planner_base": 60
+      }
+     }
+    ],
+    "traces": []
+   }
+  }
+ }
+}
