@@ -1,0 +1,73 @@
+TREINADO_A1 {"cfg": {"i": 1, "nome": "a1_c001", "seed": 70013}, "trainLossPool": 0.04956, "holdLoss": 0.05558, "segundosTreino": 115.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 0, "nome": "a1_c000", "seed": 70000}, "trainLossPool": 0.04695, "holdLoss": 0.05512, "segundosTreino": 118.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 2, "nome": "a1_c002", "seed": 70026}, "trainLossPool": 0.04806, "holdLoss": 0.05612, "segundosTreino": 124.2, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 3, "nome": "a1_c003", "seed": 70039}, "trainLossPool": 0.04621, "holdLoss": 0.05332, "segundosTreino": 121.9, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 5, "nome": "a1_c005", "seed": 70065}, "trainLossPool": 0.0498, "holdLoss": 0.05537, "segundosTreino": 126.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 4, "nome": "a1_c004", "seed": 70052}, "trainLossPool": 0.0478, "holdLoss": 0.05263, "segundosTreino": 129.6, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 6, "nome": "a1_c006", "seed": 70078}, "trainLossPool": 0.04949, "holdLoss": 0.05638, "segundosTreino": 91.8, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 7, "nome": "a1_c007", "seed": 70091}, "trainLossPool": 0.05192, "holdLoss": 0.05797, "segundosTreino": 91.2, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 8, "nome": "a1_c008", "seed": 70104}, "trainLossPool": 0.05271, "holdLoss": 0.05984, "segundosTreino": 114.9, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 9, "nome": "a1_c009", "seed": 70117}, "trainLossPool": 0.05252, "holdLoss": 0.05803, "segundosTreino": 113.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 10, "nome": "a1_c010", "seed": 70130}, "trainLossPool": 0.04951, "holdLoss": 0.05478, "segundosTreino": 60.2, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 11, "nome": "a1_c011", "seed": 70143}, "trainLossPool": 0.0478, "holdLoss": 0.05453, "segundosTreino": 60.4, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 12, "nome": "a1_c012", "seed": 70156}, "trainLossPool": 0.05026, "holdLoss": 0.05928, "segundosTreino": 68.4, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 13, "nome": "a1_c013", "seed": 70169}, "trainLossPool": 0.04712, "holdLoss": 0.05186, "segundosTreino": 69.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 14, "nome": "a1_c014", "seed": 70182}, "trainLossPool": 0.05098, "holdLoss": 0.05643, "segundosTreino": 74.6, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 15, "nome": "a1_c015", "seed": 70195}, "trainLossPool": 0.04887, "holdLoss": 0.05374, "segundosTreino": 74.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 16, "nome": "a1_c016", "seed": 70208}, "trainLossPool": 0.04964, "holdLoss": 0.05468, "segundosTreino": 65.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 17, "nome": "a1_c017", "seed": 70221}, "trainLossPool": 0.04894, "holdLoss": 0.05352, "segundosTreino": 64.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 18, "nome": "a1_c018", "seed": 70234}, "trainLossPool": 0.0491, "holdLoss": 0.05456, "segundosTreino": 72.2, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 19, "nome": "a1_c019", "seed": 70247}, "trainLossPool": 0.04983, "holdLoss": 0.0553, "segundosTreino": 71.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 20, "nome": "a1_c020", "seed": 70260}, "trainLossPool": 0.05114, "holdLoss": 0.05775, "segundosTreino": 76.9, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 21, "nome": "a1_c021", "seed": 70273}, "trainLossPool": 0.04882, "holdLoss": 0.05468, "segundosTreino": 78.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 22, "nome": "a1_c022", "seed": 70286}, "trainLossPool": 0.0497, "holdLoss": 0.05634, "segundosTreino": 68.1, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 23, "nome": "a1_c023", "seed": 70299}, "trainLossPool": 0.04986, "holdLoss": 0.05359, "segundosTreino": 67.9, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 24, "nome": "a1_c024", "seed": 70312}, "trainLossPool": 0.05147, "holdLoss": 0.0571, "segundosTreino": 67.3, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 25, "nome": "a1_c025", "seed": 70325}, "trainLossPool": 0.04878, "holdLoss": 0.05627, "segundosTreino": 67.8, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 26, "nome": "a1_c026", "seed": 70338}, "trainLossPool": 0.04661, "holdLoss": 0.05118, "segundosTreino": 69.6, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 27, "nome": "a1_c027", "seed": 70351}, "trainLossPool": 0.05011, "holdLoss": 0.05736, "segundosTreino": 70.7, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 28, "nome": "a1_c028", "seed": 70364}, "trainLossPool": 0.04681, "holdLoss": 0.05375, "segundosTreino": 70.0, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 29, "nome": "a1_c029", "seed": 70377}, "trainLossPool": 0.05008, "holdLoss": 0.05621, "segundosTreino": 68.5, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 31, "nome": "a1_c031", "seed": 70403}, "trainLossPool": 0.04817, "holdLoss": 0.05348, "segundosTreino": 66.1, "retomado": null}
+TREINADO_A1 {"cfg": {"i": 30, "nome": "a1_c030", "seed": 70390}, "trainLossPool": 0.04999, "holdLoss": 0.05553, "segundosTreino": 67.5, "retomado": null}
+AVALIADO_A1 a1_c000 22/125 [0,20,0,2,0] falso0 406.6eps/min
+AVALIADO_A1 a1_c001 0/125 [0,0,0,0,0] falso0 400.6eps/min
+AVALIADO_A1 a1_c002 18/125 [0,18,0,0,0] falso0 359.4eps/min
+AVALIADO_A1 a1_c003 0/125 [0,0,0,0,0] falso0 313.8eps/min
+AVALIADO_A1 a1_c004 0/125 [0,0,0,0,0] falso0 397.2eps/min
+AVALIADO_A1 a1_c005 0/125 [0,0,0,0,0] falso0 364.4eps/min
+AVALIADO_A1 a1_c006 2/125 [0,0,0,2,0] falso0 507.5eps/min
+AVALIADO_A1 a1_c007 0/125 [0,0,0,0,0] falso0 449.1eps/min
+AVALIADO_A1 a1_c008 8/125 [0,3,0,5,0] falso0 378.5eps/min
+AVALIADO_A1 a1_c009 0/125 [0,0,0,0,0] falso0 383.9eps/min
+(node:7497) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 error listeners added to [Worker]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:7497) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 error listeners added to [Worker]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+AVALIADO_A1 a1_c010 7/125 [0,2,5,0,0] falso0 481eps/min
+AVALIADO_A1 a1_c011 0/125 [0,0,0,0,0] falso0 528.5eps/min
+AVALIADO_A1 a1_c012 0/125 [0,0,0,0,0] falso0 501.6eps/min
+AVALIADO_A1 a1_c013 5/125 [0,1,0,4,0] falso0 408.6eps/min
+AVALIADO_A1 a1_c014 14/125 [0,14,0,0,0] falso0 459.1eps/min
+AVALIADO_A1 a1_c015 8/125 [0,4,0,4,0] falso0 517eps/min
+AVALIADO_A1 a1_c016 0/125 [0,0,0,0,0] falso0 501.9eps/min
+AVALIADO_A1 a1_c017 7/125 [0,6,0,1,0] falso0 422.9eps/min
+AVALIADO_A1 a1_c018 3/125 [0,3,0,0,0] falso0 531eps/min
+AVALIADO_A1 a1_c019 12/125 [0,2,6,4,0] falso0 438.6eps/min
+AVALIADO_A1 a1_c020 0/125 [0,0,0,0,0] falso0 633.4eps/min
+AVALIADO_A1 a1_c021 3/125 [0,3,0,0,0] falso0 470.3eps/min
+AVALIADO_A1 a1_c022 0/125 [0,0,0,0,0] falso0 422.1eps/min
+AVALIADO_A1 a1_c023 1/125 [0,0,0,1,0] falso0 474.1eps/min
+AVALIADO_A1 a1_c024 1/125 [0,1,0,0,0] falso0 481eps/min
+AVALIADO_A1 a1_c025 7/125 [0,0,0,7,0] falso0 420.9eps/min
+AVALIADO_A1 a1_c026 11/125 [0,11,0,0,0] falso0 713.4eps/min
+AVALIADO_A1 a1_c027 8/125 [0,8,0,0,0] falso0 551.1eps/min
+AVALIADO_A1 a1_c028 2/125 [0,2,0,0,0] falso0 380.6eps/min
+AVALIADO_A1 a1_c029 2/125 [0,0,0,2,0] falso0 428.7eps/min
+AVALIADO_A1 a1_c030 11/125 [0,11,0,0,0] falso0 478.9eps/min
+AVALIADO_A1 a1_c031 15/125 [0,15,0,0,0] falso0 423.2eps/min
+A1_COMBO dev 33/125 [0,20,6,7,0] falso0 450eps/min
+A1_COMBO inedita 34/125 [0,22,8,4,0] falso0 453.1eps/min
+A1_MELHOR dev 22/125 [0,20,0,2,0] falso0 581.9eps/min
+A1_MELHOR inedita 23/125 [0,22,0,1,0] falso0 575eps/min
+GATE_COMBO {"dev55":false,"inedita42":false,"falso0":true,"salasFortes17":false,"salaZerada5":true,"aprovado":false} GATE_MELHOR {"dev55":false,"inedita42":false,"falso0":true,"salasFortes17":false,"salaZerada5":false,"aprovado":false}
+FIM_AVAL_A1

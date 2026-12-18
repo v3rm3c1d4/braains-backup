@@ -62,3 +62,6 @@
 - Mesa 3 agentes internos + ChatGPT backup 150 (1) + Gemini + DeepSeek; consenso v4 na ata
   IA_EVOLUCOES/mesa_agentes_v4_2026-12-17/. B0 combo dev 14/125, g3 4/125, A1 pronto pos-B0.
 - Lote: ata + A1 HANDOFF + STATE/LOG/DECISIONS/TASKS atualizados, commit unico verificado remoto.
+
+## 2026-12-18 A1 lote32
+Combo A1 dev33/125 [0,20,6,7,0] inedita34/125 [0,22,8,4,0] falso0 vs B0 31/32 vs v43 43/32. Salas0/4 zeradas, gate reprovado, nada promovido. Ata/print em IA_EVOLUCOES/mesa_a1_lote32_2026-12-17/.
