@@ -1,0 +1,2 @@
+e07bdf6519a0e572d7cf9287bc456555396fb4c54174716a807e49bf4f60b385  relatorios/print_etapa0_fidelidade.png  147973 bytes (binario local, nao neste lote UTF-8)
+f14f871cb0271d8d0907bf499b58c858b1b8f2b3fb97343ae1f9b7d19e3727bf  video_etapa0_fidelidade.mp4  258745 bytes (binario local, nao neste lote UTF-8)

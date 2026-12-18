@@ -1,0 +1,57 @@
+ETAPA 0 FIDELIDADE worker<->Teach — Braains.io 2026-12-17/18 (mesa 7 agentes)
+Codigo/logs: neural/etapa0_fidelidade/ (worker_etapa0.js parametrizavel,
+replay_etapa0.js, verificador.js independente, resultado_ciclo1..4.json,
+resultado_diag.json, traces_midia.json, gerar_midia.py).
+Print relatorios/print_etapa0_fidelidade.png, video video_etapa0_fidelidade.mp4.
+2 mundos, dt1/60, salas reais isoladas, selo+centro<=22 falso0, nada promovido.
+
+AUDITORIA METRICA SALA4: colisao de nome. Video limpo rotulou grupos
+1-indexados: "sala4"=grupo3 porta12,47 (21/25, trace combo_v43 ok centro16);
+sala4 da mesa=grupo4 caixa grande 0/25 (traces centro378/337). Grafico A1
+correto, rotulo confuso. Rotulo futuro: porta/coordenada+grupo.
+
+DERIVACOES DAS DEMOS (medidas): velocidade livre = 185*|move|^1.5 px/s
+(moveScale1.321 curve1.5); face rate p99 7.89rad/s (teto ~8); agente para
+quase instantaneo com move=0 (velocidade comandada direta).
+
+CICLOS (replay 10 demos porta8,21 + 10 caixa grande, ids 2,6-14 e 42-51):
+- Ciclo1 (18 variantes): 20Hz vs 30Hz nativo, taco weld/composto/cinematico,
+  angVel, sleep, substeps, PX10/30/64, debris density/damping/friction/
+  restitution, moveScale. Melhor: ms1.6 composto porta 2/10, grande 0/10.
+  Base v10 0/10+0/10. Taco cinematico transfere muito mais que weld/composto
+  na grande (minCentro mediano ~217 vs ~330), mas 0/10.
+- Ciclo2 (12): moveis soAlvo/estaticos/sem colisao agente, agente sem debris,
+  sem paredes internas. Melhor 1/10+0/10.
+- Ciclo3 (12): agentDamping0 (corrige atraso ~30px/3s do damping5 com
+  setLinearVelocity), face segue move, batOffset26/33/41, agente circular.
+  Melhor: cinematico+agentDamp0 porta 2/10 grande 0/10 (minCentro grande
+  [156,175,248,266,63,207,231,31,217,349]).
+- Ciclo4 (16): cinematico+debris sweep. Tudo 0/10 grande; porta max1/10.
+- Diagnostico forcado: face=demo, agente+face=trajetoria exata da demo.
+  Mesmo assim caixa nao segue: composto agentDemo porta1/10 grande2/10
+  (divCaixaMed 54/103px), cinematico 1/10+0/10, weld 0/10+0/10.
+  => divergencia nao e controle/timing/politica: e modelo de contato
+  taco-caixa/debris do Teach diferente do worker (Planck weld/composto/
+  cinematico + debris density3/damp5/fric1/rest0.1 nao reproduz).
+  Debris nao tem bodyType/parametros no JSON 2018; fonte fisica do Teach
+  Space nao esta no workspace (so metadados/hashes no backup).
+
+GATE ETAPA0: REPROVADO. Replay melhor 2/10 porta e 0/10 grande vs meta
+mesa >=7/10 nas duas (pedido DeepSeek/ChatGPT 9/10 tambem nao). Empuxo
+worker fora de +-10% do Teach (weld/composto ~4x menos na grande;
+cinematico mais perto mas divergencia caixa mediana >100px). Verificador
+independente (so estado final): casos PASS, falso sucesso 0 nas variantes
+de replay (1 falso aparente no diag composto por centro final 22.x apos
+streak — verificador final-state mais estrito que streak, registrado).
+Metrica sala4 auditada (colisao de nome). Seeds congeladas na ata.
+
+DECISAO PELA REGRA DA MESA: parar, ambiente declarado quebrado/divergente
+com causa isolada, NAO codar empurrao programado em cima deste worker
+esperando fidelidade Teach. Proximo passo p/ mesa/Joao decidir:
+(a) obter fonte fisica do Teach Space (implementacao taco/debris/controle)
+    e portar p/ worker; ou
+(b) declarar ambiente novo canonico (worker corrigido agentDamp0+cinematico
+    ou build do jogo) e programar bot nele, validando visual no celular —
+    demos Teach viram referencia de comportamento, nao replay fiel; ou
+(c) re-gravar demos no ambiente canonico.
+Sem essa decisao, Etapa1 nao comeca. Nada promovido/integrado.
