@@ -1,0 +1,12 @@
+ET92 ABRIGO COMPLEXO MESMA EQUIPE (cron 10min 2026-12-19 05:46, mesa 04:19-04:27 votou 3/4 mesma equipe4 sela->apoio dentro sem extras; mesa nao bloqueou)
+GATE ANTES: complexo montou disp<=28 + apoio atras disp<=28 DENTRO 118s prep + segurou60s vs3zumbis >=50/100 falso0. Piloto n12 mesmas seeds ET91 107910000+i, 2 mundos, 22,3 eps/min (gate n100 NAO rodado: piloto complexo 0).
+FISICA JSON2018 igual ET86-91 pymunk humano140 zumbi143 taco12x42 dt1/60; LACUNA density/damping movel density1/1. Controlador PROGRAMADO, nao rede. Deterministico por quarto (pseudo-replicacao 3 geometrias).
+Mudanca vs ET91 (montou6/12 complexo0/12): SEM 2 humanos extras de apoio; mesma equipe de 4 sela, depois 2 buscam apoio dentro no resto dos 118s e 2 seguram lateral. Apoio fora (q6/q8) nao tenta apos selo (porta bloqueada/sem navegacao de movel) = apoio_ok False declarado.
+RESULTADO PILOTO: montou 12/12, montou+segurou 12/12, apoio_ok 0/12, complexo 0/12. t_montar med47s disp_med11,8.
+Por quarto: q3 montou+segurou 2/2 (ET91 0/2) t100,0s apoio_disp225,3; q6 6/6 t30,7s apoio fora disp321,9; q8 4/4 t47,0s (ET91 0/4) apoio fora disp201,7.
+DIAGNOSTICO com prova: tirar extras resolveu selo (6/12->12/12), mas apoio nao cabe: q3 sela em 100s, sobram 18s e apoio esta a ~295px da porta (sup 296,1535 porta 544,1376) - buscar+empurrar 225px em 18s com 2 humanos nao da. q6/q8 apoio fora do quarto.
+PROXIMO (mesa vota, treino nao espera): (a) dividir a MESMA equipe desde o inicio 2 selam+2 pre-posicionam apoio em staging lateral sem bloquear rota (testar se 2 selam q6/q8 rapido; q3 talvez 3+1); (b) acelerar selo q3 (100s e o gargalo); (c) complexo so em quarto com 2+ moveis dentro e selo rapido, resto selo+segurar.
+Nada promovido/integrado sem gate+Joao; zumbis aprovados nao mexer; g4/B0 congelados v44 off.
+Midia print_etapa92_mesma_equipe.png sha256 3db1b8427412278562b277d39e145f107461364b732aeec1b079738efa27c084
+video_etapa92_mesma_equipe.mp4 sha256 e2396e1e0f28521a37d97c5c50568db67a99b2d33c35f5063c21f75d6772b496 (acao q3 montar+tentar apoio+segurar, roxo=apoio)
+Codigo neural/etapa92_mesma_equipe/etapa92.py
