@@ -1,0 +1,60 @@
+BACKUP GITHUB et84: push-files SUBIU commit a0512a7c2e4d8548c4edf3d8a50708ac008aebf6
+(v3rm3c1d4/braains-backup main, etapa84/, midia so hashes).
+https://github.com/v3rm3c1d4/braains-backup/commit/a0512a7c2e4d8548c4edf3d8a50708ac008aebf6
+
+MESA URGENTE 2026-12-18 23:35 (ordem Joao, build rejeitada jogando): zumbi reto na parede sem ver obstaculo, nao tenta barricada; NPC nao constroi abrigo, barata tonta. Pacote PACOTE_MESA_URGENTE_2335.txt + print_mesa_urgente_2335_zumbi_parede_npc.png preparados p/ 7 agentes (backup150(11) referencia). Gates propostos p/ voto: zumbi n100 >=95 chegam barricada pela porta, 0 contra parede >3s; NPC partida 30 humanos >=4/6 portas centro em 118s, 0 loop >5s, falso0. Envio/votos pendentes navegador mesa; conserto build em paralelo, mesa nao bloqueia.
+BACKUP GITHUB et84+mesa22:11: push-files SUBIU commit 31cbc0c1ba00ee4c20b5747618b4ec0e132d4b41 https://github.com/v3rm3c1d4/braains-backup/commit/31cbc0c1ba00ee4c20b5747618b4ec0e132d4b41 (etapa84/, midia so hashes; subagente et84 tambem subiu a0512a7c2e4d8548c4edf3d8a50708ac008aebf6).
+
+MESA URGENTE 2026-12-18 23:35 fecho 2026-12-19 00:00: 5/7 responderam (Gemini/DeepSeek/Qwen print+texto, Perplexity/Claude texto; ChatGPT150(11) sem acesso conta atual, Kimi cota 19/12, sem voto inventado). Consenso 5/5: zumbi waypoint A* parede obstaculo, so mirar com LOS, gate build n100 >=95 pela porta, 0 parede>3s, sem-LOS reta=0; NPC abrigo FSM lease, gate 30h >=4/6 centro<=22px ate118s, selada estavel>=10s, 0 loop>5s; consertos juntos paralelo, validacao serie, qualquer gate reprova build. Divergencia: Qwen veto afrouxado, n20 abrigo Claude>=16/20 x Perplexity>=14/20.
+
+MESA URGENTE 2026-12-18 23:41-00:05 (rodada cron, pacote 23:35): 5/7 votaram+circulacao. ChatGPT150(11) NAO entregue (sem acesso nesta conta, login pendente Joao), Kimi nada (cota, renova 19/12). Gemini print+texto, DeepSeek print+texto, Perplexity so texto, Qwen print+video+texto, Claude so texto (upload falhou).
+Gemini: SIM/SIM, slot cerco externo, replan sem avanco>1,5s, lease(quarto,movel) TTL2s; final aceita emendas Claude, lease(quarto,movel,papel)+replan<=500ms DeepSeek.
+DeepSeek: SIM/SIM, A*/BFS parede=obstaculo, LOS raycast, replan0,5s, FSM lease; rejeita afrouxar <90/<3-6, n20>=14, grid32, LOS2s.
+Perplexity: SIM/SIM c/ ajustes, 3 modos zumbi, lease quarto; final adota abrigo n20>=16/20.
+Qwen: SIM/SIM, raycast->proximo no A*, furniture.locked_by; divergente: veto zumbi <90 e grid32/LOS2s (rejeitados demais).
+Claude: SIM/SIM c/ emendas aceitas 5/5: gate so na build jogavel (nao harness), frames sem LOS reto=0, selada estavel>=10s, barricada no A* custo alto nunca bloqueio, NO_PATH->waypoint porta, abrigo n20>=16/20, histerese custo<0,7x/cooldown10s/<=3 trocas.
+CONSENSO 5/5: gate1 zumbi n100 >=95 chegam barricada pela porta, 0 presos parede>3s, falso0, semLOS reto=0; gate2 abrigo 30 humanos >=4/6 portas centro<=22px ate118s, 0 loop>5s, falso0, selada>=10s, n20>=16/20. Consertar juntos/paralelo no codigo, integracao em serie: smoke zumbi -> smoke abrigo sem zumbi -> juntos 30h+video10-15s. Veto: qualquer gate reprova a build. Nada promovido; build rejeitada por Joao segue reprovada ate passar gates na build.
+
+CHECAGEM ET85 (cron 10min 2026-12-18 23:46, urgente Joao 23:35, sem esperar mesa)
+Gate antes: waypoint>=95/100 contato barricada60s E 0 preso parede>3s falso0.
+Quartos 3/6/8 1 porta, movel56 selado centro porta estatico, 3 zumbis 18-28
+celulas BFS, seeds107850000 n100 pareado/braco, 2 mundos 291,5eps/min.
+waypoint4 flow16px colisao raio20: 100/100 contato, 300/300 zumbis, med7,9s,
+0 preso parede, fila barricada>3s 5/100. GATE PASSA. Reto (bug build) 14/100,
+100/100 preso. v1 celula64 99/100 67 preso. Spawn dentro de movel corrigido
+(spawn livre raio20). Barricada estatica: empurrar/romper+apoio=ET86 nao medido.
+Pacote PACOTE_MESA_ETAPA85.txt print/video et85 acao visivel. Nada promovido/
+integrado sem Joao; g4/B0 congelados v44 off. Proximo ET86 + portar build.
+BACKUP GITHUB mesa urgente 2341: push-files SUBIU commit 7ec25002bae2d8c1780695e172ad590d002a369a https://github.com/v3rm3c1d4/braains-backup/commit/7ec25002bae2d8c1780695e172ad590d002a369a (mesa_urgente_2341/, midia so hashes).
+BACKUP GITHUB et85: push-files SUBIU commit e415489d1ef07d2e798b2183871248a35acbeac3 https://github.com/v3rm3c1d4/braains-backup/commit/e415489d1ef07d2e798b2183871248a35acbeac3 (etapa85/, midia so hashes; timeout local mas head remoto confirmou).
+
+ORDEM JOAO 2026-12-19 00:44 (vale sempre, acima de qualquer atalho):
+"treine eles sempre na fisica original. sem alterar a fisica para o
+treinamento! notei que no game voce usou os bonecos de treino e nao os
+originais, eu quero sempre os originais com o cerebro dos de treino"
++ taco nao tem fisica (00:43, video et84).
+REGRA: (1) Treino SEMPRE na fisica original JSON2018: nunca alterar
+fisica/timestep/massa/colisao/damping/atrito/rotacao p/ treinar ou
+acelerar; acelerar SO mundos paralelos/batch/sem render. (2) No jogo,
+bonecos/sprites ORIGINAIS humano/zumbi (sprites_s3 man/zombie), nunca
+boneco de treino bolinha; cerebro treinado dentro dos originais.
+Bolinha azul/branco so em visual de treino isolado, nunca na build.
+(3) Taco COM fisica: colide e empurra movel/unidade (soldado 12x42,
+tamanho unico), atravessa parede/arvore (divergencia Joao registrada).
+AUDITORIA HONESTA et84/et85 (codigo lido 2026-12-19):
+- ET84 abrigo: NAO e fisica original dinamica. Cinematico customizado
+  Python: humano circulo raio20 passo 140/60 (velocidade/dt certos),
+  movel desliza exatamente o passo do humano se livre, SEM rotacao,
+  massa, atrito, damping, restituicao, solver. Taco so DESENHO
+  (cabecalho do codigo: "taco12x42 (desenho)"), sem colisao: empurra
+  com o corpo. Resultado 112/150 vale como navegacao/posicionamento,
+  NAO prova de fisica nem de taco.
+- ET85 zumbi: idem cinematico: circulo raio20 passo 143/60, deslize
+  por eixo contra parede/movel, barricada ESTATICA, humano parado,
+  taco so linha desenhada. 100/100 vale como caminho/waypoint, NAO
+  prova de empurrar/romper barricada nem fisica original.
+- Conclusao: velocidade/dt/mapa/tamanhos certos, dinamica simplificada
+  declarada no codigo mas vendida com rotulo "fisica JSON2018" — errado.
+  Proximas etapas que medem empurrao/defesa/romper tem que rodar no
+  motor original (Planck/Box2D da build, dt1/60) ou declarar
+  "cinematico, nao fisica" no gate e no relatorio. Nada promovido.
