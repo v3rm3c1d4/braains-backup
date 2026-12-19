@@ -1,0 +1,32 @@
+ET87 MONTAR ABRIGO 1 PORTA EM FISICA ORIGINAL (checagem cron 2026-12-19
+01:26, episodio novo sem esperar mesa; consenso mesa: montar era et84
+cinematico, ET86 barricada ja montada+apoio segurou 86/100)
+GATE DECLARADO ANTES: montar selo disp<=28 em <=60s prep >=70/100 E
+montou+segurou 60s vs 3 zumbis >=50/100, falso0. Piloto seeds107879000
+n10 depurou controlador (alinhar eixo, BFS quarto, taco alavanca lateral,
+2 empurram simetricos, desgiro), gate nao mudou.
+FISICA JSON2018 igual ET86: corpo40 density3 friction/rest0.01 linDamp5
+angDamp1 grav0 humano140 zumbi143 taco12x42 colide movel atravessa parede
+dt1/60 pymunk. LACUNA density/damping movel: density1 damping1.
+Cenario quartos3/6/8 movel real <=57 de dentro -> centro porta, 4 humanos
+controlador PROGRAMADO declarado (nao rede), segurar sem apoio offsets
+ET86 D vs 3 zumbis waypoint. Seeds107870000+i n100, 2 mundos 61,6eps/min.
+RESULTADO GATE NAO PASSA: montou 29/100 (gate70), montou+segurou 29/100
+(gate50), t_montar med30,7s, disp med75,9. Por quarto: q6 29/29 montou e
+segurou (sem apoio!), q3 0/45, q8 0/26.
+Diagnostico piloto: q3 humanos empurram movel p/ canto ao contornar e
+trava; q8 movel encostado parede sul, corpo nao cabe atras, taco alavanca
+nao venceu lateral (melhor piloto disp39,5 girado 43 graus travado no vao).
+Honesto: montar deterministico por quarto (seed so muda zumbi), numero
+mede controlador programado, nao rede; prep60s<118s jogo; sem apoio.
+Nada promovido/integrado sem Joao; g4/B0 congelados, v44 nao religado.
+Midia print_etapa87_montar_fisica.png sha256
+596afbc525b71a27008a23936fba91f0991e7cdfde7663bb3ad5fa7c2b7d8b4f
+video_etapa87_montar_fisica.mp4 sha256
+c79fb562163ee473548e86803a9dc1d33849b2248068e64f4d681a5418222e8b
+(acao visivel q6: azuis empurram laranja p/ porta, verdes atacam, segura).
+Codigo neural/etapa87_montar_fisica/{etapa87.py,resultado_etapa87.json}.
+PERGUNTAS mesa (curto, votar): (a) q8 sem espaco atras do movel: taco
+alavanca melhor, trazer movel de fora, ou trocar quarto-alvo? (b) q3
+contorno empurrando errado: rota larga programada ou treinar rede montar?
+(c) q6 sem apoio segurou 29/29: apoio ainda obrigatorio no gate?

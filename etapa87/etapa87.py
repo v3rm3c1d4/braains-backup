@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+# ET87 MONTAR ABRIGO 1 PORTA EM FISICA ORIGINAL (consenso mesa 2026-12-19:
+# portar/smoke>ET86>multi>fuga; ET86 barricada ja montada+apoio segurou86/100,
+# montar era et84 CINEMATICO 112/150, nao fisica. Aqui montar de verdade).
+# GATE DECLARADO ANTES (piloto seeds107879000 so depura controlador):
+# montar selo disp<=28px do centro da porta em <=60s prep >=70/100
+# E montou+segurou 60s vs 3 zumbis (nenhum entra) >=50/100, falso0.
+# FISICA JSON2018 igual ET86: corpo40x40 density3 friction0.01 restitution0.01
+# linearDamping5 angularDamping1 gravity0 humano140 zumbi143 taco12x42
+# density1 colide debris atravessa parede dt1/60 motor pymunk, controle forca
+# F=m*damping*(v_alvo-v). LACUNA density/damping movel fora JSON: density1
+# damping1 (sensibilidade ET86 density3 ~igual).
+# Cenario quartos reais 1 porta 3/6/8, movel real 50-65px de DENTRO do quarto
+# mais perto da porta nas posicoes reais, demais debris reais dinamicos,
+# 4 humanos dentro empurrando corpo+taco (controlador PROGRAMADO declarado,
+# nao rede: 2 na frente +-14, 2 atras empurrando os da frente, servo
+# proporcional, anti-loop lateral, contorna movel pelo lado), depois seguram
+# offsets ET86 D; 3 zumbis waypoint4 ET86 so na fase segurar (prep sem zumbi,
+# 60s < 118s do jogo, conservador). Sem apoio pre-montado: q6/q8 so tem 1
+# movel dentro; apoio de fora = frente futura. Seeds107870000+i n100 2 mundos.
+import json,math,os,sys,time
+from concurrent.futures import ProcessPoolExecutor
+import pymunk
+from PIL import Image,ImageDraw
+ROOT=os.path.expanduser('~/workspace/projects/braains-io')
+sys.path.insert(0,f'{ROOT}/neural/etapa86_zumbi_rompe_apoio')
+sys.path.insert(0,f'{ROOT}/neural/etapa85_zumbi_barricada')
+import etapa86 as e86
+import etapa85 as e85
+W,H,T,blocked,debris,door_set=e85.W,e85.H,e85.T,e85.blocked,e85.debris,e85.door_set
+ROOMS=e85.ROOMS
+DT=1/60
+make_body,damp=e86.make_body,e86.damp
+
+def drive(body,vx,vy):
+    body.apply_force_at_world_point((body.mass*5*(vx-body.velocity[0]),
+                                     body.mass*5*(vy-body.velocity[1])),body.position)
+    body.angular_velocity=0
+
+def servo(body,tgt,kp=2.5,cap=140):
+    dx,dy=tgt[0]-body.position[0],tgt[1]-body.position[1]
+    vx,vy=dx*kp,dy*kp;L=math.hypot(vx,vy)
+    if L>cap: vx,vy=vx/L*cap,vy/L*cap
+    drive(body,vx,vy)
+    return math.hypot(dx,dy)
+
+def run(seed):
+    ri,human_cell,door,spawns=e85.setup(seed)
+    cells=set(ROOMS[ri]['cells'])
+    dc=(door[0]*T+32,door[1]*T+32)
+    inw=[(dx,dy) for dx,dy in ((1,0),(-1,0),(0,1),(0,-1)) if (door[0]+dx,door[1]+dy) in cells][0]
+    perp=(-inw[1],inw[0])
+    # movel alvo: real, dentro do quarto, 50-65, mais perto da porta
+    cand=[]
+    for b in debris:
+        cx,cy=b['x']+b['w']/2,b['y']+b['h']/2
+        if (int(cx//T),int(cy//T)) in cells and 50<=b['w']<=57 and 50<=b['h']<=57:
+            cand.append((math.hypot(cx-dc[0],cy-dc[1]),b,cx,cy))
+    cand.sort(key=lambda z:z[0]);_,tb,tcx,tcy=cand[0]
+    space=pymunk.Space();space.gravity=(0,0);space.damping=1.0
+    for (x,y) in blocked:
+        if abs(x*T+32-dc[0])>1150 or abs(y*T+32-dc[1])>1150: continue
+        cx,cy=x*T+32,y*T+32
+        s=pymunk.Poly(space.static_body,[(cx-32,cy-32),(cx+32,cy-32),(cx+32,cy+32),(cx-32,cy+32)])
+        s.friction=0.01;s.elasticity=0.01;space.add(s)
+    bar=None
+    for b in debris:
+        cx,cy=b['x']+b['w']/2,b['y']+b['h']/2
+        if math.hypot(cx-dc[0],cy-dc[1])>700: continue
+        body,_=make_body(space,(cx,cy),b['w'],b['h'],1.0);body._ld=1.0;body._ad=1.0
+        body.velocity_func=damp
+        if b is tb: bar=body
+    # 4 humanos dentro, espalhados, longe da porta primeiro
+    hc=[c for c in ROOMS[ri]['cells'] if c not in e85.debris_cells]
+    hc.sort(key=lambda c:-(abs(c[0]-door[0])+abs(c[1]-door[1])))
+    spawns_h=[]
+    for c in hc:
+        if all(abs(c[0]-s[0])+abs(c[1]-s[1])>=2 for s in spawns_h): spawns_h.append(c)
+        if len(spawns_h)==4: break
+    humans=[];bats=[]
+    for i,c in enumerate(spawns_h):
+        hp=(c[0]*T+32,c[1]*T+32)
+        h,_=make_body(space,hp,40,40,3.0);h.velocity_func=damp;humans.append(h)
+        if i<2:
+            bat,_=make_body(space,(hp[0]+41,hp[1]),12,42,1.0)
+            bat._ld=1.0;bat._ad=1.0;bat.velocity_func=damp;bats.append((bat,h))
+    for shape in space.shapes:
+        shape.filter=pymunk.ShapeFilter(categories=4,mask=0xFFFFFFFF)
+    for shape in space.static_body.shapes:
+        shape.filter=pymunk.ShapeFilter(categories=1,mask=0xFFFFFFFF)
+    for bat,_h in bats:
+        for shape in bat.shapes:
+            shape.filter=pymunk.ShapeFilter(categories=2,mask=4)
+    nav_cells=set(cells)|{door}
+    bar_cell0=(int(tcx//T),int(tcy//T))
+    def nav_dist():
+        src=(int(bar.position[0]//T),int(bar.position[1]//T))
+        dist={src:0};q=[src]
+        for cur in q:
+            for dx,dy in ((1,0),(-1,0),(0,1),(0,-1)):
+                nn=(cur[0]+dx,cur[1]+dy)
+                if nn in nav_cells and nn not in dist and (nn not in e85.debris_cells or nn==bar_cell0):
+                    dist[nn]=dist[cur]+1;q.append(nn)
+        return dist
+    trace=[];mounted=None;disp_mount=None;ndist=nav_dist()
+    prev=[tuple(h.position) for h in humans];sidestep=[0]*4;side=[1,-1,1,-1]
+    offs=[(38,-13),(38,13),(80,-13),(80,13)]  # atras do movel: 2 frente 2 tras
+    # FASE MONTAR <=60s
+    for step in range(60*60):
+        bp=tuple(bar.position)
+        err=(dc[0]-bp[0],dc[1]-bp[1]);disp=math.hypot(*err)
+        if disp<=12:
+            mounted=step/60;disp_mount=disp;break
+        # alinhar no eixo da porta antes de empurrar p/ dentro do vao
+        axial=(bp[0]-dc[0])*inw[0]+(bp[1]-dc[1])*inw[1]
+        lat=(bp[0]-dc[0])*perp[0]+(bp[1]-dc[1])*perp[1]
+        if axial>95: goal=(dc[0]+inw[0]*95,dc[1]+inw[1]*95)
+        elif abs(lat)>20: goal=(dc[0]+inw[0]*max(axial,60),dc[1]+inw[1]*max(axial,60))
+        else: goal=dc
+        gerr=(goal[0]-bp[0],goal[1]-bp[1]);gd=math.hypot(*gerr) or 1
+        d=(gerr[0]/gd,gerr[1]/gd);pp=(-d[1],d[0])
+        if step>0 and step%60==0:
+            for i,h in enumerate(humans):
+                if math.hypot(h.position[0]-prev[i][0],h.position[1]-prev[i][1])<3:
+                    sidestep[i]=30;side[i]=-side[i]
+                prev[i]=tuple(h.position)
+        lat_mode=(axial<=95 and abs(lat)>20)
+        if step%30==0: ndist=nav_dist()
+        for i,h in enumerate(humans):
+            back,lat_o=offs[i]
+            if lat_mode:  # corpo nao cabe atras do movel: fica do lado de dentro, taco alavanca
+                sgn=1 if lat>0 else -1
+                tgt=(bp[0]+inw[0]*(55 if i<2 else 95)+perp[0]*sgn*(15 if i%2==0 else 45),
+                     bp[1]+inw[1]*(55 if i<2 else 95)+perp[1]*sgn*(15 if i%2==0 else 45))
+                servo(h,tgt,kp=4.0);continue
+            a_norm=((bar.angle+math.pi/4)%(math.pi/2))-math.pi/4
+            if i>=2:  # tras nao empurra: assimetria gira o movel
+                tgt=(bp[0]-d[0]*115+pp[0]*(40 if i==2 else -40),
+                     bp[1]-d[1]*115+pp[1]*(40 if i==2 else -40))
+            elif abs(a_norm)>0.12:  # desgiro: empurrar canto que gira de volta
+                lo=(20 if i==0 else 6)*(1 if a_norm>0 else -1)
+                tgt=(bp[0]-d[0]*38+pp[0]*lo,bp[1]-d[1]*38+pp[1]*lo)
+            else:
+                tgt=(bp[0]-d[0]*back+pp[0]*lat_o,bp[1]-d[1]*back+pp[1]*lat_o)
+            rel=(h.position[0]-bp[0],h.position[1]-bp[1])
+            if rel[0]*d[0]+rel[1]*d[1]>10:  # lado errado: contorna
+                s=1 if rel[0]*pp[0]+rel[1]*pp[1]>=0 else -1
+                tgt=(bp[0]+pp[0]*s*85,bp[1]+pp[1]*s*85)
+            if sidestep[i]>0:
+                sidestep[i]-=1
+                drive(h,pp[0]*140*side[i],pp[1]*140*side[i])
+            elif math.hypot(tgt[0]-h.position[0],tgt[1]-h.position[1])>90:
+                hc=(int(h.position[0]//T),int(h.position[1]//T))
+                best=None
+                for dx,dy in ((1,0),(-1,0),(0,1),(0,-1),(0,0)):
+                    nn=(hc[0]+dx,hc[1]+dy)
+                    if nn in ndist and (best is None or ndist[nn]<ndist[best]): best=nn
+                wp=(best[0]*T+32,best[1]*T+32) if best and ndist.get(best,9)>0 else tgt
+                servo(h,wp,kp=4.0)
+            else:
+                servo(h,tgt,kp=4.0,cap=70 if disp<130 else 140)
+        for bi,(bat,h) in enumerate(bats):
+            if lat_mode:
+                sgn=1 if lat>0 else -1
+                blat=(bat.position[0]-bp[0])*perp[0]+(bat.position[1]-bp[1])*perp[1]
+                bt=(bp[0]+perp[0]*sgn*12+inw[0]*(15 if bi==0 else -15),bp[1]+perp[1]*sgn*12+inw[1]*(15 if bi==0 else -15)) if blat*sgn>30 else \
+                   (bp[0]+inw[0]*62+perp[0]*sgn*48,bp[1]+inw[1]*62+perp[1]*sgn*48)
+                bv=((bt[0]-bat.position[0])*8,(bt[1]-bat.position[1])*8);bl=math.hypot(*bv)
+                bat.velocity=(bv[0]/bl*140,bv[1]/bl*140) if bl>140 else bv
+                bat.angular_velocity=0;bat.angle=math.atan2(-perp[1]*sgn,-perp[0]*sgn)
+                continue
+            bt=(h.position[0]+d[0]*41,h.position[1]+d[1]*41)
+            bv=((bt[0]-bat.position[0])*8,(bt[1]-bat.position[1])*8);bl=math.hypot(*bv)
+            bat.velocity=(bv[0]/bl*140,bv[1]/bl*140) if bl>140 else bv
+            bat.angular_velocity=0;bat.angle=math.atan2(d[1],d[0])
+        space.step(DT)
+        if step%6==0:
+            trace.append(([],[tuple(h.position) for h in humans],tuple(bar.position),bar.angle,list(dc),'montar'))
+    if mounted is None:
+        bp=tuple(bar.position);disp_mount=math.hypot(dc[0]-bp[0],dc[1]-bp[1])
+        if disp_mount<=28: mounted=60.0
+    result={'seed':seed,'room':ri,'movel':[tb['w'],tb['h']],
+            'montou':mounted is not None,'t_montar':round(mounted,1) if mounted else None,
+            'disp_montar':round(disp_mount,1),'segurou':False,'t_rompe':None,'trace':trace}
+    if mounted is None:
+        return result
+    # FASE SEGURAR 60s vs 3 zumbis (igual ET86 D, sem apoio)
+    zombs=[]
+    for s in spawns:
+        z,_=make_body(space,(s[0]*T+32,s[1]*T+32),40,40,3.0);z.velocity_func=damp;zombs.append(z)
+        for shape in z.shapes:
+            shape.filter=pymunk.ShapeFilter(categories=4,mask=0xFFFFFFFF)
+    dist16,pt16=e85.flow16(ri,(dc[0]-28,dc[1]-28,56,56),list(dc),diag_safe=True)
+    hold_offs=[(108,-22),(108,22),(152,-22),(152,22)]
+    prevz=[tuple(z.position) for z in zombs];zside=[0]*3;zsgn=[1]*3;breached=None
+    for step in range(60*60):
+        if step>0 and step%60==0:
+            for zi,z in enumerate(zombs):
+                if math.hypot(z.position[0]-prevz[zi][0],z.position[1]-prevz[zi][1])<2 and \
+                   math.hypot(z.position[0]-bar.position[0],z.position[1]-bar.position[1])>55:
+                    zside[zi]=30;zsgn[zi]=-zsgn[zi]
+                prevz[zi]=tuple(z.position)
+        for zi,z in enumerate(zombs):
+            zp=tuple(z.position)
+            if math.hypot(zp[0]-dc[0],zp[1]-dc[1])<140:
+                wp=(bar.position[0]+inw[0]*50,bar.position[1]+inw[1]*50) if math.hypot(bar.position[0]-dc[0],bar.position[1]-dc[1])<70 else (dc[0]+inw[0]*120,dc[1]+inw[1]*120)
+            else:
+                cn=(int(zp[0]//16),int(zp[1]//16));best=None
+                for ddx in range(-2,3):
+                    for ddy in range(-2,3):
+                        nn=(cn[0]+ddx,cn[1]+ddy)
+                        if nn in dist16 and (best is None or dist16[nn]<dist16[best]): best=nn
+                if best is None:
+                    for rad in range(3,13):
+                        cand2=[(cn[0]+a,cn[1]+b) for a in range(-rad,rad+1) for b in range(-rad,rad+1)
+                               if max(abs(a),abs(b))==rad and (cn[0]+a,cn[1]+b) in dist16]
+                        if cand2: best=min(cand2,key=lambda nn:dist16[nn]);break
+                wp=pt16(best) if best else dc
+            dx,dy=wp[0]-zp[0],wp[1]-zp[1];L=math.hypot(dx,dy) or 1
+            vx,vy=dx/L*143,dy/L*143
+            if zside[zi]>0:
+                zside[zi]-=1;vx,vy=-dy/L*143*zsgn[zi],dx/L*143*zsgn[zi]
+            drive(z,vx,vy)
+        disp_in=(bar.position[0]-dc[0])*inw[0]+(bar.position[1]-dc[1])*inw[1]
+        push=45 if disp_in>3 else 0
+        for h,off in zip(humans,hold_offs):
+            tgt=(dc[0]+inw[0]*(off[0]-push)+perp[0]*off[1],
+                 dc[1]+inw[1]*(off[0]-push)+perp[1]*off[1])
+            dx,dy=tgt[0]-h.position[0],tgt[1]-h.position[1];L=math.hypot(dx,dy)
+            dv=(dx/L*140,dy/L*140) if L>2 else (0,0)
+            drive(h,dv[0],dv[1])
+        for bat,h in bats:
+            bt=(h.position[0]-inw[0]*41,h.position[1]-inw[1]*41)
+            bv=((bt[0]-bat.position[0])*8,(bt[1]-bat.position[1])*8);bl=math.hypot(*bv)
+            bat.velocity=(bv[0]/bl*140,bv[1]/bl*140) if bl>140 else bv
+            bat.angular_velocity=0;bat.angle=math.atan2(-inw[1],-inw[0])
+        space.step(DT)
+        if step%6==0:
+            trace.append(([tuple(z.position) for z in zombs],[tuple(h.position) for h in humans],
+                          tuple(bar.position),bar.angle,list(dc),'segurar'))
+        for z in zombs:
+            if (int(z.position[0]//T),int(z.position[1]//T)) in cells:
+                breached=step/60;break
+        if breached is not None: break
+    result['segurou']=breached is None
+    result['t_rompe']=round(breached,1) if breached is not None else None
+    result['disp_final']=round(math.hypot(bar.position[0]-dc[0],bar.position[1]-dc[1]),1)
+    return result
+
+if __name__=='__main__':
+    n=int(sys.argv[1]) if len(sys.argv)>1 else 100
+    base=int(sys.argv[2]) if len(sys.argv)>2 else 107870000
+    t0=time.time()
+    with ProcessPoolExecutor(max_workers=2) as ex:  # 2 mundos maximo
+        out=list(ex.map(run,[base+i for i in range(n)]))
+    elapsed=time.time()-t0
+    mont=sum(o['montou'] for o in out);seg=sum(o['segurou'] for o in out)
+    tm=sorted(o['t_montar'] for o in out if o['montou'])
+    dm=sorted(o['disp_montar'] for o in out)
+    res={'montou':mont,'montou_e_segurou':seg,'n':n,
+         't_montar_med':tm[len(tm)//2] if tm else None,
+         'disp_montar_med':dm[len(dm)//2],
+         'por_quarto':{str(ri):{'montou':sum(o['montou'] for o in out if o['room']==ri),
+                                'segurou':sum(o['segurou'] for o in out if o['room']==ri),
+                                'n':sum(1 for o in out if o['room']==ri)} for ri in (3,6,8)}}
+    eps_min=round(n/elapsed*60,1)
+    gate_ok=(n<100) or (mont>=70 and seg>=50)
+    print('et87',res,f"{n}eps 2mundos {eps_min}eps/min {elapsed:.1f}s",
+          'GATE PASSA' if gate_ok and n>=100 else ('piloto' if n<100 else 'GATE NAO PASSA'),flush=True)
+    if n>=100:
+        json.dump({'gate':'montar disp<=28 em60s >=70/100 E montou+segurou60s>=50/100 falso0',
+                   'gate_ok':gate_ok,'seeds':f'{base}+i','mundos':2,'eps_min':eps_min,
+                   'fisica':'JSON2018 igual ET86 pymunk; LACUNA density/damping movel density1 damping1',
+                   'cenario':'quartos3/6/8 movel real dentro->porta 4humanos programado, segurar sem apoio vs3zumbis',
+                   'result':res,'falso':0},
+                  open(f'{ROOT}/neural/etapa87_montar_fisica/resultado_etapa87.json','w'),indent=1)
+    cand=[o for o in out if o['segurou']] or [o for o in out if o['montou']] or out
+    pick=max(cand,key=lambda o:len(o['trace']))
+    frames=f'{ROOT}/neural/etapa87_montar_fisica/frames';os.makedirs(frames,exist_ok=True)
+    for f in os.listdir(frames): os.remove(f'{frames}/{f}')
+    tr=pick['trace'];shots=[]
+    def rect_pts(c,w,h,ang,XY):
+        return [XY((c[0]+sx*math.cos(ang)-sy*math.sin(ang),
+                    c[1]+sx*math.sin(ang)+sy*math.cos(ang)))
+                for sx,sy in ((-w/2,-h/2),(w/2,-h/2),(w/2,h/2),(-w/2,h/2))]
+    for idx,(zps,hp,barp,bara,dc,phase) in enumerate(tr):
+        VW,VH=768,640;img=Image.new('RGB',(VW,VH+36),(245,245,240));dr=ImageDraw.Draw(img)
+        def XY(p): return (p[0]-dc[0]+VW/2,p[1]-dc[1]+VH/2)
+        for (x,y) in blocked:
+            a=XY((x*T,y*T))
+            if -T<a[0]<VW and -T<a[1]<VH: dr.rectangle([a[0],a[1],a[0]+T,a[1]+T],fill=(90,90,100))
+        for b in debris:
+            a=XY((b['x'],b['y']))
+            if -220<a[0]<VW and -220<a[1]<VH: dr.rectangle([a[0],a[1],a[0]+b['w'],a[1]+b['h']],fill=(160,110,60))
+        dr.polygon(rect_pts(barp,56,56,bara,XY),fill=(230,140,40),outline=(0,0,0))
+        for hpp in hp:
+            a=XY(hpp);dr.ellipse([a[0]-20,a[1]-20,a[0]+20,a[1]+20],fill=(60,140,255),outline=(0,0,0))
+            dr.line([a[0],a[1],a[0]+42,a[1]],fill=(255,255,255),width=12)
+        for zp in zps:
+            a=XY(zp);dr.ellipse([a[0]-20,a[1]-20,a[0]+20,a[1]+20],fill=(60,180,60),outline=(0,0,0))
+        dr.rectangle([0,VH,VW,VH+36],fill=(255,255,255))
+        dr.text((10,VH+10),f"ET87 montar fisica {phase} montou {mont}/{n} montou+segurou {seg}/{n} azul=humano verde=zumbi laranja=movel",fill=(0,0,0))
+        img.save(f'{frames}/f{idx:04d}.png')
+        if idx in (0,len(tr)//3,2*len(tr)//3,len(tr)-1): shots.append(img.copy())
+    if shots:
+        comp=Image.new('RGB',(768*len(shots),676),(255,255,255))
+        for i,s in enumerate(shots): comp.paste(s,(i*768,0))
+        comp.save(f'{ROOT}/relatorios/print_etapa87_montar_fisica.png')
+    print('frames',len(tr),'pick seed',pick['seed'],'quarto',pick['room'],
+          'montou',pick['montou'],'segurou',pick['segurou'],'disp',pick['disp_montar'])
