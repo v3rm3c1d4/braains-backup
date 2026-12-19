@@ -1,0 +1,122 @@
+{
+ "gate": "waypoint>=95/100 contato barricada60s E 0 preso parede>3s falso0",
+ "gate_ok": true,
+ "seeds": "107850000+i",
+ "mundos": 2,
+ "eps_min": 291.5,
+ "fisica": "humano140 zumbi143 taco12x42 dt1/60 tile64 raio20",
+ "cenario": "quartos3/6/8 1porta movel56 selado centro porta estatico, 3 zumbis 18-28 celulas BFS",
+ "result": {
+  "reto": {
+   "contato_barricada": 14,
+   "n": 100,
+   "tempo_med_ok": 10.3,
+   "zumbis_chegaram_total": 15,
+   "eps_preso_parede_3s": 100,
+   "eps_preso_fila_barricada_3s": 1,
+   "por_quarto": {
+    "3": [
+     0,
+     33
+    ],
+    "6": [
+     0,
+     34
+    ],
+    "8": [
+     14,
+     33
+    ]
+   }
+  },
+  "waypoint": {
+   "contato_barricada": 99,
+   "n": 100,
+   "tempo_med_ok": 9.8,
+   "zumbis_chegaram_total": 252,
+   "eps_preso_parede_3s": 67,
+   "eps_preso_fila_barricada_3s": 5,
+   "por_quarto": {
+    "3": [
+     33,
+     33
+    ],
+    "6": [
+     33,
+     34
+    ],
+    "8": [
+     33,
+     33
+    ]
+   }
+  },
+  "waypoint2": {
+   "contato_barricada": 100,
+   "n": 100,
+   "tempo_med_ok": 8.5,
+   "zumbis_chegaram_total": 300,
+   "eps_preso_parede_3s": 0,
+   "eps_preso_fila_barricada_3s": 9,
+   "por_quarto": {
+    "3": [
+     33,
+     33
+    ],
+    "6": [
+     34,
+     34
+    ],
+    "8": [
+     33,
+     33
+    ]
+   }
+  },
+  "waypoint3": {
+   "contato_barricada": 100,
+   "n": 100,
+   "tempo_med_ok": 7.9,
+   "zumbis_chegaram_total": 300,
+   "eps_preso_parede_3s": 0,
+   "eps_preso_fila_barricada_3s": 5,
+   "por_quarto": {
+    "3": [
+     33,
+     33
+    ],
+    "6": [
+     34,
+     34
+    ],
+    "8": [
+     33,
+     33
+    ]
+   }
+  },
+  "waypoint4": {
+   "contato_barricada": 100,
+   "n": 100,
+   "tempo_med_ok": 7.9,
+   "zumbis_chegaram_total": 300,
+   "eps_preso_parede_3s": 0,
+   "eps_preso_fila_barricada_3s": 5,
+   "por_quarto": {
+    "3": [
+     33,
+     33
+    ],
+    "6": [
+     34,
+     34
+    ],
+    "8": [
+     33,
+     33
+    ]
+   }
+  }
+ },
+ "falso": 0
+}
