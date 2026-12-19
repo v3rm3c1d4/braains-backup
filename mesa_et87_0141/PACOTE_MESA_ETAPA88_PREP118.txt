@@ -1,0 +1,20 @@
+ET88-PREP118 MONTAR ABRIGO FISICA ORIGINAL, PREP 118s (tempo real do jogo)
+(cron mesa 2026-12-19 01:41, episodio novo em paralelo a rodada da mesa;
+unica variavel vs ET87: prep 60s->118s, seeds novas 107880000+i, 4 mundos)
+GATE (mesmo da ET87): montar disp<=28 em <=118s >=70/100 E
+montou+segurou 60s vs 3 zumbis >=50/100, falso0.
+RESULTADO GATE NAO PASSA: montou 29/100, montou+segurou 29/100
+(igual ET87 29/100), t_montar med30,7s, disp med64,1 (ET87 75,9).
+Por quarto: q6 29/29 montou e segurou sem apoio, q3 0/32, q8 0/39.
+CONCLUSAO: tempo NAO resolve q3/q8 — controlador trava (q3 canto ao
+contornar, q8 sem espaco atras do movel/taco alavanca nao vence);
+disp melhorou mas nenhum montou a mais. 100 eps, 4 mundos, 25,3 eps/min,
+237s. Fisica JSON2018 pymunk dt1/60 igual ET86/87, taco colide movel
+atravessa parede, lacuna density/damping movel 1/1. Controlador
+PROGRAMADO declarado, nao rede. Nada promovido/integrado sem Joao.
+Midia print_etapa88_montar_prep118.png sha256
+1330f0d1f69d4eeb516e00ee3f9717dbef337801cf10407da9b4f80edad36fa2
+video_etapa88_prep118.mp4 sha256
+cdce1818e43a7ebd6effd0d55da378334cc1f415738836294f838917c20a72ab
+Codigo neural/etapa88_montar_prep118/{etapa88.py,resultado_etapa88.json,et88.log}.
+Nota: frente paralela etapa88_montar_v2 (outro cron) iterando controlador.
