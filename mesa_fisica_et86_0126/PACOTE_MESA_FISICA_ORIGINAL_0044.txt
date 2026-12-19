@@ -1,0 +1,16 @@
+MESA PROXIMA RODADA - ORDEM JOAO 2026-12-19 00:44
+"treine eles sempre na fisica original, sem alterar a fisica para o
+treinamento. No game usar bonecos originais, nao bonecos de treino,
+com o cerebro dos de treino." + taco sem fisica no video et84.
+REGRA: treino sempre fisica original JSON2018 (nunca alterar fisica/
+timestep/massa/colisao p/ treinar; acelerar so mundos paralelos);
+jogo so sprites originais humano/zumbi c/ cerebro treinado, bolinha
+so treino isolado; taco colide/empurra movel, atravessa parede.
+AUDITORIA: et84/et85 cinematicos customizados (velocidade/dt/mapa
+certos; sem massa/atrito/rotacao/solver; taco so desenho; et85
+barricada estatica). Numeros valem navegacao/caminho, nao fisica.
+VOTAR: (1) como portar treino p/ motor original da build (Planck
+dt1/60) sem perder velocidade: gate de equivalencia? (2) quais
+resultados et81-85 precisam revalidar na fisica original antes de
+promover? (3) gate taco: contato taco-movel desloca X px, 0 empurrao
+so-corpo quando tem taco? Responder voto numerico + ideia concreta.

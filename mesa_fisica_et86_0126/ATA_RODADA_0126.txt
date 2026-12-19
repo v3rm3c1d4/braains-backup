@@ -1,0 +1,30 @@
+Gemini: (a) rompe>=80/100 med<=25 teto45 morte<65; defesa segura>=15s em>=70/100 rompida<10s<=15 disp<=5. (b) cerco ja ET86 (fallback reduzir slots se fila>2/100). (c) portar antes/paralelo. (d) portar>ET86>multi>fuga; final multi>=4/6+piso>=50/100, fuga>=40/100 morte<20 (piso35).
+DeepSeek: (a) defesa e o gate, zumbi sanity>=90 chega<=15 med<=10; rompida<=20/100 med romper>=30 humano<=20 morte rompida>40/med<15. (b) cerco ja, fila<=2/100. (c) portar antes. (d) portar>ET86>multi>=3/6>fuga>=50 morte<20; rejeita rompe>=80 como gate, multi>=4/6, fuga>=35.
+Qwen: (a) rompe med<=20; defesa segura>=40/50 (>=30s). (b) cerco ja offsets fixos. (c) portar antes/paralelo. (d) smoke>ET86>multi>=4/6 118s>fuga>=35/100.
+Perplexity: (a) sem defesa rompe<=30s>=90 morte<70; defesa rompida<=20 humano vivo>=80 morte rompida>40, braco sem defesa primeiro; aceita med romper>=30 DeepSeek. (b) cerco ja braco pareado fila<=2. (c) portar antes. (d) portar>ET86>multi>=4/6 em>=16/20>fuga>=50 morte<20; rejeita multi>=3/6 e fuga>=35.
+CONSENSO 4/4: cerco ja na ET86; portar waypoint+abrigo p/ build antes/paralelo ET86 (harness nao anula veto build); ordem portar/smoke>ET86>multi-porta>fuga v5; defesa segurar ~30s+ rompida baixa, ataque sem defesa rompe rapido (sanity).
+DIVERGENCIAS: multi >=4/6 (3) x >=3/6 (DeepSeek); fuga >=50 (DeepSeek/Perplexity) x >=35 (Qwen) x >=40 (Gemini); dual defesa-gate x simetrico; pendencia fuga ET82 69x20 qual variante.
+NOTA: ET86 rodou em paralelo durante a rodada e ja responde parte de (a): fisica original, sem apoio rompe100/100 med17,9s, apoio+1humano segura41/100, apoio+4 segura86/100 gate80 passa (ver PACOTE_MESA_ETAPA86.txt). Proxima rodada vota perguntas ET86 (montar fisica original x multi x portar; quarto3; disp53). Nada promovido/integrado sem Joao.
+BACKUP GITHUB et86: push-files SUBIU commit 97a9aa1b16d36beffb479a4167fe4cd4122dbb13 https://github.com/v3rm3c1d4/braains-backup/commit/97a9aa1b16d36beffb479a4167fe4cd4122dbb13 (etapa86/, midia so hashes).
+
+CHECAGEM ET87 (cron 10min 2026-12-19 01:26, sem esperar mesa)
+Gate antes: montar disp<=28 em60s>=70/100 E montou+segurou60s>=50 falso0.
+Fisica JSON igual ET86 pymunk, movel real<=57 dentro->porta quartos3/6/8,
+4 humanos programado declarado, segurar sem apoio vs3 zumbis, seeds
+107870000 n100 2 mundos 61,6eps/min.
+RESULTADO GATE NAO PASSA: montou29/100 montou+segurou29/100 t_med30,7s;
+q6 29/29 montou+segurou sem apoio, q3 0/45 (contorno empurra p/ canto),
+q8 0/26 (movel parede sul, taco alavanca nao venceu lateral). Pacote
+PACOTE_MESA_ETAPA87.txt print/video et87 acao visivel. Nada promovido/
+integrado sem Joao; g4/B0 congelados v44 off. Proximo: mesa vota q8/q3,
+controlador montar v2.
+
+RODADA MESA 2026-12-19 01:26-01:50 (cron cobranca, pacote FISICA_ORIGINAL_0044+ET86; teto15min estourado 16min medidos 01:34-01:50; build bonecos originais em paralelo, treino nao esperou)
+Envio print+video et86: Gemini/Qwen print+video, DeepSeek so print (MP4 nao suportado), Perplexity so texto (upload falhou), ChatGPT150(11) nada (sem acesso nesta conta, 1x sem duplicar), Claude nada (limite gratis ate 4:50), Kimi nada (cota esgotada, compositor pronto). 4/7 + circulacao/voto 4/4.
+Gemini: (1) exige equivalencia Planck, pymunk so triagem, n100 dispMed<=3 taxa+-5% falso0; (2) revalidar ET84/85, 81-83 smoke, ET84>=65/100 disp<=22 ET85>=95/100 sem preso>3s; (3) taco>=10px/0,5s 0 so-corpo; (4) montar ET84 fisica original primeiro; (5) posicionamento/angulo apoio; (6) disp53 defesa bruta sim selo nao, metricas separadas. Apontou video taco sem contato fisico 00:08-00:28. Final mantem, aceita n100.
+DeepSeek: (1) pymunk nao basta, Planck/equivalencia n100 pareado <=5pp mediana+-15% falso0; (2) revalidar todos 81-85, zumbi>=95 abrigo>=4/6 fuga>=50; (3) taco>=5px/1s corpo<=2px -> final cede taco>=10px/0,5s corpo<=2px/0,5s; (4) montar ET84 primeiro; (5) posicionamento; (6) disp53 reprova selo nao defesa (rompida<=20).
+Perplexity: (1) pymunk proxy, equivalencia 100 seeds rompida<=20 nos 2 motores disp dif<=20% selo mesmo veredito>=90; (2) revalidar ET84/85 (+82 se taco/movel) ET85>=95 0 preso>3s; (3) taco>=10px/empurrao>=95/100 corpo<metade; (4) montar ET84 primeiro; (5) geometria quarto3 (teste: reposicionado rompe<=3/100 era posicionamento); (6) disp53 nao selo, defesa separada.
+Qwen: (1) pymunk basta params identicos, equivalencia 100 seeds push dif<1px (isolado); (2) ET84>=40/50 ET85>=90; (3) taco>=5px -> final cede 10px; (4) montar ET84 primeiro >=40/50 centro<=22/118s; (5) geometria; (6) disp53 nao conta, defesa exige disp<=22 (isolado).
+CONSENSO: revalidar ET84/85 fisica original antes promover 4/4; taco>=10px sem credito so-corpo 4/4; proximo MONTAR abrigo ET84 em fisica original antes 2-3 portas/build 4/4; pymunk nao prova final, equivalencia Planck n100 3-1 (Qwen dissente); disp53 defesa bruta sim selo nao, metricas separadas selo disp<=22 3-1 (Qwen dissente).
+DIVERGENCIAS: escopo revalidacao (todos81-85 DeepSeek x smoke81-83 Gemini), gates ET84 65/100 x 40/50 x 4/6, ET85 95 x 90 Qwen; quarto3 empate2-2 posicionamento x geometria, teste reposicionar.
+Nada promovido/integrado sem Joao. Proximo: ET87 montar abrigo quartos3/6/8 em fisica original (taco fisico, centro<=22) + gate taco>=10px.
