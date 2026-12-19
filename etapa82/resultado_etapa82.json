@@ -1,142 +1,33 @@
 {
- "gates": "fuga melhor>=25/100; abrigo >=3 quartos selaveis so dentro",
- "fuga": {
-  "base": {
-   "sobreviveu60s": 15,
-   "tempo_med": 8.6
+ "gate": "fuga>=50/100 sobreviver60s",
+ "seeds": "107830000+i",
+ "mundos": 2,
+ "fisica": "humano140 zumbi143 dt1/60 tile64",
+ "result": {
+  "v1": {
+   "sobreviveu60s": 14,
+   "n": 100,
+   "tempo_med": 6.7,
+   "tempo_medio": 14.9
   },
-  "rapida": {
-   "sobreviveu60s": 52,
-   "tempo_med": 60.0
+  "v2": {
+   "sobreviveu60s": 14,
+   "n": 100,
+   "tempo_med": 8.5,
+   "tempo_medio": 19.3
   },
-  "esperta": {
-   "sobreviveu60s": 69,
-   "tempo_med": 60.0
+  "v3": {
+   "sobreviveu60s": 6,
+   "n": 100,
+   "tempo_med": 7.2,
+   "tempo_medio": 12.9
+  },
+  "v4": {
+   "sobreviveu60s": 20,
+   "n": 100,
+   "tempo_med": 27.4,
+   "tempo_medio": 27.8
   }
  },
- "quartos": [
-  {
-   "room": 1,
-   "cells": 46,
-   "doors": 2,
-   "moveis_dentro": 4,
-   "selavel_dentro": true,
-   "custo_celulas_total": 8,
-   "tempo_est_s": 7.3,
-   "plano": [
-    "74x165->(17, 45)",
-    "81x81->(22, 45)"
-   ]
-  },
-  {
-   "room": 2,
-   "cells": 44,
-   "doors": 3,
-   "moveis_dentro": 5,
-   "selavel_dentro": true,
-   "custo_celulas_total": 8,
-   "tempo_est_s": 7.3,
-   "plano": [
-    "56x56->(27, 4)",
-    "56x56->(27, 12)",
-    "89x150->(30, 12)"
-   ]
-  },
-  {
-   "room": 3,
-   "cells": 30,
-   "doors": 1,
-   "moveis_dentro": 5,
-   "selavel_dentro": true,
-   "custo_celulas_total": 4,
-   "tempo_est_s": 3.7,
-   "plano": [
-    "58x58->(8, 21)"
-   ]
-  },
-  {
-   "room": 4,
-   "cells": 20,
-   "doors": 2,
-   "moveis_dentro": 2,
-   "selavel_dentro": true,
-   "custo_celulas_total": 7,
-   "tempo_est_s": 6.4,
-   "plano": [
-    "180x60->(23, 45)",
-    "120x58->(26, 48)"
-   ]
-  },
-  {
-   "room": 5,
-   "cells": 17,
-   "doors": 2,
-   "moveis_dentro": 4,
-   "selavel_dentro": true,
-   "custo_celulas_total": 10,
-   "tempo_est_s": 9.1,
-   "plano": [
-    "56x56->(12, 46)",
-    "132x56->(11, 47)"
-   ]
-  },
-  {
-   "room": 6,
-   "cells": 12,
-   "doors": 1,
-   "moveis_dentro": 1,
-   "selavel_dentro": true,
-   "custo_celulas_total": 1,
-   "tempo_est_s": 0.9,
-   "plano": [
-    "56x56->(23, 14)"
-   ]
-  },
-  {
-   "room": 7,
-   "cells": 10,
-   "doors": 1,
-   "moveis_dentro": 0,
-   "selavel_dentro": false,
-   "custo_celulas_total": null,
-   "tempo_est_s": null,
-   "plano": null
-  },
-  {
-   "room": 8,
-   "cells": 9,
-   "doors": 1,
-   "moveis_dentro": 1,
-   "selavel_dentro": true,
-   "custo_celulas_total": 1,
-   "tempo_est_s": 0.9,
-   "plano": [
-    "56x56->(14, 14)"
-   ]
-  },
-  {
-   "room": 9,
-   "cells": 9,
-   "doors": 2,
-   "moveis_dentro": 2,
-   "selavel_dentro": true,
-   "custo_celulas_total": 5,
-   "tempo_est_s": 4.6,
-   "plano": [
-    "56x56->(27, 39)",
-    "56x56->(29, 42)"
-   ]
-  },
-  {
-   "room": 10,
-   "cells": 6,
-   "doors": 1,
-   "moveis_dentro": 0,
-   "selavel_dentro": false,
-   "custo_celulas_total": null,
-   "tempo_est_s": null,
-   "plano": null
-  }
- ],
- "segundos": 24.0
+ "falso": 0
 }

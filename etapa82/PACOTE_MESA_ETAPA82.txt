@@ -1,5 +1,7 @@
-ET82 FUGA VARIANTES + QUARTOS TODAS PORTAS (treino em paralelo mesa 19:41, sem esperar voto)
-FUGA pareada mesmas seeds 107820000 n100x3 (zumbi BFS replan 0,5s; base aqui 15/100 difere et81 5/100 onde zumbi replanejava continuo — comparacao valida dentro et82):
-base replan2s horizonte8: 15/100 mediana 8,6s. rapida replan0,5s horizonte14: 52/100. esperta replan0,5s horizonte16 + peso distancia + anti-beco + margem tempo: 69/100 mediana 60s. Gate >=25 PASSA; gate mesa >=50 standalone tambem passa nesta sim grid (sem moveis obstaculo, deteccao onisciente).
-QUARTOS selar TODAS portas com movel distinto de DENTRO (estimativa BFS, nao empurrao fisico): 8/10 selaveis (1:2portas custo8cel, 2:3p custo8, 3:1p custo4, 4:2p custo7, 5:2p custo10, 6:1p custo1, 8:1p custo1, 9:2p custo5; tempo est 0,9-9,1s). Nao selaveis de dentro: 7 e 10 (0 moveis). Ressalva: 56x56 em vao64, rotacao/apoio/segurar nao testados — proximo passo empurrao fisico quarto 3/6/8 (1 porta, consenso mesa).
-Codigo/resultado: neural/etapa82_fuga_quartos/. Nada promovido/integrado vs v43 43/125.
+ET82 FUGA SEM ABRIGO v2 (fila1 ordem Joao 2026-12-18 19:40, checagem 19:46)
+Gate ANTES: >=50/100 sobreviver 60s. Fisica JSON2018: humano140, zumbi143 (54/53), dt1/60, tile64, mapa real Two Houses 35x57. Spawn igual et81: humano em quarto pequeno, zumbi BFS 10-16 celulas, zumbi BFS perfeito persegue, captura <40px, falso0.
+Seeds NOVAS pareadas 107830000+i, n100 x 4 variantes = 400eps, 2 mundos, ~26eps/min (Python BFS por passo, lento declarado).
+RESULTADO: v1 replan2s (et81) 14/100 mediana6,7s media14,9s | v2 replan0,25s+margem chegada+abertura 14/100 med8,5 media19,3 | v3 rumo continuo 16 direcoes horizonte1,5s 6/100 med7,2 media12,9 PIOR descartada | v4 v2+preferir area aberta/loop e sair de quarto pequeno 20/100 med27,4 media27,8 MELHOR.
+Gate 50 NAO atingido (20/100). Vs et81 v1 5/100 (seeds outras) e v1 pareado 14/100: ganho real de sair pra area aberta, mas fuga pura sem taco/porta/movel-loop ainda perde: zumbi mais rapido + BFS perfeito.
+Proximo (fila segue, mesa nao bloqueia): v5 loop ao redor de movel/parede (kite mantendo obstaculo entre), taco knockback quando zumbi perto, e/ou deteccao zumbi nao onisciente (fila3). Nada promovido/integrado sem gate+Joao. g4/B0 congelados, v44 nao religado.
+Midia: print_etapa82_fuga.png + video_etapa82_fuga.mp4 (azul raio20/taco branco, acao v4 episodio mais longo). Codigo neural/etapa82_fuga/etapa82.py resultado_etapa82.json.
