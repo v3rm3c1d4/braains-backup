@@ -1,0 +1,8 @@
+ET80 BRACE PERTO (checagem 10min 2026-12-18 ~19:16-19:35, episodio novo sem esperar mesa)
+Seeds NOVAS 107800000 n100x3 bracos 300eps 2mundos 94eps/min falso0, forca520, fisica intacta.
+ext78 controle: cama86 segura84 ambos52 disp4,3 disparos213/93eps.
+ext80a brace perto (ext65BraceTx100 ext65BraceOff35, padrao 112/50): cama86 segura86 ambos52 disp3,9 — segura=cama (gate segura>=cama-2 SIM), disp<=5 SIM neste bloco.
+ext80b AngOk0,05: cama81 segura75 ambos45 disp7,3 PIOR, descartado.
+Leitura honesta: neste bloco ate ext78 sozinho passou segura/disp (84=cama-2, disp4,3) — variancia de bloco; brace perto nao perdeu cama e segurou +2 segura/-0,4 disp vs controle pareado. Somado et78+79+80a nao e pareado (blocos diferentes), nao somar como gate.
+Gate total consenso ainda NAO fechado: falta replicar ext80a em bloco novo pareado vs base OFF (cama>=80 e >=base+8) mantendo segura/disp. Proxima checagem: base x ext80a seeds novas n100.
+Nada promovido/integrado vs v43 43/125. Trace trace_video80.json seed107800000.

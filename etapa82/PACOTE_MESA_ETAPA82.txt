@@ -1,0 +1,5 @@
+ET82 FUGA VARIANTES + QUARTOS TODAS PORTAS (treino em paralelo mesa 19:41, sem esperar voto)
+FUGA pareada mesmas seeds 107820000 n100x3 (zumbi BFS replan 0,5s; base aqui 15/100 difere et81 5/100 onde zumbi replanejava continuo — comparacao valida dentro et82):
+base replan2s horizonte8: 15/100 mediana 8,6s. rapida replan0,5s horizonte14: 52/100. esperta replan0,5s horizonte16 + peso distancia + anti-beco + margem tempo: 69/100 mediana 60s. Gate >=25 PASSA; gate mesa >=50 standalone tambem passa nesta sim grid (sem moveis obstaculo, deteccao onisciente).
+QUARTOS selar TODAS portas com movel distinto de DENTRO (estimativa BFS, nao empurrao fisico): 8/10 selaveis (1:2portas custo8cel, 2:3p custo8, 3:1p custo4, 4:2p custo7, 5:2p custo10, 6:1p custo1, 8:1p custo1, 9:2p custo5; tempo est 0,9-9,1s). Nao selaveis de dentro: 7 e 10 (0 moveis). Ressalva: 56x56 em vao64, rotacao/apoio/segurar nao testados — proximo passo empurrao fisico quarto 3/6/8 (1 porta, consenso mesa).
+Codigo/resultado: neural/etapa82_fuga_quartos/. Nada promovido/integrado vs v43 43/125.

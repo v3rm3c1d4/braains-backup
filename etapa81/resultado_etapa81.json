@@ -1,0 +1,770 @@
+{
+ "gates": "zumbi BFS>=90/100; fuga>=50/100 60s; abrigo selar<=118s",
+ "rooms": [
+  {
+   "room": 0,
+   "cells": 1394,
+   "bbox": [
+    0,
+    0,
+    34,
+    56
+   ],
+   "doors": [
+    [
+     16,
+     4
+    ],
+    [
+     27,
+     4
+    ],
+    [
+     21,
+     6
+    ],
+    [
+     18,
+     8
+    ],
+    [
+     7,
+     11
+    ],
+    [
+     14,
+     14
+    ],
+    [
+     23,
+     14
+    ],
+    [
+     27,
+     14
+    ],
+    [
+     8,
+     21
+    ],
+    [
+     27,
+     24
+    ],
+    [
+     25,
+     38
+    ],
+    [
+     8,
+     39
+    ],
+    [
+     23,
+     39
+    ],
+    [
+     8,
+     41
+    ],
+    [
+     29,
+     42
+    ],
+    [
+     16,
+     45
+    ],
+    [
+     12,
+     46
+    ],
+    [
+     10,
+     47
+    ],
+    [
+     26,
+     48
+    ],
+    [
+     9,
+     50
+    ]
+   ],
+   "furniture_inside": 24,
+   "furniture_sizes": {
+    "56x56": 5,
+    "58x58": 4,
+    "60x60": 1,
+    "88x88": 1,
+    "164x55": 1,
+    "125x197": 1,
+    "120x180": 1,
+    "120x58": 1,
+    "128x56": 4,
+    "54x56": 1,
+    "108x108": 1,
+    "62x62": 1,
+    "180x240": 1,
+    "173x331": 1
+   }
+  },
+  {
+   "room": 1,
+   "cells": 46,
+   "bbox": [
+    17,
+    40,
+    22,
+    50
+   ],
+   "doors": [
+    [
+     17,
+     45
+    ],
+    [
+     22,
+     45
+    ]
+   ],
+   "furniture_inside": 4,
+   "furniture_sizes": {
+    "79x151": 1,
+    "74x165": 1,
+    "58x58": 1,
+    "81x81": 1
+   }
+  },
+  {
+   "room": 2,
+   "cells": 44,
+   "bbox": [
+    23,
+    5,
+    30,
+    11
+   ],
+   "doors": [
+    [
+     27,
+     4
+    ],
+    [
+     27,
+     12
+    ],
+    [
+     30,
+     12
+    ]
+   ],
+   "furniture_inside": 5,
+   "furniture_sizes": {
+    "89x150": 1,
+    "56x56": 4
+   }
+  },
+  {
+   "room": 3,
+   "cells": 30,
+   "bbox": [
+    4,
+    19,
+    7,
+    26
+   ],
+   "doors": [
+    [
+     8,
+     21
+    ]
+   ],
+   "furniture_inside": 5,
+   "furniture_sizes": {
+    "56x56": 3,
+    "128x56": 1,
+    "58x58": 1
+   }
+  },
+  {
+   "room": 4,
+   "cells": 20,
+   "bbox": [
+    22,
+    45,
+    25,
+    50
+   ],
+   "doors": [
+    [
+     23,
+     45
+    ],
+    [
+     26,
+     48
+    ]
+   ],
+   "furniture_inside": 2,
+   "furniture_sizes": {
+    "120x58": 1,
+    "180x60": 1
+   }
+  },
+  {
+   "room": 5,
+   "cells": 17,
+   "bbox": [
+    11,
+    47,
+    15,
+    50
+   ],
+   "doors": [
+    [
+     12,
+     46
+    ],
+    [
+     11,
+     47
+    ]
+   ],
+   "furniture_inside": 4,
+   "furniture_sizes": {
+    "56x56": 3,
+    "132x56": 1
+   }
+  },
+  {
+   "room": 6,
+   "cells": 12,
+   "bbox": [
+    23,
+    10,
+    25,
+    13
+   ],
+   "doors": [
+    [
+     23,
+     14
+    ]
+   ],
+   "furniture_inside": 1,
+   "furniture_sizes": {
+    "56x56": 1
+   }
+  },
+  {
+   "room": 7,
+   "cells": 10,
+   "bbox": [
+    10,
+    10,
+    13,
+    12
+   ],
+   "doors": [
+    [
+     9,
+     11
+    ]
+   ],
+   "furniture_inside": 0,
+   "furniture_sizes": {}
+  },
+  {
+   "room": 8,
+   "cells": 9,
+   "bbox": [
+    15,
+    13,
+    17,
+    15
+   ],
+   "doors": [
+    [
+     14,
+     14
+    ]
+   ],
+   "furniture_inside": 1,
+   "furniture_sizes": {
+    "56x56": 1
+   }
+  },
+  {
+   "room": 9,
+   "cells": 9,
+   "bbox": [
+    28,
+    39,
+    30,
+    41
+   ],
+   "doors": [
+    [
+     27,
+     39
+    ],
+    [
+     29,
+     42
+    ]
+   ],
+   "furniture_inside": 2,
+   "furniture_sizes": {
+    "56x56": 2
+   }
+  },
+  {
+   "room": 10,
+   "cells": 6,
+   "bbox": [
+    29,
+    13,
+    30,
+    15
+   ],
+   "doors": [
+    [
+     30,
+     12
+    ]
+   ],
+   "furniture_inside": 0,
+   "furniture_sizes": {}
+  }
+ ],
+ "result": {
+  "reto": {
+   "alcancou": 0,
+   "tempo_med": 90
+  },
+  "bfs": {
+   "alcancou": 100,
+   "tempo_med": 19.9
+  },
+  "fuga": {
+   "sobreviveu60s": 5,
+   "tempo_med": 6.2
+  },
+  "abrigo_quartos": [
+   {
+    "room": 1,
+    "cells": 46,
+    "bbox": [
+     17,
+     40,
+     22,
+     50
+    ],
+    "furniture_inside": 4,
+    "doors": 2,
+    "best": {
+     "door": [
+      22,
+      45
+     ],
+     "furniture": [
+      81,
+      81
+     ],
+     "dist_cells": 2,
+     "tempo_s": 1.8
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 2,
+    "cells": 44,
+    "bbox": [
+     23,
+     5,
+     30,
+     11
+    ],
+    "furniture_inside": 5,
+    "doors": 3,
+    "best": {
+     "door": [
+      27,
+      4
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 2,
+     "tempo_s": 1.8
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 3,
+    "cells": 30,
+    "bbox": [
+     4,
+     19,
+     7,
+     26
+    ],
+    "furniture_inside": 5,
+    "doors": 1,
+    "best": {
+     "door": [
+      8,
+      21
+     ],
+     "furniture": [
+      58,
+      58
+     ],
+     "dist_cells": 4,
+     "tempo_s": 3.7
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 4,
+    "cells": 20,
+    "bbox": [
+     22,
+     45,
+     25,
+     50
+    ],
+    "furniture_inside": 2,
+    "doors": 2,
+    "best": {
+     "door": [
+      23,
+      45
+     ],
+     "furniture": [
+      180,
+      60
+     ],
+     "dist_cells": 2,
+     "tempo_s": 1.8
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 5,
+    "cells": 17,
+    "bbox": [
+     11,
+     47,
+     15,
+     50
+    ],
+    "furniture_inside": 4,
+    "doors": 2,
+    "best": {
+     "door": [
+      12,
+      46
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 2,
+     "tempo_s": 1.8
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 6,
+    "cells": 12,
+    "bbox": [
+     23,
+     10,
+     25,
+     13
+    ],
+    "furniture_inside": 1,
+    "doors": 1,
+    "best": {
+     "door": [
+      23,
+      14
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 1,
+     "tempo_s": 0.9
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 7,
+    "cells": 10,
+    "bbox": [
+     10,
+     10,
+     13,
+     12
+    ],
+    "furniture_inside": 0,
+    "doors": 1,
+    "best": {
+     "door": [
+      9,
+      11
+     ],
+     "furniture": [
+      58,
+      58
+     ],
+     "dist_cells": 9,
+     "tempo_s": 8.2
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 8,
+    "cells": 9,
+    "bbox": [
+     15,
+     13,
+     17,
+     15
+    ],
+    "furniture_inside": 1,
+    "doors": 1,
+    "best": {
+     "door": [
+      14,
+      14
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 1,
+     "tempo_s": 0.9
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 9,
+    "cells": 9,
+    "bbox": [
+     28,
+     39,
+     30,
+     41
+    ],
+    "furniture_inside": 2,
+    "doors": 2,
+    "best": {
+     "door": [
+      29,
+      42
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 2,
+     "tempo_s": 1.8
+    },
+    "sela_no_preparo118s": true
+   },
+   {
+    "room": 10,
+    "cells": 6,
+    "bbox": [
+     29,
+     13,
+     30,
+     15
+    ],
+    "furniture_inside": 0,
+    "doors": 1,
+    "best": {
+     "door": [
+      30,
+      12
+     ],
+     "furniture": [
+      56,
+      56
+     ],
+     "dist_cells": 4,
+     "tempo_s": 3.7
+    },
+    "sela_no_preparo118s": true
+   }
+  ]
+ },
+ "doors": [
+  [
+   16,
+   4
+  ],
+  [
+   27,
+   4
+  ],
+  [
+   16,
+   5
+  ],
+  [
+   15,
+   6
+  ],
+  [
+   17,
+   6
+  ],
+  [
+   19,
+   6
+  ],
+  [
+   21,
+   6
+  ],
+  [
+   14,
+   7
+  ],
+  [
+   18,
+   7
+  ],
+  [
+   21,
+   7
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   18,
+   8
+  ],
+  [
+   14,
+   9
+  ],
+  [
+   7,
+   11
+  ],
+  [
+   8,
+   11
+  ],
+  [
+   9,
+   11
+  ],
+  [
+   27,
+   12
+  ],
+  [
+   30,
+   12
+  ],
+  [
+   27,
+   13
+  ],
+  [
+   14,
+   14
+  ],
+  [
+   23,
+   14
+  ],
+  [
+   27,
+   14
+  ],
+  [
+   8,
+   21
+  ],
+  [
+   27,
+   24
+  ],
+  [
+   25,
+   38
+  ],
+  [
+   8,
+   39
+  ],
+  [
+   23,
+   39
+  ],
+  [
+   27,
+   39
+  ],
+  [
+   8,
+   40
+  ],
+  [
+   8,
+   41
+  ],
+  [
+   29,
+   42
+  ],
+  [
+   16,
+   45
+  ],
+  [
+   17,
+   45
+  ],
+  [
+   22,
+   45
+  ],
+  [
+   23,
+   45
+  ],
+  [
+   12,
+   46
+  ],
+  [
+   10,
+   47
+  ],
+  [
+   11,
+   47
+  ],
+  [
+   26,
+   48
+  ],
+  [
+   9,
+   50
+  ]
+ ]
+}
