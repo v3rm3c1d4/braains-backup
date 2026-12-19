@@ -1,0 +1,30 @@
+{
+ "gate": "replan>=90/100 chegar entrada60s falso0",
+ "seeds": "107850000+i",
+ "mundos": 2,
+ "eps_min": 110.8,
+ "fisica": "humano140 zumbi143 taco12x42 dt1/60 tile64 raio20",
+ "result": {
+  "base": {
+   "chegou_entrada": 0,
+   "n": 100,
+   "tempo_med": 60.0,
+   "tempo_medio": 60.0,
+   "capturou": 0,
+   "detectou_algum": 11,
+   "min_pair_med": 0.1,
+   "stack_steps_total": 301141
+  },
+  "replan": {
+   "chegou_entrada": 97,
+   "n": 100,
+   "tempo_med": 15.4,
+   "tempo_medio": 15.8,
+   "capturou": 0,
+   "detectou_algum": 28,
+   "min_pair_med": 122.0,
+   "stack_steps_total": 8218
+  }
+ },
+ "falso": 0
+}
