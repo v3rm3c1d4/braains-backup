@@ -1,0 +1,122 @@
+{
+ "gate": "D apoio+4humanos segura>=80/100 60s E A sem apoio rompe>=70/100 falso0 (piloto seeds107869000 n5: C 1humano segurou1/5, gate ajustado p/ 4 humanos fotos Joao antes da rodada oficial)",
+ "gate_ok": true,
+ "seeds": "107860000+i",
+ "mundos": 2,
+ "eps_min": 100.6,
+ "fisica": "JSON2018 corpo40x40 density3 friction0.01 restitution0.01 linearDamping5 angularDamping1 gravity0 humano140 zumbi143 taco12x42 density1 dt1/60 motor pymunk; LACUNA density/damping debris fora do JSON: principal density1 damping1, sensibilidade C3 density3",
+ "cenario": "quartos3/6/8 1porta movel56 porta, apoio56 atras, debris reais dinamicos, 3 zumbis waypoint4 18-28 celulas",
+ "result": {
+  "sem_apoio": {
+   "rompeu": 100,
+   "n": 100,
+   "segurou": 0,
+   "tempo_med_romper": 17.9,
+   "disp_med": 80.7,
+   "disp_max": 139.4,
+   "por_quarto_rompeu": {
+    "3": [
+     28,
+     28
+    ],
+    "6": [
+     30,
+     30
+    ],
+    "8": [
+     42,
+     42
+    ]
+   }
+  },
+  "apoio_sem_humano": {
+   "rompeu": 100,
+   "n": 100,
+   "segurou": 0,
+   "tempo_med_romper": 18.1,
+   "disp_med": 80.6,
+   "disp_max": 137.9,
+   "por_quarto_rompeu": {
+    "3": [
+     28,
+     28
+    ],
+    "6": [
+     30,
+     30
+    ],
+    "8": [
+     42,
+     42
+    ]
+   }
+  },
+  "apoio_1humano": {
+   "rompeu": 59,
+   "n": 100,
+   "segurou": 41,
+   "tempo_med_romper": 25.8,
+   "disp_med": 78.1,
+   "disp_max": 94.8,
+   "por_quarto_rompeu": {
+    "3": [
+     5,
+     28
+    ],
+    "6": [
+     25,
+     30
+    ],
+    "8": [
+     29,
+     42
+    ]
+   }
+  },
+  "apoio_1humano_movel_density3": {
+   "rompeu": 58,
+   "n": 100,
+   "segurou": 42,
+   "tempo_med_romper": 26.1,
+   "disp_med": 78.0,
+   "disp_max": 80.2,
+   "por_quarto_rompeu": {
+    "3": [
+     3,
+     28
+    ],
+    "6": [
+     25,
+     30
+    ],
+    "8": [
+     30,
+     42
+    ]
+   }
+  },
+  "apoio_4humanos": {
+   "rompeu": 14,
+   "n": 100,
+   "segurou": 86,
+   "tempo_med_romper": 26.1,
+   "disp_med": 53.6,
+   "disp_max": 141.6,
+   "por_quarto_rompeu": {
+    "3": [
+     14,
+     28
+    ],
+    "6": [
+     0,
+     30
+    ],
+    "8": [
+     0,
+     42
+    ]
+   }
+  }
+ },
+ "falso": 0
+}

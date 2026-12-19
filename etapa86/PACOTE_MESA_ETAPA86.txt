@@ -1,0 +1,35 @@
+ET86 ZUMBI EMPURRA/ROMPE BARRICADA 1 PORTA + APOIO + HUMANOS SEGURANDO
+(checagem cron 2026-12-19 00:36, episodio novo sem esperar mesa; ordem Joao
+00:44 fisica original sempre, et84/et85 cinematicos nao valem fisica)
+GATE DECLARADO ANTES DA RODADA OFICIAL: D apoio+4 humanos segura >=80/100 por
+60s E A sem apoio rompe >=70/100, falso0. Piloto seeds107869000 n5 declarou
+ajustes (1 humano fraco, controle por forca, taco servo) antes do oficial.
+FISICA JSON2018: corpo humano/zumbi 40x40 density3 friction0.01
+restitution0.01 linearDamping5 angularDamping1 gravity0, humano140 zumbi143
+(baseSpeed53/54), taco12x42 density1 colide debris atravessa parede, dt1/60,
+motor corpos rigidos pymunk, controle forca F=m*damping*(v_alvo-v).
+LACUNA: density/damping do movel nao esta no JSON; principal density1
+damping1, sensibilidade density3 quase igual (segurou42 vs41 no 1 humano).
+Cenario quartos reais 1 porta 3/6/8, movel56 selado centro porta, apoio56
+atras, debris reais dinamicos, 3 zumbis waypoint4 18-28 celulas BFS.
+Seeds 107860000+i n100 pareado/braco, 2 mundos 100,6eps/min.
+RESULTADO GATE PASSA: A sem apoio rompeu 100/100 med17,9s; B apoio sem
+humano rompeu 100/100 med18,1s (apoio sozinho nao segura nada); C apoio+1
+humano segurou 41/100 (rompe med25,8s); D apoio+4 humanos segurou 86/100
+(gate80), rompeu 14/100 todos no quarto3 (q6 0/30 q8 0/42 rompidos),
+disp med53,6px (barricada gira/desliza e sela torta em muitos seguros:
+segurou=zumbi nao entrou, nao e selo limpo no centro).
+Honesto: barricada ja montada (montar=et84 cinematico, refazer em fisica
+original), humanos ja posicionados segurando, 3 zumbis so, 1 porta,
+controle por forca e modelo declarado, density movel lacuna.
+Nada promovido/integrado sem Joao; g4/B0 congelados, v44 nao religado.
+Midia print_etapa86_zumbi_rompe_apoio.png sha256
+28c491ee8b982642391fd7806f0561e6d2edf3fc161d374bb494467364021234
+video_etapa86_zumbi_rompe_apoio.mp4 30s sha256
+141938c3534d5a07dc83a609a8b40be3b4a31da97ae51d0826d54c664b4b1409
+(acao visivel: 4 azuis segurando, 3 verdes empurrando movel laranja gira).
+Codigo neural/etapa86_zumbi_rompe_apoio/{etapa86.py,resultado_etapa86.json}.
+PERGUNTAS mesa (curto, votar): (a) proximo: refazer montar abrigo et84 em
+fisica original, ou 2-3 portas equipe, ou portar waypoint+segurar p/ build?
+(b) quarto3 rompe 14/28 com 4 humanos: geometria ou posicionamento?
+(c) disp53 selo torto conta como defesa ou gate novo disp<=22?
