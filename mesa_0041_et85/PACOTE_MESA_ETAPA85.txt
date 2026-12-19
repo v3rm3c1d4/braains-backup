@@ -1,0 +1,34 @@
+ET85 ZUMBI CHEGA NA BARRICADA PELA PORTA (urgente Joao 23:35 + consenso 22:11
+ataca barricada 1 porta; checagem cron 23:46, episodio novo sem esperar mesa)
+GATE DECLARADO ANTES: waypoint >=95/100 eps com >=1 zumbi em contato com a
+barricada em 60s E 0/100 eps com zumbi preso contra parede >3s, falso0.
+Cenario: quartos reais 1 porta 3/6/8, movel 56x56 selado no centro da porta
+ESTATICO (chegada/contato medidos; empurrar/romper + apoio atras = ET86, nao
+medido), humano dentro, 3 zumbis fora a 18-28 celulas BFS da porta, spawn
+livre raio20. Fisica JSON2018 humano140 zumbi143 taco12x42 dt1/60 tile64
+raio20. Seeds 107850000+i n100 pareado por braco, 2 mundos 291,5eps/min.
+RESULTADO GATE PASSA: waypoint4 (flow fino 16px colisao real raio20, diagonal
+segura, snap) 100/100 contato, 300/300 zumbis chegaram, tempo med 1o contato
+7,9s, 0 preso parede>3s, falso0. Fila na barricada >3s em 5/100 eps (anti-
+empilhar no contato, declarado, fora do gate).
+Comparacao pareada mesmas seeds: reto (bug da build, mira humano atraves da
+parede) 14/100 contato, 15/300 zumbis, 100/100 eps preso parede>3s. Waypoint
+celula64 v1 99/100 mas 67 eps preso (trava em movel); flow16 v2 ja 100/100
+300/300 0 preso. Correcao de setup declarada: spawn nascia dentro de movel
+(circulo colidindo, nunca saia) em ~12% eps; spawn livre raio20 corrigiu os
+3 bracos waypoint de uma vez.
+Honesto: barricada estatica, zumbi para no contato (nao empurra/rompe), sabe o
+quarto ocupado (nao posicao exata do humano), 1 porta so, sem NPC construindo
+nesta etapa. Nada promovido/integrado sem Joao; proximo ET86 empurrar/romper
+com apoio atras + segurar, e portar waypoint4+abrigo et84 pra build jogavel
+(gate build: >=4/6 portas 118s, 0 loop>5s). g4/B0 congelados, v44 nao religado.
+Midia: print_etapa85_zumbi_barricada.png (inicio/meio/fim q6 seed107850043,
+zumbis verdes no movel laranja da porta, humano azul/taco branco dentro) +
+video_etapa85_zumbi_barricada.mp4 12,2s. Hashes sha256 print
+43e067c8a52939cb5722a685b97744ab2031e10221560accb4521817f3d07b55 video
+4e5af2417075016537e4554af08bad4d14b486e3cf693b59079601aa6e4b6a67.
+Codigo neural/etapa85_zumbi_barricada/{etapa85.py,resultado_etapa85.json}.
+PERGUNTAS mesa (curto, votar): (a) ET86 gate dual: zumbi rompe em quanto tempo
+x defesa segura quanto, com apoio atras+1 humano segurando? (b) fila 5/100 no
+contato: slots de cerco ja na ET86 ou depois? (c) portar p/ build antes ou
+depois da ET86?
