@@ -1,0 +1,21 @@
+int centro+fase final 2 empurram.
+Seeds107890000 n100 2mundos 34,8eps/min.
+RESULTADO GATE PASSA: montou100/100 montou+segurou100/100 t_med47s
+disp11,8; q3 23/23 q6 41/41 q8 36/36 (ET88 61/100 q8 0/39).
+Honesto: deterministico por quarto, pseudo-replicacao 3 geometrias, sem
+jitter, sem apoio, pymunk nao Planck. Pacote PACOTE_MESA_ETAPA89.txt
+print/video et89 acao visivel (video q3). Nada promovido/integrado sem
+Joao; g4/B0 congelados v44 off. Proximo: mesa vota jitter x 2-3 portas
+x Planck x apoio com/sem.
+
+ORDEM JOAO 2026-12-19 03:45 mesa abrigo complexo: jogou, sobreviveu, zumbis perfeitos aprovados (nao mexer), unico sobrevivente, ninguem montou abrigo complexo. Pacote PACOTE_MESA_ABRIGO_COMPLEXO_0345.txt com contexto completo p/ rodada mesa (browser do principal dispara aos 7, teto15, print+video et89). Acao imediata ET90 piloto apoio de fora 0/6 complexo (apoio preso sem navegacao de movel, quebrou montagem 2/6) - diagnostico no pacote. ET89 montar+segurar 100/100 fisica original e a base a portar p/ build (build so 2/6).
+
+RODADA MESA 2026-12-19 03:39-03:49 (cron cobranca 03:26, pacote ET88 print+video; teto15 cumprido 10min; ET89 rodando em paralelo, treino nao esperou)
+Envio: ChatGPT150(11) so texto (chat ABRIU nesta conta de novo), Gemini/Qwen print+video, DeepSeek so print, Perplexity so texto, Claude nada (limite gratis ate 4:50), Kimi nada (cota). 5/7 + circulacao/voto final 5/5.
+ChatGPT150(11): (a) movel de fora, q8>=28/39 retencao>=90%; (b) acelerar trajetoria q3 mediana<=80s; (c) gate por quarto q3/q6>=90% q8>=70% segurou>=50; (d) fechar q8 -> zumbi fisica original>=90 -> 2-3 portas>=80 -> fuga>=50. Sem anexo, sem erro visual. Final CONFIRMA.
+Gemini: (a) fora q8>=20/39 -> final ajustou >=27/39; (b) acelerar histerese q3<=65s; (c) por quarto; (d) zumbi>=95 -> 2-3 portas>=4/6 -> fuga>=35. Erro video: movel ping-pong ~40s q3, zumbis em fila sem slots. Final CONFIRMA.
+DeepSeek: (a) fora q8>=50/100 morte<30 exclui; (b) aceitar ~100s; (c) por quarto (70 global teto61 impossivel); (d) zumbi>=90 -> 2-3 portas>=4/6 -> fuga>=50. Erro: print nao separa montou/segurou. Final CONFIRMA, diverge gates numericos.
+Perplexity: (a) fora sonda q8>=50/100 com jitter; (b) aceitar 100s P90<=118 -> final MUDA otimizar P90<=90s sob jitter; (c) por quarto; (d) Planck -> zumbi>=95 0 presos>3s -> 2-3 portas>=4/6 em>=16/20 -> fuga. Erro: n100 = 3 cenarios deterministicos. Final confirma (a)(c)(d).
+Qwen: (a) fora q8>=30/39; (b) acelerar rota larga waypoint centro q3<=80s; (c) por quarto>=70% E total>=70 (isolado, rejeitado DeepSeek/Perplexity); (d) zumbi>=90 -> 2-3 portas>=4/6 -> fuga. Erro video: humanos colidindo descoordenados t10-30s. Final CONFIRMA.
+CONSENSO 5/5: (a) q8 reposicionar/trazer de fora (ninguem trocar quarto/taco alavanca principal); (c) gate por quarto; (d) ordem zumbi fisica original>=90-95 -> 2-3 portas>=4/6 -> fuga ultimo. (b) acelerar q3 4/5 (DeepSeek aceita).
+ET89 (paralelo, fechou durante rodada): GATE PASSA montou100/100 montou+segurou100/100 t_med47s disp11,8; q3 23/23 q6 41/41 q8 36/36 (era 0/39) reposicionando movel de dentro via waypoint centro (nao precisou trazer de fora), 2 mundos 34,8eps/min seeds107890000. Honesto: deterministico por quarto, pseudo-replicacao 3 geometrias, sem jitter, sem apoio, pymunk nao Planck. Pacote PACOTE_MESA_ETAPA89.txt print/video q8 acao. Nada promovido/integrado sem Joao. Proxima rodada: levar ET89 a mesa (jitter? Planck vs 2-3 portas? apoio?) + consenso manda zumbi fisica original primeiro.

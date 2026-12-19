@@ -1,0 +1,2 @@
+d61ae236c91a7fd3938dd244f7681a25f0cfb23156f7692dde6dd2581ba106d4  relatorios/print_etapa89_q8_acao.png
+fe3777febac85ab5e149d57d3fe7a78b09c33ba5e213e996de5e3ad887679f93  relatorios/video_etapa89_q8_acao.mp4

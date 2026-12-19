@@ -1,0 +1,22 @@
+ET88 MONTAR ABRIGO 1 PORTA FISICA ORIGINAL prep118s (cron 2026-12-19 01:46)
+GATE ANTES: montar disp<=28 em <=118s (prep real jogo; ET87 usou 60s)
+>=70/100 E montou+segurou60s vs3zumbis >=50/100 falso0.
+Mudancas vs ET87: prep 60->118s + recuperacao descolar parede (travado8s
+disp>100 empurra de lado 6s). Pilotos: v2 2-empurram/rota-folga 0/12
+(rejeitado), recuperacao em 60s = ET87 (3/12, sem ganho).
+FISICA JSON2018 igual ET86/87 pymunk humano140 zumbi143 taco12x42 dt1/60;
+LACUNA density/damping movel density1/1. Controlador PROGRAMADO, nao rede.
+Seeds107880000+i n100 2mundos 35,3eps/min.
+RESULTADO GATE NAO PASSA (montar): montou61/100 (gate70), montou+segurou
+61/100 (gate50 PASSA), t_montar med100s disp med11,9.
+Por quarto: q3 32/32 (era 0/45 em 60s: monta devagar, nao impossivel),
+q6 29/29, q8 0/39 (movel parede sul, sem espaco atras, continua zero).
+Honesto: deterministico por quarto; q3 t~100s perto do limite prep118.
+Nada promovido/integrado sem Joao; g4/B0 congelados v44 off.
+Midia print_etapa88_montar_v2.png sha256 3b1a40c4c76228b861fc429b80140b73c29b36f27a1167a81912f13db9fc3a32
+video_etapa88_montar_v2.mp4 sha256 ae51bf7a9e45327798ff90f0891d4d98b0b951f3b6650424e05f4453ca270b0c
+(acao visivel q3: azuis descolam/empurram laranja ate porta, verdes atacam).
+Codigo neural/etapa88_montar_v2/{etapa88.py,resultado_etapa88.json}.
+PERGUNTAS mesa: (a) q8: trazer movel de fora / trocar quarto / taco alavanca?
+(b) q3 100s: acelerar montar ou aceitar prep118? (c) gate montar 70 com
+q8 impossivel dentro: gate por quarto?

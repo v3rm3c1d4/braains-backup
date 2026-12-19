@@ -1,0 +1,23 @@
+ET89 MONTAR ABRIGO 1 PORTA FISICA ORIGINAL q8 centro (cron 2026-12-19 03:36)
+GATE ANTES: montar disp<=28 em <=118s prep >=70/100 E montou+segurou60s
+vs3zumbis >=50/100 falso0. (ET88: montou61/100, q8 0/39 parede sul.)
+Mudanca vs ET88: q8 waypoint centro (alinhar lat>30 p/ lat18) sem lat_mode
+taco + fase final disp<75 so 2 empurram de leste, outros 2 estacionam longe.
+Pilotos q8: centro puro 0/12 (overshoot parede norte), cap35 0/1 pior,
+centro+final montou47s disp11,7 segurou.
+FISICA JSON2018 igual ET86/88 pymunk humano140 zumbi143 taco12x42 dt1/60;
+LACUNA density/damping movel density1/1. Controlador PROGRAMADO, nao rede.
+Seeds107890000+i n100 2mundos 34,8eps/min.
+RESULTADO GATE PASSA: montou100/100 montou+segurou100/100 t_med47s
+disp_med11,8. Por quarto q3 23/23 q6 41/41 q8 36/36 (ET88 q8 0/39).
+HONESTO: deterministico por quarto (seed so escolhe quarto/spawn zumbi),
+100/100 e pseudo-replicacao de 3 geometrias, nao 100 cenarios variados;
+sem jitter de posicao ainda (mesa pediu), sem apoio, pymunk nao Planck.
+Nada promovido/integrado sem Joao; g4/B0 congelados v44 off.
+Midia print_etapa89_q8_centro.png sha256 6959b10b3b1bb49ff5184064ba646f4a230895431ba0894be9806baa992c65af
+video_etapa89_q8_centro.mp4 sha256 9097aebe8b9f33299dcf99c8aceaf2a22bce0825d2da2a73baa685892ad6e568
+(acao visivel q3 montar+segurar; q8 provado no numero/piloto, video q8 pendente)
+Codigo neural/etapa89_q8_centro/{etapa89.py,resultado_etapa89.json}.
+PERGUNTAS mesa: (a) proximo jitter posicoes movel/humanos n100 gate70/50?
+(b) 2-3 portas equipe ou equivalencia Planck antes? (c) apoio com/sem braco?
+ADENDO midia q8 (seed107890001, q8 montou47,0s disp11,7 segurou): print_etapa89_q8_acao.png sha256 d61ae236c91a7fd3938dd244f7681a25f0cfb23156f7692dde6dd2581ba106d4 video_etapa89_q8_acao.mp4 (13,4s, 8x) sha256 fe3777febac85ab5e149d57d3fe7a78b09c33ba5e213e996de5e3ad887679f93 - acao visivel q8: movel parede sul -> waypoint centro -> porta, zumbis fora, 4 seguram. NOTA hash print_etapa89_q8_centro.png atual difere do acima (regenerado): conferir sha256sum no adendo do relatorio.
