@@ -1,0 +1,2 @@
+599272ac3f197793c58848ba5505ec92e0301879a3598bc061af3b6fe8298575  relatorios/print_etapa91_apoio_paralelo.png
+4b2a70c33566b893631dd683584666b465f16419f3267395cfa09d22afb14342  relatorios/video_etapa91_apoio_paralelo.mp4
