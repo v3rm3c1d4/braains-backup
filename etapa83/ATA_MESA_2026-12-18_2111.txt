@@ -1,0 +1,21 @@
+RODADA MESA 2026-12-18 21:11-21:32 (cron cobranca, teto15min, treino ET83 em paralelo)
+Enviado print+video et82 + print et81: Gemini 3 anexos ok; DeepSeek 2 prints (sem MP4 regra); ChatGPT150(11) so texto upload wait31min; Perplexity so texto upload esgotado Upgrade; Qwen so texto sem resposta limite reset21:54 (anexo sem input); Claude falhou out of free messages ate23:20 (nao registrado); Kimi falhou Credits used up renova19/12 (nao registrado). Responderam 4/7, circulacao+voto final 4/4.
+ChatGPT: (a) proximidade nao fecha vao, 3/6/8, 7/10 fora, multi depois; (b) BFS+replan+detec limitada+anti-empilhar, A*/flow so gargalo; (c) loop moveis/kite porta/taco medir; (d) Z>A>F Z>=90 med<=25 A selar>=80 F>=50 standalone; pos-ET83 auditar, passar->abrigo fisico 3/6/8, <90 corrigir navegacao.
+Gemini: (a) falha geometrica/massa 3/6/8; (b) BFS+replan evento+separacao; (c) loop+LOS+porta taco gargalo; (d) Z>A>F Z>=95 med<=25 A selagem>=65 disp<=5 centro<=22 F>=35 standalone; auditar ET83, >=95 abre abrigo, <90 flow/diag.
+DeepSeek: (a) 56 nao fecha64, 7/10 impossivel, multi nunca treinado; 3/6/8 cama+apoio; (b) BFS+replan0,25-0,5s+LOS+separacao+cone, flow so falha; (c) v4+LOS+loop+porta+kite; (d) Z>A>F Z>=95 A cama>=81 ambos>=58 segura>=cama-3 disp<=5 falso0 F>=50 standalone; rejeita Z90/selar80-65-60/F35.
+Perplexity: (a) 3/6/8 por custo, multi/fora fase2; (b) BFS+replan+detec+repulsao; (c) v4 ruido repetir, loop+selar, taco medir; (d) Z>A>F (abrigo paralelo) Z>=90 A selar>=60 centro<=22 F>=50 com abrigo; pos-ET83 empurrao fisico 3/6/8, ET83<90 flow primeiro.
+CONSENSO 4/4: fila Zumbi>Abrigo>Fuga; abrigo 1 porta 3/6/8 primeiro, 7/10 fora, multi depois; zumbi BFS+replan dinamico+detec limitada+anti-empilhar, A*/flow so se falhar/custo; fuga loop/LOS/porta, taco so medir. DIVERGENCIAS: Z>=90 x >=95; A selar80 x65 x cama81/ambos58 x60; F>=50 standalone x35 x50 com abrigo; auditar ET83 primeiro 3x1 empurrao direto condicional. Nada promovido/integrado vs v43 43/125.
+
+CHECAGEM ET83 (cron 10min, 2026-12-18 21:16-21:36) — ZUMBI REPLAN 97/100 GATE PASSA
+Episodio novo sem esperar mesa; consenso 19:41 Zumbi>Abrigo>Fuga. Seeds novas
+107850000 n100x2=200eps 2mundos 110,8eps/min falso0 fisica humano140/zumbi143
+taco12x42 dt1/60: humano quarto real 2-3 portas, 3 zumbis, movel56 barra
+porta-alvo em t=1s. base sem replan 0/100 med60s; replan outra porta+BFS
+moveis/barricada 97/100 med15,4s. Gate>=90 PASSA. Deteccao LOS/<160, BFS ate
+humano detectado, ultima posicao/entrada sem ver. Falhas: 3/100 replan;
+anti-empilhar travado nao resolvido (base dist min med0,1px sobreposto);
+humano parado, 1 porta atacar barricada nao testado. Pacote
+PACOTE_MESA_ETAPA83.txt codigo neural/etapa83_zumbi_replan/ print/video et83
+azul/branco raio20. Nada promovido/integrado sem Joao; g4/B0 congelados v44
+nao religado. Proximo abrigo fisico 1 porta quarto3/6/8 ou zumbi ataca
+barricada 1 porta, mesa decide sem bloquear.

@@ -1,0 +1,62 @@
+{
+ "gate": "A>=90/100 alcanca; B>=90/100 replaneja e alcanca; C>=90/100 entrada e 0 cruza; D reportar nao-onisciente",
+ "deteccao": "LOS+dist<=768px OU dist<=384px audicao; senao patrulha/ultima posicao",
+ "barricada": "movel na celula da porta t=1s, impassavel; fechada DEVE impedir (C)",
+ "fisica": "humano140 zumbi143 dt1/60 tile64 mapa JSON2018 35x57",
+ "seeds": "107840000+i pareadas A/B",
+ "mundos": 2,
+ "bench_eps_min": {
+  "1": 582.2,
+  "2": 804.1,
+  "4": 771.6
+ },
+ "eps_min": 982.0,
+ "velocidade_x": 472.0,
+ "falso_sucesso": 0,
+ "result": {
+  "A": {
+   "n": 100,
+   "spawn_fail": 0,
+   "alcancou_humano": 100,
+   "chegou_entrada": 0,
+   "detectou": 100,
+   "cruzou_barricada": 0,
+   "violacoes_parede_barricada": 0,
+   "replans_med": 11,
+   "tempo_med_alcance": 5.3
+  },
+  "B": {
+   "n": 100,
+   "spawn_fail": 0,
+   "alcancou_humano": 100,
+   "chegou_entrada": 25,
+   "detectou": 100,
+   "cruzou_barricada": 0,
+   "violacoes_parede_barricada": 0,
+   "replans_med": 42,
+   "tempo_med_alcance": 20.6
+  },
+  "C": {
+   "n": 100,
+   "spawn_fail": 0,
+   "alcancou_humano": 0,
+   "chegou_entrada": 100,
+   "detectou": 100,
+   "cruzou_barricada": 0,
+   "violacoes_parede_barricada": 0,
+   "replans_med": 14,
+   "tempo_med_alcance": null
+  },
+  "D": {
+   "n": 100,
+   "spawn_fail": 0,
+   "alcancou_humano": 10,
+   "chegou_entrada": 0,
+   "detectou": 12,
+   "cruzou_barricada": 0,
+   "violacoes_parede_barricada": 0,
+   "replans_med": 60,
+   "tempo_med_alcance": 19.7
+  }
+ }
+}
