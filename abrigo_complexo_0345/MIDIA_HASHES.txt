@@ -1,0 +1,2 @@
+5d3aa9071766fad9c34decafc9be64c8c1ac33ca9ae468de928ea27f8c1451c9  relatorios/print_etapa89_q8_centro.png
+9097aebe8b9f33299dcf99c8aceaf2a22bce0825d2da2a73baa685892ad6e568  relatorios/video_etapa89_q8_centro.mp4

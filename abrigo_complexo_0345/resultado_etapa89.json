@@ -1,0 +1,34 @@
+{
+ "gate": "montar disp<=28 em118s prep>=70/100 E montou+segurou60s>=50/100 falso0",
+ "gate_ok": true,
+ "seeds": "107890000+i",
+ "mundos": 2,
+ "eps_min": 34.8,
+ "fisica": "JSON2018 igual ET86 pymunk; LACUNA density/damping movel density1 damping1",
+ "cenario": "quartos3/6/8 movel real dentro->porta 4humanos programado q8 waypoint centro+ fase final 2 empurram, segurar sem apoio vs3zumbis",
+ "result": {
+  "montou": 100,
+  "montou_e_segurou": 100,
+  "n": 100,
+  "t_montar_med": 47.0,
+  "disp_montar_med": 11.8,
+  "por_quarto": {
+   "3": {
+    "montou": 23,
+    "segurou": 23,
+    "n": 23
+   },
+   "6": {
+    "montou": 41,
+    "segurou": 41,
+    "n": 41
+   },
+   "8": {
+    "montou": 36,
+    "segurou": 36,
+    "n": 36
+   }
+  }
+ },
+ "falso": 0
+}

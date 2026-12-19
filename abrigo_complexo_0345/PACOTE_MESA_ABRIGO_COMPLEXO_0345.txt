@@ -1,0 +1,47 @@
+MESA URGENTE 2026-12-19 03:45 - Joao jogou build principal e aprovou:
+zumbis PERFEITOS (nao mexer), ele sobreviveu, mas foi o UNICO sobrevivente
+e ninguem montou abrigo mais complexo. Sem graca. Humanos muito falhos
+construindo abrigos. Pedir ajuda: programar inteligencia de abrigo complexo
+OU ideia de treinamento IA na fisica original. Rodar mesa, circular, consenso,
+e BOTAR ALGO EM ACAO ja (nao so votar).
+
+CONTEXTO COMPLETO:
+- Build: 30 humanos (Joao+29 NPC), preparo118s surto110s, skins originais,
+  taco 12x42 com fisica empurra movel atravessa parede, zumbi A* aprovado.
+- Build abrigo: selou so 2/6 portas centro (meta >=4/6), NPC barata tonta
+  em parte, Joao unico sobrevivente.
+- Fisica original SEMPRE (ordem Joao 00:44): nunca alterar fisica/timestep/
+  massa/colisao p/ treinar; acelerar so mundos paralelos. Boneco original
+  no jogo, bolinha so treino isolado. Sucesso = movel centro porta disp<=22-28.
+- Cerebro unico: todos iguais, sem especialistas/empregos fixos; lease
+  temporario ok. Defesa limpa exemplos Joao: cama/movel na porta + apoios
+  atras + humano segurando corpo+taco, espaco p/ mover, nao monte sem sentido.
+- Treino fisica original (pymunk, lacuna density/damping movel):
+  ET86 apoio+4 humanos segurando: segura 86/100; sem apoio rompe 100/100.
+  ET87 montar 29/100. ET88 montar 61/100 (q3 32/32 q6 29/29 q8 0/39).
+  ET89 montar+segurar 100/100 (q3 23/23 q6 41/41 q8 36/36, t_med47s,
+  disp_med11,8, 4 humanos programado, movel de dentro, sem apoio).
+  Ou seja: selar 1 porta com movel de dentro RESOLVIDO no treino; nao
+  transferiu p/ build (2/6) e abrigo COMPLEXO nao existe.
+- Quartos 1 porta: q3 tem 4 moveis dentro; q6 e q8 so 1 movel dentro ->
+  apoio tem que vir de FORA antes de selar, ou trocar de quarto.
+- ET90 piloto apoio complexo (hoje, 6 eps): 4 trazem apoio de fora +
+  4 selam + apoio atras + segurar = 0/6 complexo, apoio nunca chegou
+  (movel de fora preso em outro quarto/sem caminho empurravel, empurrao
+  generico sem navegacao de movel), e a fase apoio quebrou a montagem
+  (2/6 montou). Diagnostico: falta navegacao de MOVEL (pathfinding com
+  largura do movel+empurradores), escolha de movel alcancavel, ordem
+  das fases e nao bloquear a porta.
+
+PERGUNTAS (voto numerico + codigo/ideia concreta, nao generico):
+1) Como programar abrigo complexo: escolher quarto (1 vs 2-3 portas),
+   lease equipe, trazer movel de fora (navegacao de movel), ordem
+   apoio-antes-de-selar, realinhar, segurar, evacuar doente?
+2) Ou treinamento IA na fisica original: estado/acao/recompensa, como
+   nao decorar posicao, gate numerico e custo (mundos/eps-min)?
+3) Por que ET89 100/100 nao transferiu p/ build 2/6? O que portar
+   primeiro: controlador ET89 literal, alocacao 30 humanos, ou outra?
+4) Gate abrigo complexo na build: ex >=4/6 portas centro<=22 em118s,
+   apoio atras em >=X, sobreviventes NPC >=Y no fim do surto. Qual?
+Responder curto, com 1 ideia implementavel cada. Consenso fecha na janela,
+quem nao responder fica pra proxima, execucao nao espera mesa.
