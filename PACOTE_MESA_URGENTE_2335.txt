@@ -1,0 +1,26 @@
+MESA URGENTE 2026-12-18 23:35 - Joao testou build principal e rejeitou:
+"zumbis nao veem paredes como obstaculos, ficam fora andando em linha reta
+em direcao ao humano protegido em vez de tentar entrar pela barricada.
+ninguem constroi abrigos, ficam igual barata tonta. mesa agora."
+Print: print_mesa_urgente_2335_zumbi_parede_npc.png (diagrama do erro).
+Estado honesto: et83 grid zumbi replan 97/100 e et84 abrigo 1 porta 112/150
+passaram isolados, mas NAO transferiram pra build jogavel (30 humanos,
+fisica completa) - teste do Joao manda. Conserto da build roda em paralelo,
+mesa nao bloqueia.
+
+VOTAR CURTO (ideia + gate, circular entre todos):
+1) ZUMBI: seguir waypoints A* de verdade (parede=obstaculo no grid),
+so mirar humano com linha de visao livre; sem LOS mirar proximo waypoint
+do caminho ate porta/barricada do quarto ocupado; ao chegar, atacar/
+empurrar barricada sem desistir; replan se barricada abrir/mudar.
+Gate proposto: n100, >=95 chegam a barricada pela porta (nao reto na
+parede), 0 presos andando contra parede >3s, falso0.
+2) NPC ABRIGO: maquina de estados visivel sem barata tonta: escolher
+quarto (lease anti-empilhar) -> ir atras do movel -> empurrar ate centro
+da porta (<=22px) -> apoio atras -> segurar corpo+taco -> fugir se
+doente/sem abrigo. Sem loop: sem progresso 2s = realinhar/trocar movel.
+Gate proposto: partida completa 30 humanos, >=4/6 portas seladas no
+centro ate fim do preparo 118s, 0 NPC em loop >5s, falso0.
+3) Ordem: consertar zumbi waypoint e NPC abrigo juntos na build, ou um
+primeiro? Qual gate reprova a build mesmo se o outro passar?
+Responder com voto numerico e 1 ideia concreta de implementacao cada.
