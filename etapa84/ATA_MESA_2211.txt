@@ -1,0 +1,53 @@
+1 Zumbi>Abrigo>Fuga. Seeds novas
+107850000 n100x2=200eps 2mundos 110,8eps/min falso0 fisica humano140/zumbi143
+taco12x42 dt1/60: humano quarto real 2-3 portas, 3 zumbis, movel56 barra
+porta-alvo em t=1s. base sem replan 0/100 med60s; replan outra porta+BFS
+moveis/barricada 97/100 med15,4s. Gate>=90 PASSA. Deteccao LOS/<160, BFS ate
+humano detectado, ultima posicao/entrada sem ver. Falhas: 3/100 replan;
+anti-empilhar travado nao resolvido (base dist min med0,1px sobreposto);
+humano parado, 1 porta atacar barricada nao testado. Pacote
+PACOTE_MESA_ETAPA83.txt codigo neural/etapa83_zumbi_replan/ print/video et83
+azul/branco raio20. Nada promovido/integrado sem Joao; g4/B0 congelados v44
+nao religado. Proximo abrigo fisico 1 porta quarto3/6/8 ou zumbi ataca
+barricada 1 porta, mesa decide sem bloquear.
+BACKUP GITHUB et83: push-files SUBIU commit 1facaf7cc282289d0ff8b38ef8792649e079e27e (v3rm3c1d4/braains-backup main, etapa83/, midia so hashes). https://github.com/v3rm3c1d4/braains-backup/commit/1facaf7cc282289d0ff8b38ef8792649e079e27e
+ET83 (paralelo a rodada 21:11): fisico 3 zumbis barricada dinamica base sem replan 0/100, replan 97/100 med15,4s gate>=90 PASSA falso0, 2 mundos 110,8eps/min; complemento grid A aberta100/100 B barricada+desvio100/100 med20,6 C total entrada100 humano0 cruzou0 D 88/100 nunca detectou, 982eps/min. Anti-empilhar nao resolvido no travado. Pacote PACOTE_MESA_ETAPA83.txt print/video et83.
+BACKUP GITHUB et83+ata21:11: push-files SUBIU commit fadc6eeddf0cb32b951e5953cf69206f43701d4b https://github.com/v3rm3c1d4/braains-backup/commit/fadc6eeddf0cb32b951e5953cf69206f43701d4b (midia so hashes).
+Proximo consenso: auditar ET83 (3/4) e, passando, abrigo fisico 1 porta quartos 3/6/8; nada promovido/integrado.
+
+CHECAGEM ET84 (2026-12-18 ~22:17-22:28, treino paralelo a mesa, sem esperar voto)
+Consenso mesa 21:11: ET83 replan 97/100 gate>=90/95 PASSA -> abrigo fisico 1 porta
+quartos reais 3/6/8. Gate ANTES: selar>=65% (mediana mesa) n150 (50/quarto)
+falso0 centro<=22 tempo<=60s. Fisica JSON35x57 tile64 humano140 raio20 taco12x42
+dt1/60, movel real de dentro (q3 58x58 porta8,21; q6 56x56 porta23,14; q8 56x56
+porta14,14) deslizante sem rotacao, spawn aleatorio + jitter movel +-20, seeds
+novas 107870000+idx*100+i, 2 mundos 179,9eps/min.
+RESULTADO: selou 112/150=74,7% GATE PASSA falso0; q3 36/50 med4,5s, q6 38/50
+med2,0s, q8 38/50 med3,3s; disp/centro med selados 20,8px (limiar22). Sensibilidade
+centro<=10 mesmas seeds: tambem 112/150 disp med8,8px — sucesso e no centro,
+38 falhas longe (disp63-127, nao engrena empurrao). Sem apoio 2o movel, sem
+assalto zumbi, sem rotacao, 7/10 e multi-porta fora; controlador ajustado em
+piloto 5 seeds/quarto. Pacote PACOTE_MESA_ETAPA84.txt, print/video et84 q3 acao
+visivel (bot contorna e empurra movel 425->530 x, frames inicio/meio/fim
+diferentes), codigo neural/etapa84_abrigo_quartos368/. Nada promovido/integrado
+sem Joao; g4/B0 congelados, v44 nao religado.
+
+CHECAGEM ET84 (cron 10min, 2026-12-18 22:16) — ABRIGO 1 PORTA 112/150 GATE PASSA
+Episodio novo sem esperar mesa; consenso 21:11 pos-ET83 abrigo 3/6/8. Gate antes
+selar>=65% n150 falso0 centro<=22: 112/150 (74,7%) q3 36/50 q6 38/50 q8 38/50,
+disp med ~21px (vies no limite), 2 mundos 179,9eps/min. Votos 80/cama81 nao
+atingidos. Replicacao independente etapa84_abrigo_1porta seeds107860000: base
+67/100 novo 67/100 falso0 279eps/min. Movel56/58 nao fecha vao64, sem apoio 2o
+movel, sem assalto zumbi, sem rotacao, controlador programado. Pacote
+PACOTE_MESA_ETAPA84.txt print/video et84 azul/branco raio20 acao visivel.
+Proximo: apoio atras + zumbi assalta barricada 1 porta + corrigir disp21; depois
+2-3 portas equipe. Nada promovido/integrado sem Joao; g4/B0 congelados v44 off.
+
+RODADA MESA 2026-12-18 22:11-22:28 (cron cobranca, teto15min, treino ET84 em paralelo)
+Enviado print+video et83: Gemini print+video, Qwen print+video (reset21:54 ok), DeepSeek so print (MP4 nao suportado), Perplexity so texto (upload esgotado). ChatGPT150(11) FALHOU: link abriu sem acesso na conta atual (joao victor Free), login Google aguardando usuario, encerrado p/ nao estourar teto — proxima rodada resolver conta. Claude out of free ate23:20, Kimi cota renova19/12, nao enviados. Responderam 4/7, circulacao+voto final 4/4.
+Gemini: ET83 aprovado c/ ressalvas (anti-empilhar, humano parado); proxima ataca barricada 1 porta, rejeita integracao paralelo; gate ataque zumbi>=85/100 med<=18 teto30 morte<70 + telemetria defesa rompida<=20; anti cerco+separacao radial sem jitter; ET84 selar>=65 disp<=5 centro<=22 morte<30; fila Z>A>Fuga v5>=35.
+DeepSeek: aprovado c/ ressalva forte (D 12/100 detectou = gate deteccao0 nao passa, alegacao dele); ataca+integracao paralelo; gate ataque defesa como gate rompida<=20 med romper>=30 humano<=20 morte rompida>40/med<15, zumbi>=90 so sanity; anti separacao+jitter+-8+cerco; ET84 cama>=81 ambos>=58 segura>=cama-3 disp<=5; fila Z>A>Ataca>Integracao>Fuga>=50.
+Perplexity: aprovado condicional; integracao+ataque paralelo (integracao frente, ordem Joao); gate dual zumbi>=90 med<=30 + defesa rompida<=20 humano vivo>=80; anti cerco+separacao sem jitter; ET84 selar>=60 centro<=22; deteccao indevida<=5/100 sem LOS.
+Qwen: aprovado; ataca 1 porta primeiro; gate zumbi rompe>=85/100 med<=20; anti slots cerco sem jitter; ET84 65/50 selar + segura4>=40/50.
+CONSENSO 4/4: ET83 aprovado/auditado c/ ressalvas (anti-empilhar travado + humano parado; DeepSeek/Perplexity somam deteccao D); anti-empilhar cerco/slots+separacao 3/4 sem jitter (DeepSeek dissente jitter); gate ataque DUAL zumbi rompe E defesa segura; fuga v5 por ultimo. DIVERGENCIAS: ataca primeiro (Gemini/Qwen) x ataca+integracao paralelo (DeepSeek/Perplexity); gate ataque 85/med18-20 x 90/med30 x defesa-gate; ET84 65 x 60 x 81/58 (ET84 rodou 112/150=74,7% passa 65/60, nao 81). Nada promovido/integrado vs v43 43/125.
+Proximo: ET85 zumbi ataca barricada 1 porta + apoio atras (gate dual) e integracao jogavel em paralelo; ChatGPT conta resolver proxima.

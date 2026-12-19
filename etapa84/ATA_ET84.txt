@@ -1,0 +1,16 @@
+assalto zumbi, sem rotacao, 7/10 e multi-porta fora; controlador ajustado em
+piloto 5 seeds/quarto. Pacote PACOTE_MESA_ETAPA84.txt, print/video et84 q3 acao
+visivel (bot contorna e empurra movel 425->530 x, frames inicio/meio/fim
+diferentes), codigo neural/etapa84_abrigo_quartos368/. Nada promovido/integrado
+sem Joao; g4/B0 congelados, v44 nao religado.
+
+CHECAGEM ET84 (cron 10min, 2026-12-18 22:16) — ABRIGO 1 PORTA 112/150 GATE PASSA
+Episodio novo sem esperar mesa; consenso 21:11 pos-ET83 abrigo 3/6/8. Gate antes
+selar>=65% n150 falso0 centro<=22: 112/150 (74,7%) q3 36/50 q6 38/50 q8 38/50,
+disp med ~21px (vies no limite), 2 mundos 179,9eps/min. Votos 80/cama81 nao
+atingidos. Replicacao independente etapa84_abrigo_1porta seeds107860000: base
+67/100 novo 67/100 falso0 279eps/min. Movel56/58 nao fecha vao64, sem apoio 2o
+movel, sem assalto zumbi, sem rotacao, controlador programado. Pacote
+PACOTE_MESA_ETAPA84.txt print/video et84 azul/branco raio20 acao visivel.
+Proximo: apoio atras + zumbi assalta barricada 1 porta + corrigir disp21; depois
+2-3 portas equipe. Nada promovido/integrado sem Joao; g4/B0 congelados v44 off.

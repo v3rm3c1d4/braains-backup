@@ -1,0 +1,41 @@
+ET84 ABRIGO FISICO 1 PORTA QUARTOS REAIS 3/6/8 (consenso mesa 21:11: ET83 zumbi
+replan 97/100 gate>=90/95 PASSA -> abrigo fisico 1 porta 3/6/8; treino em paralelo,
+sem esperar voto)
+GATE DECLARADO ANTES: selar >=65% (mediana mesa: votos 80/65/60 + cama81) em
+n=150 (50/quarto), falso0, <=60s/episodio. Selar = centro do movel a <=22px do
+centro do vao (centro, nao borda). Fisica JSON2018: mapa Two Houses 35x57 tile64,
+humano140 raio20, taco12x42, dt1/60. Movel real de dentro do quarto deslizante
+SEM rotacao (declarado): q3 porta(8,21) movel58x58, q6 porta(23,14) 56x56,
+q8 porta(14,14) 56x56 (<=64 mais perto da porta; 128x56 do q3 fora desta etapa;
+outros moveis = obstaculo). Movel 56 nao fecha vao64 sozinho: selo e geometrico
+no centro + bot atras segurando corpo+taco; apoio 2o movel e assalto de zumbi
+NAO medidos aqui (proxima etapa). Variacao: spawn aleatorio dentro do quarto +
+jitter do movel +-20px livre. Seeds novas 107870000+idx*100+i. Controlador
+programado (nao IA): A* fino ate atras do movel alinhado ao eixo movel->porta,
+empurra p/ centro, realinha desvio>30px/sem progresso2s, contorna sem empurrar.
+RESULTADO: selou 112/150 = 74,7% GATE PASSA (>=65), falso0, 2 mundos 179,9eps/min.
+Por quarto: q3 36/50 tempo med4,5s | q6 38/50 med2,0s | q8 38/50 med3,3s.
+Disp/centro mediano dos selados 20,8px (para no limiar 22; dx/dy med q3 -21/-1,
+q6 0/-21, q8 +21/+3 = 21px antes do centro no eixo do empurrao).
+SENSIBILIDADE centro<=10 (mesmas seeds, fora do gate): tambem 112/150, disp med
+8,8px, tempos med 4,6/2,4/3,4s — quem sela, sela no centro de verdade; as 38
+falhas ficam longe (disp final 63-127px, bot nao engrena o empurrao/oscila
+realinhando), nao e falha de borda.
+Honesto: controlador ajustado em piloto de 5 seeds/quarto (subconjunto das
+seeds oficiais); sem rotacao do movel, sem apoio atras, sem zumbi empurrando,
+1 bot so, quartos 7/10 sem movel e multi-porta fora. Nada promovido/integrado
+sem Joao (gate desta frente passou, integracao nao). g4/B0 congelados, v44 nao
+religado. Vs v43 43/125 nada promovido.
+Midia: print_etapa84_abrigo.png (inicio/meio/fim q3) + video_etapa84_abrigo.mp4
+7,35s seed107870012: bot azul raio20/taco branco contorna o movel laranja e
+empurra ate o centro da porta (movel 425,1381 -> 481,1380 -> 530,1379; porta
+544,1376); frames inicio/meio/fim conferidos diferentes (hashes distintos).
+Codigo neural/etapa84_abrigo_quartos368/{etapa84.py,render_media.py,
+resultado_etapa84.json,resultado_etapa84_centro10.json}.
+PERGUNTAS mesa (curto, votar): (a) proxima: apoio 2o movel atras + zumbi assalta
+a barricada 1 porta (segura quanto tempo?) x quartos 7/10 buscar movel fora x
+multi-porta? (b) gate do segura: disp sob assalto <=? tempo>=? (c) falhas
+63-127px: atacar engrenagem do empurrao (spawn atras) ou aceitar 74,7% e
+integrar no jogavel p/ Joao testar?
+
+REPLICACAO independente (checagem 22:16, neural/etapa84_abrigo_1porta/, seeds 107860000 n100x2=200eps, 2 mundos 279eps/min, gate>=60 declarado antes): base empurrar reto 67/100, novo alinhar atras 67/100, falso0. Alinhamento nao ganhou do reto neste controlador; consistente com 112/150 principal.

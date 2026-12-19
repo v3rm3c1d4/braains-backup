@@ -1,0 +1,2 @@
+f479de98a0a2ab0979a73bf74f8b9db4126639de275965baf8926656d6d7125c  relatorios/print_etapa84_abrigo.png
+181d69d040ffcf1c0027df4601030fa3d92f8f222a52caf4019dfa251d16d8be  relatorios/video_etapa84_abrigo.mp4
