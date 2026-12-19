@@ -1,0 +1,16 @@
+ET91 ABRIGO COMPLEXO APOIO PARALELO (cron 10min 2026-12-19 03:56, ordem Joao 03:45 abrigo complexo; mesa nao bloqueou)
+GATE ANTES: complexo montou disp<=28 + apoio atras disp<=28 + segurou60s vs3zumbis >=50/100 prep118 falso0.
+Piloto 12 eps seeds107910000+i 2 mundos 12,3 eps/min (gate n100 NAO rodado: piloto reprovou, nao gastar).
+FISICA JSON2018 igual ET86-89 pymunk humano140 zumbi143 taco12x42 dt1/60; LACUNA density/damping movel density1/1. Controlador PROGRAMADO.
+Mudanca vs ET90 (0/6, apoio sequencial quebrava montagem 2/6): 4 selam ET89 + 2 apoio; apoio dentro (q3) espera selar, apoio fora perto (q8, 144px) entra antes p/ staging lateral curto, apoio fora longe (q6, 361px outro quarto) nao tenta. Taco apoio atravessa parede (faltava filtro no ET90).
+RESULTADO PILOTO: montou 6/12, montou+segurou 6/12, apoio_ok 0/12, complexo 0/12.
+Por quarto: q6 montou+segurou 6/6 (apoio fora longe nao chegou); q3 0/2; q8 0/4.
+DIAGNOSTICO com prova:
+- q3: ET89 puro mesma seed montou 100s+segurou; com 2 humanos apoio parados dentro, montagem quebra (disp145-312). Corpos extras na rota larga q3 atrapalham. E selar q3 ja leva ~100s dos 118s: apoio depois nao cabe sem acelerar q3.
+- q8: apoio chega na porta (896,924; porta 928,928) e trava: empurradores presos no canto da parede (876,987/1027), sem navegacao de humano ate atras do movel. Apoio na porta bloqueia selo (bar disp120,8).
+- q6: selo ok 30,7s, apoio a 361px em outro quarto sem navegacao de movel: apoio_disp ~380-415.
+PROXIMO (mesa vota, treino nao espera): (a) mesma equipe de 4 sela e depois busca apoio dentro (sem corpos extras), acelerar q3 p/ caber 118s; (b) navegacao de humano+movel (flow) p/ empurradores atras do apoio na porta q8; (c) escolher quarto com 2+ moveis dentro (q3) p/ complexo e q6/q8 so selo+segurar, ou trazer apoio de fora com pathfinding de movel.
+Nada promovido/integrado sem gate+Joao; zumbis aprovados nao mexer; g4/B0 congelados v44 off.
+Midia print_etapa91_apoio_paralelo.png sha256 599272ac3f197793c58848ba5505ec92e0301879a3598bc061af3b6fe8298575
+video_etapa91_apoio_paralelo.mp4 sha256 4b2a70c33566b893631dd683584666b465f16419f3267395cfa09d22afb14342 (acao q6 montar+segurar, roxo=apoio fora longe)
+Codigo neural/etapa91_apoio_paralelo/etapa91.py (venv .venv-treino pymunk7.4 criado nesta checagem)
