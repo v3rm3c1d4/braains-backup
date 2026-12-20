@@ -1,0 +1,17 @@
+MESA BRAAINS — ORDEM NOVA DO JOAO 2026-12-19 12:08 (autoridade final)
+Literal: "legal mas passa pra mesa que eu não quero vícios ruins. eu quero que eles também descubram abrigos usem caixas grandes e montem abrigos que não precisam ficar segurando com o corpo. o que eu quero é que levem mais obgetos para dentro do abrigo e montem uma barricada forte e um penetrante passe pra mesa"
+Interpretacao: nada de vicio ruim/estrategia manjada; bots descobrirem abrigos variados, usar caixas grandes, abrigo que NAO precise segurar com corpo, levar MAIS objetos pra dentro, barricada forte/impenetravel.
+
+CONTEXTO ATUAL (sistema original Planck.js literal da build jogavel, proibido pymunk, zumbi aprovado perfeito NAO mexer, backups GitHub pausados, treino 10min nao bloqueia):
+- Sobrevivencia provada mas rara: seed8 H8, seed48 H7, seed112 H9, seed155 H15/30 fim surto 2 portas seladas horda8. Confirmacoes zeram: maioria H0, gameover ~125-150s.
+- Video/print melhor: relatorios/video_check_1136_seed155_15vivos.mp4 + print_check_1136_seed155_final.png (sprites originais girando, taco preso, mapa limpo, horda fora).
+- Gate atual longe: >=4/6 portas centro err<=22 estavel, sobreviventes >=10/30 maioria seeds. Centro t110 tipico 1-7/96.
+- Ja existe: horda 3->5->8 cap8 clone zumbi, incentivo aleatorio cama/pilha/apoio/segurar/fugir, pontos movel dentro (uma vez/obj, anti-farm), empurrao suave perto porta, matching movel-porta, stage plug+lock, revelar doente fora, segurar corpo+taco.
+- Problema p/ Joao: segurar com corpo virou vicio; quer barricada que segura sozinha (caixa grande + objetos atras/apoios/pilha limpa alinhada, sem monte sem sentido nem quarto lotado sem movimento), descoberta de abrigos variados (sem decorar posicao/estrategia unica), mais objetos levados pra dentro antes do surto.
+
+PEDIDO A CADA AGENTE (responder curto e concreto):
+1) Sua ideia implementavel HOJE na build Planck (codigo/algoritmo, nao teoria vaga): como descobrir abrigo, escolher/usar caixa grande, trazer mais objetos, montar barricada impenetravel sem corpo segurando.
+2) Como evitar vicio ruim: diversidade/novelty/MAP-Elites/aleatoriedade sem especialista fixo, cerebro unico igual pra todos.
+3) Gate numerico binario p/ promover (seeds novas, sobreviventes, portas, objetos dentro, tempo sem corpo encostado na barricada, falso sucesso 0) e criterio de morte da ideia.
+4) Risco/cheese principal e como medir.
+Depois: circulacao de todas ideias p/ todos, voto/consenso com quem responder (teto rodada, nao bloquear treino), divergencias registradas. Execucao no mesmo ciclo mesa->execucao.
