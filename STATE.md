@@ -1,4 +1,4 @@
-# STATE — Braains.io (atualizado 2026-12-20 14:16 -03)
+# STATE — Braains.io (atualizado 2026-12-20 15:16 -03)
 
 ## Backup RETOMADO
 - Joao ordenou 2026-12-20 14:16 retomar backups (substitui pausa de 19/12 05:52): "Vai fazendo backup, caralho."
@@ -9,14 +9,14 @@
 - Sistema ORIGINAL: Planck.js + index.html literal headless (ET94). PROIBIDO pymunk/Chipmunk/cinemático (ET86–93 aposentados como prova em 19/12).
 - 16 mundos node harness em paralelo (2 fluxos), fila de lotes cont*, run.sh pula FINAL já fechado.
 - Persistência: systemd braains-treino-fila + braains-treino-waiter (HOME=/home/hatch); setsid/nohup morre ao fim do exec. VM reinicia várias vezes ao dia e mata tudo; ciclo de 10 min relança.
-- Fila enfileirada até cont2244 (seeds2244-2267) em 20/12 14:06; estender antes de esvaziar.
-- Progresso 20/12 14:06: cont1044 92/96, cont1068 49/96. cont1020 fechou 96/96 (enfiar seed1032 H9, missaoMoveis seed1033 H7).
+- Fila enfileirada até cont2364 (seeds2364-2387) em 20/12 15:16; estender antes de esvaziar.
+- Progresso 20/12 15:16: cont1116 95/96 (único suave2 seed1132 H8), cont1140 69/96 (NOVOS aimLat13push seed1146 H1 e seed1163 H9 seladas1 centro1). Treino vivo 16 mundos Planck original pós-restart VM. Vídeo seed1069 H15 PRONTO (ver Recordes). Push 14:26 não landou (head 57cceb9); novo push 15:16.
 - Sobrevivência segue EXCEÇÃO RARA (~1–3 partidas com sobrevivente por 24 por braço); nenhum braço venceu; nada promovido/integrado na build canônica.
 
 ## Recordes (15 vivos, empate x3)
 - seed155 H15 (19/12) — vídeo relatorios/video_check_1136_seed155_15vivos.mp4 sha256 bc11f4b20b5db293218e87f99ef8c9768c8edc9cdca21d4708a2b9506d73849a
 - seed865 enfiar H15 (20/12 02:36, 2 seladas 1 centro) — vídeo relatorios/video_check_0236_seed865_enfiar_15vivos.mp4 sha256 f8c0d0dd10fb834bffa13fcfee40223ba5f87e381d5519cc4b8da4188baf0301
-- seed1069 aimLat13push H15 (20/12 ~13:56, 2 seladas 2 NO CENTRO err4px, 8+7 humanos) — replay em gravação em 20/12 14:06.
+- seed1069 aimLat13push H15 (20/12 ~13:56, 2 seladas 2 NO CENTRO err4px, 8+7 humanos) — vídeo relatorios/video_check_seed1069_aimlat_15vivos.mp4 sha256 923d4ca5bb3ef5607fca2df8601b96a6db663934425717aca00e5f921f61e389 (prints meio/final).
 - Replay 300 players (20/12): 30 partidas, 0 sobreviventes, melhor seed10 último humano até t151s; vídeo relatorios/video_replay300_seed10_0vivos.mp4 sha256 7c95f41cfcc56ad852f5749df7b24303cdde36a8d203cef2090ce8210dc51522. Joao mandou voltar treino normal 20/12 07:40.
 
 ## Regras vigentes (Joao)
