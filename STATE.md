@@ -253,3 +253,36 @@
 - Sobreviventes brutos cont2892 ate aqui 3/67 (seed2900 H7 sel1, 2907 H1 sel0, 2914 H3 sel1). Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 P4 max=0 nos dois lotes: diversidade/defesa complexa variada nao provada.
 - Mesa 17:43-17:59 A varredura executada 18:12 GATE FAIL entregue10/16; modulo1 validador PASS16/16 seeds216-231. Nada promovido/integrado.
 - Backup: sem pendencia de aprovacao (push 17:59 nao consta mais), ultimo landado a1ef32616bc36e94ece3f9fc4de6f12123c70421; push STATE+log neste ciclo. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 18:36 mesa-cobranca
+- Treino Planck original VIVO 12 node harness cont2940+cont2964; fila cont2988+cont3012, cont3036+cont3060 criados. Sem pymunk, zumbi intacto, nada promovido/integrado.
+- Mesa 18:20-18:25 A 4/4; contatoP4 18:34 GATE FAIL+KILL entregue8/16, P4 1/3, contato util14/16, falso0. Proxima mesa ~18:40 circula contatoP4.
+- Backup push pendente aprovacao Joao desde 18:23-03, nao duplicado. Sem progressao maior.
+
+## Ciclo 2026-12-21 18:56 treino-sempre (checagem 19:01-03)
+- Treino VIVO 12 node harness Planck original cont2940 81/96 + cont2964 77/96 FINAL, fila_waiter vivo, fila cont2988/3012/3036/3060 preparada e cont3132+cont3156 criados neste ciclo (seeds3100-3123 puladas, ja usadas cont3100). Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~650MB, nao adicionar mundos.
+- Sobreviventes brutos novos: cont2940 seed2953 H9 sel1, cont2964 seed2984 H4 sel1. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 soma P4=0 nos dois lotes: diversidade/defesa complexa variada nao provada.
+- Mesa 18:39-18:51 D (anti-trava P4 + angular P1, seeds400-415) em execucao isolada: moduloD smoke1000 P1 grande ENTREGUE meritHuman, smoke1003 P4 fallback FAIL sem contato util; gate ainda nao rodou/fechou, nada promovido/integrado.
+- CORRECAO Joao 19:00: rejeitou video varreduraA seed124/P5 por fisica bugada (movel voando ao encostar); sempre fisica original inclusive bot programado/video, checklist inclui movel nao voar, teste isolado com posicao controlada/snapshot nao se vende como partida/fisica original sem auditoria contra index.html literal + JSON2018. Auditoria fisica em andamento por agente paralelo (check_20261221_fisica_original_audit).
+- Backup: sem aprovacao pendente 19:01; push STATE+log neste ciclo se conector responder sem travar. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 19:11 mesa-cobranca
+- Treino VIVO 12 node harness Planck original cont3012 15/96 FINAL + cauda cont2964; fila cont3036/3060/3132/3156. Sem pymunk, zumbi intacto, nada promovido/integrado.
+- moduloD 19:09 GATE FAIL entregue11/16 (P1 3/3, P4 so posicao facil, P2/P6 2/5 regressao, mortes5/16, merito11/11 falso0). Mesa nova lancada 19:11 teto12min (A anti-regressao P2/P6, B P4 dificil, C pausar ate auditoria fisica literal, D ideia), print seed124 declarado rejeitado por Joao 19:00, auditoria redo_literal rodando.
+- Backup: push pendente aprovacao Joao desde 19:04-03, nao duplicado/cobrado; stage atualizado. Sem progressao maior.
+- Mesa 19:12-19:23 C 3/4 (DeepSeek A divergente; Qwen/Claude/Kimi/Grok sem voto): pausar modulos ate auditoria literal PASS, depois seeds500-515 gate entregue>=12/16 P1 3/3 P2/P6>=4/5 cada mortes<=2 explosao0 voando0. Auditoria redo_literal rodando, treino vivo, backup pendente 19:04 nao duplicado.
+
+## Ciclo 2026-12-21 19:26 mesa-cobranca
+- Treino VIVO 12 node harness Planck original cont2988 33/96 + cont3012 45/96 FINAL; fila_waiter vivo, fila cont3036/3060/3132/3156 armada. Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~439MB, nao adicionar mundos.
+- Mesa 19:12-19:23 C 3/4 ja registrada: modulos pausados ate auditoria literal PASS; auditoria redo_literal record2 ainda rodando (sem resultado novo), nenhum modulo novo lancado neste ciclo conforme consenso.
+- Backup: push pendente aprovacao Joao desde 19:04-03 (connector-attempt-c47644db), nao duplicado/cobrado conforme ordem 18:21; stage atualizado. Sem progressao maior.
+
+## Fechamento ciclo 18:56 em 2026-12-21 20:14-03 (pos-restart)
+- Restart VM ~20:12 matou treino; RELANCADO 12 node harness Planck cont3036+cont3060, fila cont3132+cont3156, literal_v2 relancado por ciclo paralelo. Sem pymunk, nada promovido/integrado.
+- Desde a checagem 19:01: moduloD GATE FAIL 11/16, auditoria fisica literal centradas0 GATE FAIL (varreduraA aposentado como prova), mesa empate 2-2 v2 segue sem alteracao.
+- Backup push do ciclo nao landou (head f616ddfc215d9d99fbfab90c5a17c2af5007cbb7), sem pendencia na checagem, nao repetido neste fechamento p/ nao travar/cobrar aprovacao; stage atualizado. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 20:06 treino-sempre (checagem 20:15-03)
+- Restart VM ~20:12 derrubou tudo; relancamento anterior morreu de novo: as 20:15 so literal_v2 vivo, treino principal parado (logs cont3036/3060 truncados sem FINAL). RELANCADO neste ciclo: 12 node harness Planck original cont3036+cont3060, fila cont3132+cont3156 encadeada (fila_retomada_2016.log). Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~622MB, nao adicionar mundos.
+- literal_v2 (controlador literal, seeds500-515, mesa empate2-2): primeiras 3 seeds entregue=nao (500 P1, 503 P2, 508 P6), expl 8/4/6 e voando 30/48/9 - gate explosao0/voando0 ja furado nas 3; lote segue p/ fechar diagnostico, nada promovido. Sem meritHuman/selo centrado = zero credito.
+- Backup: stage atualizado; push so se sem pendencia de aprovacao (ordem 18:21, nao cobrar Joao). Sem progressao maior p/ avisar Joao.
