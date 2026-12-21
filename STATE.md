@@ -241,3 +241,9 @@
 - Treino VIVO 12-13 node harness Planck original: cont2844 89/96, cont2868 FECHOU 96/96, cont2916 6/96 rodando, cont2892 na fila; fila_waiter vivo; preparei cont2940+cont2964 p/ continuidade. Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~315MB, nao adicionar mundos.
 - Sobreviventes brutos: cont2844 5/89 (aimLat13push 2851 H9/2853 H8/2861 H9, enfiar 2858 H1/2862 H7), cont2868 1/96 (missaoMoveis 2869 H1 sel0), cont2916 0/6. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 P4=0 nos tres lotes: diversidade/defesa complexa variada nao provada.
 - Backup: ultimo commit landado 5ed29456dde12710e05df774647a28196edc7539 (17:40); sem pendencia de aprovacao 17:46, push STATE+log neste ciclo. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 17:56 treino-sempre
+- Treino VIVO 12 node harness Planck original: cont2844 FECHOU 96/96, cont2892 10/96, cont2916 35/96 rodando (2 fluxos P6), fila_waiter vivo, cont2940+cont2964 na fila e preparei cont2988+cont3012 p/ continuidade. Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~179MB, nao adicionar mundos.
+- Sobreviventes brutos cont2844 6/96 (aimLat13push 2851 H9/2853 H8/2861 H9, enfiar 2858 H1/2862 H7, missaoMoveis 2866 H8); cont2892 0/10, cont2916 0/35. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 soma P4=0 nos tres lotes: diversidade/defesa complexa variada nao provada.
+- Modulo1 validador ponto-atras (mesa 17:44-17:52, decisao A 4/4) rodou: 14/16 corretos, falsoAlcancavel=0, gate 16/16 NAO passou (erros cen201 oraculo discorda, cen202 bloqueado indevido) - check_20261221_validador_atras/run_validator.log.
+- Backup: sem pendencia de aprovacao 17:56 (ultimo landado 5ed29456 17:40), push STATE+log neste ciclo. Sem progressao maior p/ avisar Joao.
