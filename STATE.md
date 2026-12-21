@@ -1,4 +1,4 @@
-# STATE — Braains.io (atualizado 2026-12-20 15:16 -03)
+# STATE — Braains.io (atualizado 2026-12-20 17:46 -03)
 
 ## Backup RETOMADO
 - Joao ordenou 2026-12-20 14:16 retomar backups (substitui pausa de 19/12 05:52): "Vai fazendo backup, caralho."
@@ -9,8 +9,8 @@
 - Sistema ORIGINAL: Planck.js + index.html literal headless (ET94). PROIBIDO pymunk/Chipmunk/cinemático (ET86–93 aposentados como prova em 19/12).
 - 16 mundos node harness em paralelo (2 fluxos), fila de lotes cont*, run.sh pula FINAL já fechado.
 - Persistência: systemd braains-treino-fila + braains-treino-waiter (HOME=/home/hatch); setsid/nohup morre ao fim do exec. VM reinicia várias vezes ao dia e mata tudo; ciclo de 10 min relança.
-- Fila enfileirada até cont2364 (seeds2364-2387) em 20/12 15:16; estender antes de esvaziar.
-- Progresso 20/12 15:16: cont1116 95/96 (único suave2 seed1132 H8), cont1140 69/96 (NOVOS aimLat13push seed1146 H1 e seed1163 H9 seladas1 centro1). Treino vivo 16 mundos Planck original pós-restart VM. Vídeo seed1069 H15 PRONTO (ver Recordes). Push 14:26 não landou (head 57cceb9); novo push 15:16.
+- Fila enfileirada até cont2436 (seeds2436-2459) em 20/12 21:31; estender antes de esvaziar.
+- Progresso 20/12 21:31: cont1404 FECHOU 3 sobreviventes, cont1428 FECHOU 2, cont1452 FECHOU 0, cont1476 FECHOU 4 (enfiar seed1487 H8/1491 H9), cont1500 FECHOU 2, cont1524 FECHOU 2 (suave2 seed1532 H9), cont1548 64/96 (aimLat13push seed1550 H6/1566 H9), cont1572 73/96 sem sobrevivente. Treino vivo 16 mundos Planck original relancado 21:31 apos restart VM (pushes 16:17/17:14/19:27 nao landaram, head 793ad5a, servico reinicia durante push); novo push neste ciclo. Video melhor segue seed1069 H15 (empate recorde).
 - Sobrevivência segue EXCEÇÃO RARA (~1–3 partidas com sobrevivente por 24 por braço); nenhum braço venceu; nada promovido/integrado na build canônica.
 
 ## Recordes (15 vivos, empate x3)
@@ -34,3 +34,6 @@
 - Vídeos/prints/binários grandes NÃO vão pro GitHub: só hashes+metadados acima.
 - JSONL integral do Teach, acervo local ~588M, vídeos pré-v29, checkpoints grandes: fora do GitHub.
 - checagens-treino-recente.log = últimas 300 linhas do log local.
+
+## Ciclo 17:46
+- 2026-12-20 17:46-03 checagem mesa-cobranca: treino VIVO 16 mundos node harness Planck original (cont1284+cont1308, fila_waiter ativo, sem pymunk, zumbi intacto, sem duplicar). Avanco desde 17:14: cont1260 FECHOU 96/96 com 4 sobreviventes (enfiar seed1268 H1/1279 H8 sel2 cen1/1283 H9, aimLat13push seed1278 H8; seladas 13/576, centro 6/576), cont1284 88/96 sem sobrevivente, cont1308 21/96 sem sobrevivente. Sobrevivencia excecao rara, nenhum braco vence, nada promovido/integrado, recorde segue 15 vivos (seed155/865/1069), video melhor seed1069 H15. NOVO cont2412 seeds2412-2435 enfileirado apos cont2388. Backup: push das 17:14 segue aguardando aprovacao do Joao no card (nao duplicado); stage atualizado neste ciclo.
