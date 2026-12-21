@@ -226,3 +226,13 @@
 - Treino VIVO 12 mundos node harness Planck original (cont2652+cont2676), 7 FINAL novos todos H0, P4 inside segue 0, fila_waiter ativo, sem pymunk, zumbi intacto, nada promovido/integrado.
 - Sem meritHuman nos FINAL = zero credito; diversidade/defesa complexa nao provada. Sem progressao maior p/ avisar Joao.
 - Backup: sem pendencia de aprovacao, push neste ciclo.
+
+## Ciclo 2026-12-21 17:26 treino-sempre
+- Treino VIVO 12 mundos node harness Planck original cont2844 44/96 cont2868 58/96 FINAL, fila_waiter vivo, proximos cont2892+cont2916 preparados, sem pymunk, zumbi intacto, nada promovido/integrado. RAM available ~364MB, nao adicionar mundos.
+- Sobreviventes brutos cont2844: aimLat13push seed2851 H9, 2853 H8, 2861 H9 (seladas P2); cont2868 0 ate aqui. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 somado P4=0 nos dois lotes: diversidade/defesa complexa variada nao provada.
+- Backup: push STATE+log pendente aprovacao Joao desde 17:27-03 (ciclo mesa-cobranca, connector-attempt-d3b18b37), nao duplicado; stage atualizado neste ciclo. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 17:36 treino-sempre
+- Treino VIVO 12-13 node harness Planck original cont2844 62/96 cont2868 80/96 FINAL, fila_waiter vivo, proximos cont2892+cont2916 preparados, sem pymunk, zumbi intacto, nada promovido/integrado. RAM available ~568MB, nao adicionar mundos.
+- Sobreviventes brutos cont2844: aimLat13push seed2851 H9, 2853 H8, 2861 H9, enfiar seed2862 H7 (novo); cont2868 0/80. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 somado P4=0 nos dois lotes: diversidade/defesa complexa variada nao provada.
+- Backup: push STATE+log pendente aprovacao Joao desde 17:27-03 (ciclo mesa-cobranca, connector-attempt-d3b18b37), nao duplicado; stage atualizado neste ciclo. Sem progressao maior p/ avisar Joao.
