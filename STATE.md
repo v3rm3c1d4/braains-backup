@@ -43,3 +43,12 @@
 
 ## Ciclo 23:36
 - 2026-12-20 23:36-03: treino VIVO 16 mundos Planck original (cont1716 76/96, sobreviventes seed1725 H6/seed1739 H7; cont1740 comecando), fila ate cont2436, sem pymunk, zumbi intacto. cont1692 FECHOU 96/96 (1 sobrevivente seed1714 H3). Recorde segue 15 vivos (seed155/865/1069/1594 missaoMoveis). Nada promovido/integrado. Video melhor seed1069 H15 pronto. Backup push neste ciclo (23:26 nao landou).
+
+## Ciclo 23:46
+- 2026-12-20 23:46-03: treino VIVO 16 mundos Planck original (cont1716 85/96 enfiar seed1725 H6/seed1739 H7, cont1740 13/96), fila ate cont2436, sem pymunk, zumbi intacto. Nenhum sobrevivente novo, recorde 15 vivos (seed155/865/1069/1594), nada promovido/integrado. Video melhor seed1069 H15 pronto. Backup push 23:36 aguardando aprovacao no card, nao duplicado.
+
+## Ciclo 2026-12-21 00:06
+- Treino VIVO 17 node harness Planck original (cont1740 57/96, cont1764 26/96), fila ate cont2436, sem pymunk, zumbi intacto. cont1716 FECHOU 96/96, 3 sobreviventes (enfiar 1725 H6/1739 H7, missaoMoveis 1731 H7 sel1 cen1). cont1740 parcial 4 sobreviventes (aimLat13push 1749 H9/1761 H1, enfiar 1742 H6/1759 H8). Recorde 15 vivos (155/865/1069/1594), nada promovido/integrado. Video seed1069 H15 pronto; seed1594 H15 video sha256 ba064d76a42ab5f38e82ebea3ea7bc18470a459766b25c9302281c84264f4774. Backup push 23:36 pendente aprovacao, nao duplicado.
+
+## Ciclo 2026-12-21 00:16
+- Treino VIVO node harness Planck original (12-16 mundos em transicao de lote, cont1740 92/96, cont1764 67/96), fila ate cont2436, sem pymunk, zumbi intacto. cont1740 sobreviventes ja conhecidos (aimLat13push 1749 H9/1761 H1, enfiar 1742 H6/1759 H8), cont1764 0 sobrevivente ate aqui. Recorde 15 vivos (155/865/1069/1594), nada promovido/integrado. Video melhor seed1069 H15 pronto (relatorios/video_check_seed1069_aimlat_15vivos.mp4, 1,4M). Backup: push 23:36 LANDEU commit ecd7d4e39462f05f675408e265e9bae07e711359 (00:17-03); novo push neste ciclo.
