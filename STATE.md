@@ -247,3 +247,9 @@
 - Sobreviventes brutos cont2844 6/96 (aimLat13push 2851 H9/2853 H8/2861 H9, enfiar 2858 H1/2862 H7, missaoMoveis 2866 H8); cont2892 0/10, cont2916 0/35. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 soma P4=0 nos tres lotes: diversidade/defesa complexa variada nao provada.
 - Modulo1 validador ponto-atras (mesa 17:44-17:52, decisao A 4/4) rodou: 14/16 corretos, falsoAlcancavel=0, gate 16/16 NAO passou (erros cen201 oraculo discorda, cen202 bloqueado indevido) - check_20261221_validador_atras/run_validator.log.
 - Backup: sem pendencia de aprovacao 17:56 (ultimo landado 5ed29456 17:40), push STATE+log neste ciclo. Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 18:16 treino-sempre
+- Treino VIVO node harness Planck original: cont2916 FECHOU 96/96 (0 sobreviventes brutos, seladas15 centered3), cont2892 67/96 rodando; fila_waiter vivo, fila cont2940/2964/2988/3012 preparada. Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~1,2GB.
+- Sobreviventes brutos cont2892 ate aqui 3/67 (seed2900 H7 sel1, 2907 H1 sel0, 2914 H3 sel1). Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside110 P4 max=0 nos dois lotes: diversidade/defesa complexa variada nao provada.
+- Mesa 17:43-17:59 A varredura executada 18:12 GATE FAIL entregue10/16; modulo1 validador PASS16/16 seeds216-231. Nada promovido/integrado.
+- Backup: sem pendencia de aprovacao (push 17:59 nao consta mais), ultimo landado a1ef32616bc36e94ece3f9fc4de6f12123c70421; push STATE+log neste ciclo. Sem progressao maior p/ avisar Joao.
