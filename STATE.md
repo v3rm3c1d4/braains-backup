@@ -286,3 +286,9 @@
 - Restart VM ~20:12 derrubou tudo; relancamento anterior morreu de novo: as 20:15 so literal_v2 vivo, treino principal parado (logs cont3036/3060 truncados sem FINAL). RELANCADO neste ciclo: 12 node harness Planck original cont3036+cont3060, fila cont3132+cont3156 encadeada (fila_retomada_2016.log). Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~622MB, nao adicionar mundos.
 - literal_v2 (controlador literal, seeds500-515, mesa empate2-2): primeiras 3 seeds entregue=nao (500 P1, 503 P2, 508 P6), expl 8/4/6 e voando 30/48/9 - gate explosao0/voando0 ja furado nas 3; lote segue p/ fechar diagnostico, nada promovido. Sem meritHuman/selo centrado = zero credito.
 - Backup: stage atualizado; push so se sem pendencia de aprovacao (ordem 18:21, nao cobrar Joao). Sem progressao maior p/ avisar Joao.
+
+## Ciclo 2026-12-21 20:26 treino-sempre
+- Treino principal tinha caido de novo (so literal_v2 vivo 20:26); RELANCADO setsid 12 node harness Planck original cont3036 (53/96 FINAL) + cont3060 (53/96), fila cont3132 (29/96) + cont3156 (0/96) encadeada fila_retomada_2026.sh. Sem pymunk, zumbi intacto, nada promovido/integrado. RAMdisp ~933MB.
+- Sobreviventes brutos: cont3036 seed3058 H6 sel1, seed3054 H3 sel0; cont3060 0/53; cont3132 seed3134 H9 sel2. Sem meritHuman nos FINAL = zero credito/merito, nao e evolucao. Inside P4=0 segue: diversidade nao provada.
+- literal_v2 seeds500/503 entregue nao expl8/4 voando30/48, seed508 rodando; gate explosao0/voando0 ja furado, lote segue diagnostico, nada promovido.
+- Backup: stage atualizado; push so se sem pendencia de aprovacao (ordem 18:21, nao cobrar Joao). Sem progressao maior p/ avisar Joao.
